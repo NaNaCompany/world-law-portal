@@ -8,29 +8,29 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 9490,
+  "aggregateAdditionalForeignDocuments": 9990,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 9524,
+  "aggregateLawDocuments": 10024,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
   "jp190RedirectPages": 190,
   "routingManifest": "jp190-routes.json",
   "fullSplitComplete": false,
-  "externalLawDocuments": 7007,
+  "externalLawDocuments": 7507,
   "externalJp02Documents": 2303,
   "japaneseEditionCoverage": {
-    "uniqueLawIDs": 7368,
-    "editionPages": 7407,
-    "currentEditionsMatchedToCensus": 7368,
+    "uniqueLawIDs": 7868,
+    "editionPages": 7907,
+    "currentEditionsMatchedToCensus": 7868,
     "currentEditionsBeforeBatch": 580,
-    "scopeAsOf": "2026-12-13T08:02:35.156364+00:00",
-    "scope": "Earlier document dates retained. New MinisterialOrdinance snapshots match the official inventory observed 2026-12-13T07:29:26.378123+00:00. Existing Act audit is unchanged. Partial original-language text; not national completeness or legal-force certification. Actual saved official census observed 2026-12-13T07:29:26.378123+00:00 reused without changing its positive metadata. Later official summaries lost status fields for these same revisions; every body is fetched and its actual status/type/revision/effective metadata is independently required to match. This is not a fresh census observation.",
-    "newlyCoveredLawIDs": 6778,
+    "scopeAsOf": "2026-12-13T08:41:31.624833+00:00",
+    "scope": "Earlier document dates retained. New MinisterialOrdinance snapshots match the official inventory observed 2026-12-13T08:41:31.624833+00:00. Existing Act audit is unchanged. Partial original-language text; not national completeness or legal-force certification.",
+    "newlyCoveredLawIDs": 7278,
     "additionalNewerEditions": 39,
     "observationScope": {
       "earliest": "2026-11-11T01:51:36.172244+00:00",
-      "latest": "2026-12-13T08:02:35.156364+00:00",
+      "latest": "2026-12-13T08:41:31.624833+00:00",
       "observations": [
         "2026-11-11T01:51:36.172244+00:00",
         "2026-11-11T02:53:12.314745+00:00",
@@ -56,7 +56,8 @@
         "2026-12-13T06:19:01.951085+00:00",
         "2026-12-13T06:47:23.946022+00:00",
         "2026-12-13T07:29:26.378123+00:00",
-        "2026-12-13T08:02:35.156364+00:00"
+        "2026-12-13T08:02:35.156364+00:00",
+        "2026-12-13T08:41:31.624833+00:00"
       ],
       "meaning": "Per-document dated API metadata observations; no certification of current legal force."
     },
@@ -64,10 +65,10 @@
     "incrementalBatch": {
       "repository": "world-law-jp-04",
       "officialLawType": "MinisterialOrdinance",
-      "newlyCoveredLawIDs": 143,
+      "newlyCoveredLawIDs": 500,
       "additionalNewerEditions": 0,
-      "previousUniqueLawIDs": 7225,
-      "previousEditionPages": 7264
+      "previousUniqueLawIDs": 7368,
+      "previousEditionPages": 7407
     },
     "currentEditionCounterMeaning": "Legacy cumulative distinct-law coverage across dated observations; not a fresh all-type current-force census. See actRevisionCoverage for the dated Act-only comparison.",
     "actRevisionCoverage": {
@@ -97,13 +98,13 @@
     "proofSha256": "221db4ed11716e291b3eaa3f30a1210975d6198f083e05ab9f49e19e83a9100f",
     "scope": "New or changed public files and unchanged samples matched exact committed bytes. Prior unchanged files retain the previous public proof plus Git blob preservation; all child HTML and new private source projections checked."
   },
-  "externalJp04Documents": 1143,
+  "externalJp04Documents": 1643,
   "jp04LatestDeploymentReceipt": {
-    "commit": "ce617d20ab4733ef7b2d9e70d88b438d1bbaf2e8",
-    "checkedAt": "2026-12-13T08:33:19.372592+00:00",
-    "publicFilesChecked": 161,
-    "newLawPages": 143,
-    "proofSha256": "5b136a0fef8137249df95332a54d7ba0094849431091d47f4ba700763255cc56",
+    "commit": "d4a40f837d2215519a811454a4336ec36e47637f",
+    "checkedAt": "2026-12-13T09:10:45.725497+00:00",
+    "publicFilesChecked": 518,
+    "newLawPages": 500,
+    "proofSha256": "6b33853c780092f413272c7f7c1b6b043528b10451315678ef6a73aa6047e267",
     "scope": "New or changed public files and unchanged samples matched exact committed bytes. Prior unchanged files retain the previous public proof plus Git blob preservation; all child HTML and new private source projections checked."
   }
 }
