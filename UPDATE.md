@@ -72,3 +72,9 @@
 - Connected only after child 289b228daed31463a5c07b9152ebd19204ecb04f was Pages built and 478 new/changed public files and preserved-page samples matched committed bytes. Previous unchanged child bytes retain their prior public proof and Git hashes.
 - Japanese collection: 2104 distinct law IDs / 2114 editions. Current-force, national completeness and Google indexing are not guaranteed. Official Act inventory freshly fetched for this batch at 2026-12-13T03:07:19.788534+00:00. Previous document observations not refreshed.
 - All original root/JP01 law HTML and existing routes preserved. Four-language lists and provenance counters updated; root canonical sitemap unchanged. Prior 1064 child provenance records retain an additional exact hash assertion.
+
+## 2026-12-13 — Connect 29 verified newer Japanese law editions
+
+- Connected only after child 2f5a0af7c9af5d83b69eec55deeb8b3d0e0a1ad7 was Pages built and 47 new/changed public files and preserved-page samples matched committed bytes. Previous unchanged child bytes retain their prior public proof and Git hashes.
+- Japanese collection: 2104 distinct law IDs / 2143 editions. Current-force, national completeness and Google indexing are not guaranteed. Saved dated Act inventory reused; not a new census observation. Previous document observations not refreshed.
+- All original root/JP01 law HTML and existing routes preserved. Four-language lists and provenance counters updated; root canonical sitemap unchanged. Prior 1524 child provenance records retain an additional exact hash assertion.
