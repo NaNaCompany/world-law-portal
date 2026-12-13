@@ -1,0 +1,37 @@
+import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+const sha=x=>crypto.createHash('sha256').update(x).digest('hex');
+const approvedDirectoryMetadataSha256='8a36be07d3f6d25e48bc2b00db45892efb4c2b1e3e776595951c7038c5d0ff48';
+export async function validateCountryDirectories(read,previousRecords){
+ const pub=JSON.parse(await read('publication.json'));
+ const descriptors=pub.verifiedCountryDirectories;
+ assert.equal(sha(JSON.stringify(descriptors)),approvedDirectoryMetadataSha256,'Exact reviewed country directory metadata required');
+ assert.equal(descriptors.length,1);
+ const urls=new Set(),ids=new Set(previousRecords.map(d=>d.id)),hashes=new Set(previousRecords.map(d=>d.textSha256)),records=[];
+ for(const descriptor of descriptors){
+  assert.equal(descriptor.repository,'world-law-de');assert.equal(descriptor.country,'DE');
+  assert.match(descriptor.verifiedCommit,/^[a-f0-9]{40}$/);assert.match(descriptor.catalogSha256,/^[a-f0-9]{64}$/);
+  assert.equal(descriptor.catalogUrl,'https://nanalab.kr/world-law-de/additions-catalog.json');
+  assert.deepEqual(descriptor.languages,['ko','en','zh','es','de']);assert.deepEqual(descriptor.languagePaths,{ko:''});
+  let raw;
+  if(process.env.NANA_LAW_CATALOG_CACHE)raw=await fs.readFile(path.join(process.env.NANA_LAW_CATALOG_CACHE,descriptor.catalogSha256+'.json'));
+  else{const response=await fetch(descriptor.catalogUrl,{redirect:'error',signal:AbortSignal.timeout(60000)});assert.equal(response.status,200);assert((response.headers.get('content-type')||'').startsWith('application/json'));raw=Buffer.from(await response.arrayBuffer());}
+  assert.equal(raw.length,descriptor.catalogBytes);assert.equal(sha(raw),descriptor.catalogSha256);
+  const catalog=JSON.parse(raw.toString('utf8'));assert.equal(catalog.repository,descriptor.repository);assert.equal(catalog.totalDocuments,descriptor.documents);assert.equal(catalog.documents.length,descriptor.documents);assert.equal(sha(JSON.stringify(catalog.documents)),descriptor.recordsSha256);
+  for(const d of catalog.documents){
+   assert.equal(d.country,'DE');assert.equal(d.documentLanguage,'de');assert.equal(d.repository,descriptor.repository);assert(['act','ordinance','official-notice'].includes(d.kind));
+   assert(!ids.has(d.id));ids.add(d.id);assert(!hashes.has(d.textSha256));hashes.add(d.textSha256);
+   assert.match(d.id,/^de-gii-[a-z0-9-]+-\d{14}-[a-f0-9]{12}$/);assert.equal(d.localPath,'world-laws/'+d.id+'.html');assert.equal(d.canonicalUrl,'https://nanalab.kr/world-law-de/'+d.localPath);assert.equal(d.sourcePage,'https://www.gesetze-im-internet.de/'+d.sourceSlug+'/');assert.equal(d.sourceData,d.sourcePage+'xml.zip');
+   assert.equal(d.effectiveDate,null);assert.equal(d.authoritativePromulgatedOriginal,false);assert.equal(d.historicalEditionStatus,'not-independently-resolved');assert.equal(d.sourceReuseReview.policy,'UrhG-5-1');assert.equal(d.sourceReuseReview.sourceSha256,d.sourceSha256);
+   for(const prefix of ['','en/','zh/','es/'])assert.equal((await read(prefix+'index.html')).split('href="'+d.canonicalUrl+'"').length-1,1,'Country directory law link');
+   urls.add(d.canonicalUrl);records.push(d);
+  }
+  for(const prefix of ['','en/','zh/','es/','de/'])urls.add('https://nanalab.kr/world-law-de/'+prefix);
+  urls.add('https://nanalab.kr/world-law-de/sitemap.xml');
+ }
+ assert.equal(records.length,100);assert.equal(pub.additionalCountryDirectoryDocuments,records.length);
+ const status=JSON.parse(await read('publisher-status.json'));assert.deepEqual(status.verifiedCountryDirectories,descriptors);assert.equal(status.additionalCountryDirectoryDocuments,records.length);
+ return {urls,records,count:records.length};
+}

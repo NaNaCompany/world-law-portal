@@ -8,9 +8,9 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 11123,
+  "aggregateAdditionalForeignDocuments": 11223,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 11157,
+  "aggregateLawDocuments": 11257,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
@@ -113,5 +113,32 @@
     "newLawPages": 1,
     "proofSha256": "635bf3dc5e21a4c985527393863d4813083565b58a181f550c905211118f7d98",
     "scope": "New or changed public files and unchanged samples matched exact committed bytes. Prior unchanged files retain the previous public proof plus Git blob preservation; all child HTML and new private source projections checked."
-  }
+  },
+  "verifiedCountryDirectories": [
+    {
+      "country": "DE",
+      "repository": "world-law-de",
+      "verifiedCommit": "43d663a7169d8720aecd1568b20cdbc911932fc1",
+      "verifiedAt": "2026-12-13T12:06:40.507125+00:00",
+      "catalogUrl": "https://nanalab.kr/world-law-de/additions-catalog.json",
+      "catalogSha256": "67ccf15dcd9fa8b305767a181aa20021fbaa867e22f2634e3ea2eb9734c94943",
+      "catalogBytes": 1793502,
+      "recordsSha256": "4d4998e282922d3ac2e0a2320227b592ad8c13b1363af931cd176a286f99b8b9",
+      "documents": 100,
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es",
+        "de"
+      ],
+      "languagePaths": {
+        "ko": ""
+      },
+      "sourceScope": "Official-portal non-authentic consolidated legislative wording; original German, partial reproduction; no national completeness, legal-force or indexing claim.",
+      "liveReceiptSha256": "8b273921dd06a6bafbed32cb26ab55a16465c4f73a2a2560f752644742b7855d",
+      "publicFilesVerified": 224
+    }
+  ],
+  "additionalCountryDirectoryDocuments": 100
 }
