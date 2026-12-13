@@ -37,3 +37,14 @@
 - Connected only after child 0511227087ce8795916a14d7aa682a2a9dcc3a4a was Pages built and 118 new/changed public files and preserved-page samples matched committed bytes. Previous unchanged child bytes retain their prior public proof and Git hashes.
 - Japanese collection: 1094 distinct law IDs / 1104 editions. Current-force, national completeness and Google indexing are not guaranteed. Official Act inventory freshly fetched for this batch at 2026-11-14T06:32:46.700326+00:00. Previous document observations not refreshed.
 - All original root/JP01 law HTML and existing routes preserved. Four-language lists and provenance counters updated; root canonical sitemap unchanged. Prior 414 child provenance records retain an additional exact hash assertion.
+
+## 2026-11-14 — Connect next 100 verified Japanese laws
+
+- Connected only after child 902fa519c70a4ecb350a793ec78ac95785ca4c05 was Pages built and 118 new/changed public files and preserved-page samples matched committed bytes. Previous unchanged child bytes retain their prior public proof and Git hashes.
+- Japanese collection: 1194 distinct law IDs / 1204 editions. Current-force, national completeness and Google indexing are not guaranteed. Official Act inventory freshly fetched for this batch at 2026-11-14T06:46:06.923687+00:00. Previous document observations not refreshed.
+- All original root/JP01 law HTML and existing routes preserved. Four-language lists and provenance counters updated; root canonical sitemap unchanged. Prior 514 child provenance records retain an additional exact hash assertion.
+
+## 2026-12-13 — Resume dated Japanese snapshot publication
+
+- The pending 100 November snapshots were published after source checks were rerun. A fresh 2026-12-13 official Act inventory (2,168 rows) matches 99 revision IDs. Law 402AC1000000049 has a newer revision effective 2026-11-18; its November snapshot and observation date are preserved, and the newer text is pending a separate linked edition.
+- The 100 source observations remain dated 2026-11-14. No claim that all previously collected laws were refreshed or that the national corpus is complete.
