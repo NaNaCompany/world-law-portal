@@ -36,14 +36,14 @@
       "status": "partial",
       "scope": "Verified original-language statutory snapshots are listed in the public portal and additions-catalog.json. National corpus incomplete.",
       "rights": "https://laws.e-gov.go.jp/law/345AC0000000048",
-      "addedDocuments": 2993,
-      "addedDocumentScope": "190 corrected snapshots in JP01, 2303 retained editions in JP02 and 500 new CabinetOrder snapshots in JP03. Existing root/JP01/JP02 articles, URLs and observation dates preserved. Partial original-language text; figures, tables and formulas omitted with notices.",
+      "addedDocuments": 3493,
+      "addedDocumentScope": "190 corrected snapshots in JP01, 2303 retained editions in JP02 and 1000 CabinetOrder snapshots in JP03. Earlier root/JP01/JP02/JP03 law pages, URLs and observation dates preserved. Partial original-language text; figures, tables and formulas omitted with source-position notices.",
       "additionsCatalog": "additions-catalog.json",
       "localLawDocuments": 400,
-      "externalLawDocuments": 2993,
-      "aggregateLawDocuments": 3393,
+      "externalLawDocuments": 3493,
+      "aggregateLawDocuments": 3893,
       "localAddedDocuments": 0,
-      "externalAddedDocuments": 2993,
+      "externalAddedDocuments": 3493,
       "canonicalRepositories": [
         "world-law-portal",
         "world-law-jp-01",
@@ -52,17 +52,17 @@
       ],
       "routingManifest": "jp190-routes.json",
       "editionCoverage": {
-        "uniqueLawIDs": 3354,
-        "editionPages": 3393,
-        "currentEditionsMatchedToCensus": 3354,
+        "uniqueLawIDs": 3854,
+        "editionPages": 3893,
+        "currentEditionsMatchedToCensus": 3854,
         "currentEditionsBeforeBatch": 580,
-        "scopeAsOf": "2026-12-13T04:07:01.148483+00:00",
-        "scope": "Earlier dated observations retained. Newly represented CabinetOrder snapshots in JP03 match the official inventory observed 2026-12-13T04:07:01.148483+00:00. Original body retrieval timestamps preserved. Partial reproduction; not national completeness or legal-force certification.",
-        "newlyCoveredLawIDs": 2764,
+        "scopeAsOf": "2026-12-13T04:53:50.724256+00:00",
+        "scope": "Earlier document dates retained. New CabinetOrder snapshots match the official inventory observed 2026-12-13T04:53:50.724256+00:00. Existing Act audit is unchanged. Partial original-language text; not national completeness or legal-force certification.",
+        "newlyCoveredLawIDs": 3264,
         "additionalNewerEditions": 39,
         "observationScope": {
           "earliest": "2026-11-11T01:51:36.172244+00:00",
-          "latest": "2026-12-13T04:07:01.148483+00:00",
+          "latest": "2026-12-13T04:53:50.724256+00:00",
           "observations": [
             "2026-11-11T01:51:36.172244+00:00",
             "2026-11-11T02:53:12.314745+00:00",
@@ -80,7 +80,8 @@
             "2026-12-13T03:21:17.655588+00:00",
             "2026-12-13T03:37:41.905716+00:00",
             "2026-12-13T03:47:32.994142+00:00",
-            "2026-12-13T04:07:01.148483+00:00"
+            "2026-12-13T04:07:01.148483+00:00",
+            "2026-12-13T04:53:50.724256+00:00"
           ],
           "meaning": "Per-document dated API metadata observations; no certification of current legal force."
         },
@@ -90,8 +91,8 @@
           "officialLawType": "CabinetOrder",
           "newlyCoveredLawIDs": 500,
           "additionalNewerEditions": 0,
-          "previousUniqueLawIDs": 2854,
-          "previousEditionPages": 2893
+          "previousUniqueLawIDs": 3354,
+          "previousEditionPages": 3393
         },
         "currentEditionCounterMeaning": "Legacy cumulative distinct-law coverage across dated observations; not a fresh all-type current-force census. See actRevisionCoverage for the dated Act-only comparison.",
         "actRevisionCoverage": {
@@ -307,7 +308,7 @@
   "pdfsProvided": false,
   "sourcePdfCopiesDisposed": true,
   "additionsCatalog": "additions-catalog.json",
-  "additionsAsOf": "2026-12-13T04:35:35.964216+00:00",
+  "additionsAsOf": "2026-12-13T05:07:30.879903+00:00",
   "jp190Transition": {
     "routingMode": "partial-jp190-external",
     "routingManifest": "jp190-routes.json",

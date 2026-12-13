@@ -96,3 +96,9 @@
 - Added 500 CabinetOrder snapshots only after child d8e3ff2592e5e6263c15ed5146b672f773010c14 was Pages built and all 521 public files matched committed bytes.
 - Existing root/JP01/JP02 articles and every prior JP02 provenance/body pin remain. Independent JP03 approved-record hash and canonical/type/link checks added; aggregate counters now include both incremental shards.
 - Japanese collection: 3354 distinct law IDs / 3393 editions. Dated Act audit retained. No national completeness, legal-force or search-indexing certification.
+
+## 2026-12-13 — Connect 500 more verified CabinetOrder snapshots in JP03
+
+- Child 9943c3d2a1f9b11dc9cfce366382c802bad71923 was Pages built and 519 new/changed files and preserved-page samples matched committed bytes before connecting. Prior unchanged public bytes are covered by the previous exact-commit release and Git hashes.
+- Japanese collection: 3854 distinct law IDs / 3893 editions. The prior 500 JP03 source records retain an extra immutable prefix hash; JP02 validators/provenance, Act audit and existing legal HTML remain unchanged.
+- Four-language lists, existing templates, publisher scripts, banner and canonical sitemaps retained. New dated CabinetOrder observation: 2026-12-13T04:53:50.724256+00:00. Previous document dates retained; partial reproduction, no national completeness, legal-force or indexing certification.

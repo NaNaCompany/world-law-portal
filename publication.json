@@ -29,15 +29,15 @@
     "world-law-kr-acts",
     "world-law-kr-orders"
   ],
-  "lastAdditionAt": "2026-12-13T04:35:35.964216+00:00",
-  "additionsCatalogDocuments": 3159,
-  "aggregateAdditionalForeignDocuments": 5476,
+  "lastAdditionAt": "2026-12-13T05:07:30.879903+00:00",
+  "additionsCatalogDocuments": 3659,
+  "aggregateAdditionalForeignDocuments": 5976,
   "localLawDocuments": 2517,
   "externalJp190Documents": 190,
-  "aggregateLawDocuments": 5510,
+  "aggregateLawDocuments": 6010,
   "localAdditionsCatalogDocuments": 166,
-  "externalAdditionsCatalogDocuments": 2993,
-  "aggregateAdditionsCatalogDocuments": 3159,
+  "externalAdditionsCatalogDocuments": 3493,
+  "aggregateAdditionsCatalogDocuments": 3659,
   "localCanonicalPages": 2522,
   "localHtmlPages": 8340,
   "localRedirectPages": 5818,
@@ -57,20 +57,20 @@
     "articles": 190
   },
   "fullSplitComplete": false,
-  "externalLawDocuments": 2993,
+  "externalLawDocuments": 3493,
   "externalJp02Documents": 2303,
   "japaneseEditionCoverage": {
-    "uniqueLawIDs": 3354,
-    "editionPages": 3393,
-    "currentEditionsMatchedToCensus": 3354,
+    "uniqueLawIDs": 3854,
+    "editionPages": 3893,
+    "currentEditionsMatchedToCensus": 3854,
     "currentEditionsBeforeBatch": 580,
-    "scopeAsOf": "2026-12-13T04:07:01.148483+00:00",
-    "scope": "Earlier dated observations retained. Newly represented CabinetOrder snapshots in JP03 match the official inventory observed 2026-12-13T04:07:01.148483+00:00. Original body retrieval timestamps preserved. Partial reproduction; not national completeness or legal-force certification.",
-    "newlyCoveredLawIDs": 2764,
+    "scopeAsOf": "2026-12-13T04:53:50.724256+00:00",
+    "scope": "Earlier document dates retained. New CabinetOrder snapshots match the official inventory observed 2026-12-13T04:53:50.724256+00:00. Existing Act audit is unchanged. Partial original-language text; not national completeness or legal-force certification.",
+    "newlyCoveredLawIDs": 3264,
     "additionalNewerEditions": 39,
     "observationScope": {
       "earliest": "2026-11-11T01:51:36.172244+00:00",
-      "latest": "2026-12-13T04:07:01.148483+00:00",
+      "latest": "2026-12-13T04:53:50.724256+00:00",
       "observations": [
         "2026-11-11T01:51:36.172244+00:00",
         "2026-11-11T02:53:12.314745+00:00",
@@ -88,7 +88,8 @@
         "2026-12-13T03:21:17.655588+00:00",
         "2026-12-13T03:37:41.905716+00:00",
         "2026-12-13T03:47:32.994142+00:00",
-        "2026-12-13T04:07:01.148483+00:00"
+        "2026-12-13T04:07:01.148483+00:00",
+        "2026-12-13T04:53:50.724256+00:00"
       ],
       "meaning": "Per-document dated API metadata observations; no certification of current legal force."
     },
@@ -98,8 +99,8 @@
       "officialLawType": "CabinetOrder",
       "newlyCoveredLawIDs": 500,
       "additionalNewerEditions": 0,
-      "previousUniqueLawIDs": 2854,
-      "previousEditionPages": 2893
+      "previousUniqueLawIDs": 3354,
+      "previousEditionPages": 3393
     },
     "currentEditionCounterMeaning": "Legacy cumulative distinct-law coverage across dated observations; not a fresh all-type current-force census. See actRevisionCoverage for the dated Act-only comparison.",
     "actRevisionCoverage": {
@@ -120,13 +121,13 @@
     "verificationScope": "New/changed public files and unchanged-page samples. Prior unchanged public bytes are covered by the previous exact-commit verification plus Git blob preservation. All child HTML was checked statically.",
     "proofSha256": "39cd7d0e2799667ef40acd2cd26d7ab2c9aa7a0f13e2076f59889a9b39478592"
   },
-  "externalJp03Documents": 500,
+  "externalJp03Documents": 1000,
   "jp03LatestDeploymentReceipt": {
-    "commit": "d8e3ff2592e5e6263c15ed5146b672f773010c14",
-    "checkedAt": "2026-12-13T04:35:35.3399676Z",
-    "publicFilesChecked": 521,
+    "commit": "9943c3d2a1f9b11dc9cfce366382c802bad71923",
+    "checkedAt": "2026-12-13T05:07:03.922036+00:00",
+    "publicFilesChecked": 519,
     "newLawPages": 500,
-    "proofSha256": "3c913a5c7f2e712880dd9a3d6a6cd75879bfc9936b0afc0a5ade2ff1533341b5",
-    "scope": "Every non-dot public file in the first complete shard release; all HTML and private statutory projections independently checked."
+    "proofSha256": "2c5027fc09629a8159a8aad8ae805708b61fc758e82778aa395fd72b9bb60424",
+    "scope": "New or changed public files and unchanged samples matched exact committed bytes. Prior unchanged files retain the previous public proof plus Git blob preservation; all child HTML and new private source projections checked."
   }
 }
