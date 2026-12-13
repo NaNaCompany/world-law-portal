@@ -8,9 +8,9 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 16735,
+  "aggregateAdditionalForeignDocuments": 17235,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 16769,
+  "aggregateLawDocuments": 17269,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
@@ -441,13 +441,38 @@
       "sourceReviewSha256": "285de69838e4793c0aa4862dd3b24e5ecb48a6dcf8c8786af3ca0b34ba0d77fa",
       "liveReceiptSha256": "f81f91bb9ee9177f80f61feb87197cac3ac9dd412a0614612737cfd578d6c871",
       "publicFilesVerified": 2029
+    },
+    {
+      "country": "DE",
+      "repository": "world-law-de-03",
+      "verifiedCommit": "43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee",
+      "verifiedAt": "2026-12-13T23:31:44.345491+00:00",
+      "catalogUrl": "https://nanalab.kr/world-law-de-03/catalog-shards/de03-20261213-batch13.json",
+      "catalogSha256": "4a81f5c720b4e3d59c164ede0f4bf107a37d217908cbb161ae3e36494349d011",
+      "catalogBytes": 8126196,
+      "recordsSha256": "dc04284f2148691f125ed329c944fdcf850e5f368e15ac2ecc3d94f02c6c9b04",
+      "documents": 500,
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es",
+        "de"
+      ],
+      "languagePaths": {
+        "ko": ""
+      },
+      "sourceScope": "500 reviewed official-source records:493retained body records/6actual-source absences/1bilingual-table policy exclusion.13actual governmental consent/annex relationships and separate presidential award authority.1919constitution limited to6providedarticle headings. Two1987notices differ in omitted country tables/full source wording but share retained prose;separate dates/citations/IDs are preserved and crosslinked. No later private amendment clearance,full-source equivalence,current force or national completeness certification.",
+      "sourceReviewSha256": "62e8a29e8bad63482ad8f403ad57f54c87ce4dd223963505d3301f3df445f0df",
+      "liveReceiptSha256": "4a371fe6d79e937fc665abbec4e6374ca58d740187eb5a2c9b7efba104726329",
+      "publicFilesVerified": 3031
     }
   ],
-  "additionalCountryDirectoryDocuments": 5612,
-  "additionalCountryDirectoryNormativeBodyDocuments": 5436,
-  "additionalCountryDirectorySourceExcerpts": 164,
+  "additionalCountryDirectoryDocuments": 6112,
+  "additionalCountryDirectoryNormativeBodyDocuments": 5929,
+  "additionalCountryDirectorySourceExcerpts": 171,
   "additionalCountryDirectoryFactualHeadings": 15,
-  "additionalCountryDistinctSourceSnapshots": 5600,
+  "additionalCountryDistinctSourceSnapshots": 6100,
   "additionalCountryCorrectedRenderings": 12,
   "newOfficialSourceSnapshotsFromLatestRelease": 500,
   "newLegalAmendmentsFromLatestRelease": 0

@@ -295,3 +295,12 @@ Verified child commit: bc0a837f58ba03a2bdae9111a3abcee389f7fb33; public files: 1
 - Both older repositories,500previous de03lawHTML,all12prior catalog/descriptor/semantic pins,same-wording publication links,Japan9001/9040 and root8336nonlandingHTML remain unchanged. Every newHTML preserves4publisher integrations/noscript,centralbanner/localguard. Existingde03map grows505to1005URLs;no new app card or duplicate map. No national completeness,current force,human legal review,actual ad delivery or indexing guarantee.
 
 Verified child: bc3f064ad3476eba29597fd7449e49112af6f532; public files: 2029
+
+## 2026-12-14 — Connect500 further reviewed German source records
+
+- Exact child Git/Pages and every public file verified before connection. New500:493body records/492distinct nonempty body hashes,6actual missing bodies/1bilingual-table policy exclusion. Germany6100source identities/6112renderings/6127HTML,5929preferred bodies/171excerpts(15factual headings),12preserved processing corrections.
+-500official XML/ZIP/body/edition/reuse/projection checks;13actual statutory consent/annex relationships plus presidential award authority.96272retained leaves/5906position omissions.9pre:3compoundtables entirely omitted with internal instructions/notes;6plain retained. Historical1919constitution limited to6providedarticle headings.
+- Two1987notices differ in excluded country tables/full-source body hashes but share retained prose. Separate IDs,execution dates,publications and crosslinks retained with explicit material-scope notice. No identical complete-law or new distinct-wording claim.
+- Both older repositories,1000previous de03lawHTML,13oldcatalogdescriptors/rawpins,all historical pages,old publication crosslinks,Japan9001/9040 and root8336nonlandingHTML remain unchanged.4publisher integrations/GTMnoscript/sharedbanner/localguard retained. Existingde03map grows1005to1505URLs;no new app card or duplicate sitemap address. No national completeness,current force,humanlegalreview,actual ad delivery or indexing guarantee.
+
+Verified child: 43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee; public files: 3031
