@@ -1,11 +1,12 @@
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
 const hash=x=>crypto.createHash('sha256').update(x).digest('hex');
-const approvedRecordsSha256="9a55a1c3a7a3bcc41e39c1aa815d2fa1a2e68a01ced29f92fd02f8ae6a473c1f";
+const approvedRecordsSha256="9cb2f57c588122d71872f25c91017fc0fd9db488173d481e85eaa04f27c784ac";
 export async function validateJp03Editions(read,registry){
  const records=registry.documents.filter(d=>d.repository==='world-law-jp-03');
  if(!records.length)return {records,count:0,urls:new Set()};
  assert.equal(hash(JSON.stringify(records)),approvedRecordsSha256,'Exact reviewed JP03 source records required');
+ assert.equal(hash(JSON.stringify(records.slice(0,2130))),"9a55a1c3a7a3bcc41e39c1aa815d2fa1a2e68a01ced29f92fd02f8ae6a473c1f","Previous 2130 approved JP03 source records unchanged");
  assert.equal(hash(JSON.stringify(records.slice(0,1630))),"74903fb914e0ad6951e2c28b7c02003eeafca4429c971b2ded811de2f3f5a025","Previous 1630 approved JP03 source records unchanged");
  assert.equal(hash(JSON.stringify(records.slice(0,1564))),"bc672f41a0e862aad176c488b682eacd117cfb926866523fa21165287593610f","Previous 1564 approved JP03 source records unchanged");
  assert.equal(hash(JSON.stringify(records.slice(0,1000))),"202eb23cdaace3166c88cd0ff46ce225cc71a917ed4ca6458fe41f9e8b984cb3","Previous 1000 approved JP03 source records unchanged");
