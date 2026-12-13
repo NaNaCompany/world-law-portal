@@ -286,3 +286,12 @@
 - Existing root8336nonlandingHTML/Japan9001/9040/canonicalmaps unchanged.4publisher integrations/noscript/centralbanner/localguard retained. Main must register the new505-URL leaf under the existing law card. No national completeness,current force,human legal review,actual ad delivery or indexing certification.
 
 Verified child commit: bc0a837f58ba03a2bdae9111a3abcee389f7fb33; public files: 1027
+
+## 2026-12-14 — Connect500 more reviewed German source records
+
+- Exact child Git/Pages and every public file verified before connection. New500:497retained normative body records/3actual-source absent bodies. No reconstructed missing wording. Germany5600source identities/5612renderings/5627HTML across3repos,5436preferred body records/164excerpts including15factual headings,12historical processing corrections.
+- Own official forms/promulgation/issuing/adoption/reuse,source dates/XML/ZIP hashes and duplicate union against5100sources+12variants checked.145907retained leaves/8009position exclusions.24pre:4tables+4displayed formulas omitted including internal notes/instructions;16plain certificate/signature fragments retained.
+- Six exact dated tariff annexes use actual ordinance section1 reproduction/application clauses;Telekom charter uses PostUmwGsection11 with explicit limits on later private amendments;the presidential award statute uses own normative clause,recasting and founding decrees. No blanket licence for private agreements,standards,award artwork or later private constitutions.
+- Both older repositories,500previous de03lawHTML,all12prior catalog/descriptor/semantic pins,same-wording publication links,Japan9001/9040 and root8336nonlandingHTML remain unchanged. Every newHTML preserves4publisher integrations/noscript,centralbanner/localguard. Existingde03map grows505to1005URLs;no new app card or duplicate map. No national completeness,current force,human legal review,actual ad delivery or indexing guarantee.
+
+Verified child: bc3f064ad3476eba29597fd7449e49112af6f532; public files: 2029

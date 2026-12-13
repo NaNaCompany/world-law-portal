@@ -308,10 +308,10 @@
     },
     {
       "country": "DE",
-      "addedDocuments": 5112,
-      "externalLawDocuments": 5112,
-      "aggregateLawDocuments": 5112,
-      "addedDocumentScope": "5100 distinct official-source identities/5112renderings/5127HTML across3German repositories;4939 preferred normative body records/161excerpts including15factual headings.12historical processing corrections preserved. Three newly absent originals and one unchanged source-noindex-policy exclusion are explicitly distinguished. No national completeness or present-force certification.",
+      "addedDocuments": 5612,
+      "externalLawDocuments": 5612,
+      "aggregateLawDocuments": 5612,
+      "addedDocumentScope": "5600distinct official-source identities/5612renderings/5627HTML across3German repositories;5436preferred normative body records/164excerpts including15factual headings.12historical processing corrections preserved. New497body records/3actual-source absent bodies;no missing wording reconstructed. No national completeness or present-force certification.",
       "directory": {
         "country": "DE",
         "repository": "world-law-de",
@@ -638,12 +638,37 @@
           "sourceReviewSha256": "875b11e55726f0bfc73fa182f0813896c3a291cbf6907c5b26e0ce0f3690167a",
           "liveReceiptSha256": "c89eddcf08c74d387050f1693312dab1ebc54668aef67435c49e7f58ffbf1653",
           "publicFilesVerified": 1027
+        },
+        {
+          "country": "DE",
+          "repository": "world-law-de-03",
+          "verifiedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+          "verifiedAt": "2026-12-13T22:36:07.978240+00:00",
+          "catalogUrl": "https://nanalab.kr/world-law-de-03/catalog-shards/de03-20261213-batch12.json",
+          "catalogSha256": "f17ce048f568f893002ed239b1754f6accb84c5f6f4ccc52e80a8be3603b17ab",
+          "catalogBytes": 9336166,
+          "recordsSha256": "6c02e4f90b4200df2c70e6b77233fa9dde64232b3ad606cae26f1c586c7a15ec",
+          "documents": 500,
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es",
+            "de"
+          ],
+          "languagePaths": {
+            "ko": ""
+          },
+          "sourceScope": "Reviewed500 additional German official-source partial non-authentic snapshots:497retained normative body records/3actually absent-source bodies,with actual governmental annex establishment/application/recasting evidence. Exact own-form/issuing/adoption/application and edition/reuse independently checked. No later private amendments, parent-edition equality, national completeness or present-force certification.",
+          "sourceReviewSha256": "285de69838e4793c0aa4862dd3b24e5ecb48a6dcf8c8786af3ca0b34ba0d77fa",
+          "liveReceiptSha256": "f81f91bb9ee9177f80f61feb87197cac3ac9dd412a0614612737cfd578d6c871",
+          "publicFilesVerified": 2029
         }
       ],
-      "retainedNormativeBodyDocuments": 4939,
-      "sourceExcerptDocuments": 161,
+      "retainedNormativeBodyDocuments": 5436,
+      "sourceExcerptDocuments": 164,
       "factualHeadingDocuments": 15,
-      "distinctSourceSnapshots": 5100,
+      "distinctSourceSnapshots": 5600,
       "correctedRenderingSnapshots": 12
     }
   ],

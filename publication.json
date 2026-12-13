@@ -31,10 +31,10 @@
   ],
   "lastAdditionAt": "2026-12-13T11:47:44.338144+00:00",
   "additionsCatalogDocuments": 8806,
-  "aggregateAdditionalForeignDocuments": 16235,
+  "aggregateAdditionalForeignDocuments": 16735,
   "localLawDocuments": 2517,
   "externalJp190Documents": 190,
-  "aggregateLawDocuments": 16269,
+  "aggregateLawDocuments": 16769,
   "localAdditionsCatalogDocuments": 166,
   "externalAdditionsCatalogDocuments": 8640,
   "aggregateAdditionsCatalogDocuments": 8806,
@@ -477,13 +477,38 @@
       "sourceReviewSha256": "875b11e55726f0bfc73fa182f0813896c3a291cbf6907c5b26e0ce0f3690167a",
       "liveReceiptSha256": "c89eddcf08c74d387050f1693312dab1ebc54668aef67435c49e7f58ffbf1653",
       "publicFilesVerified": 1027
+    },
+    {
+      "country": "DE",
+      "repository": "world-law-de-03",
+      "verifiedCommit": "bc3f064ad3476eba29597fd7449e49112af6f532",
+      "verifiedAt": "2026-12-13T22:36:07.978240+00:00",
+      "catalogUrl": "https://nanalab.kr/world-law-de-03/catalog-shards/de03-20261213-batch12.json",
+      "catalogSha256": "f17ce048f568f893002ed239b1754f6accb84c5f6f4ccc52e80a8be3603b17ab",
+      "catalogBytes": 9336166,
+      "recordsSha256": "6c02e4f90b4200df2c70e6b77233fa9dde64232b3ad606cae26f1c586c7a15ec",
+      "documents": 500,
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es",
+        "de"
+      ],
+      "languagePaths": {
+        "ko": ""
+      },
+      "sourceScope": "Reviewed500 additional German official-source partial non-authentic snapshots:497retained normative body records/3actually absent-source bodies,with actual governmental annex establishment/application/recasting evidence. Exact own-form/issuing/adoption/application and edition/reuse independently checked. No later private amendments, parent-edition equality, national completeness or present-force certification.",
+      "sourceReviewSha256": "285de69838e4793c0aa4862dd3b24e5ecb48a6dcf8c8786af3ca0b34ba0d77fa",
+      "liveReceiptSha256": "f81f91bb9ee9177f80f61feb87197cac3ac9dd412a0614612737cfd578d6c871",
+      "publicFilesVerified": 2029
     }
   ],
-  "additionalCountryDirectoryDocuments": 5112,
-  "additionalCountryDirectoryNormativeBodyDocuments": 4939,
-  "additionalCountryDirectorySourceExcerpts": 161,
+  "additionalCountryDirectoryDocuments": 5612,
+  "additionalCountryDirectoryNormativeBodyDocuments": 5436,
+  "additionalCountryDirectorySourceExcerpts": 164,
   "additionalCountryDirectoryFactualHeadings": 15,
-  "additionalCountryDistinctSourceSnapshots": 5100,
+  "additionalCountryDistinctSourceSnapshots": 5600,
   "additionalCountryCorrectedRenderings": 12,
   "newOfficialSourceSnapshotsFromLatestRelease": 500,
   "newLegalAmendmentsFromLatestRelease": 0
