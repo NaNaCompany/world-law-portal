@@ -29,15 +29,15 @@
     "world-law-kr-acts",
     "world-law-kr-orders"
   ],
-  "lastAdditionAt": "2026-12-13T02:52:21.886916+00:00",
-  "additionsCatalogDocuments": 1070,
-  "aggregateAdditionalForeignDocuments": 3387,
+  "lastAdditionAt": "2026-12-13T03:00:33.781262+00:00",
+  "additionsCatalogDocuments": 1170,
+  "aggregateAdditionalForeignDocuments": 3487,
   "localLawDocuments": 2517,
   "externalJp190Documents": 190,
-  "aggregateLawDocuments": 3421,
+  "aggregateLawDocuments": 3521,
   "localAdditionsCatalogDocuments": 166,
-  "externalAdditionsCatalogDocuments": 904,
-  "aggregateAdditionsCatalogDocuments": 1070,
+  "externalAdditionsCatalogDocuments": 1004,
+  "aggregateAdditionsCatalogDocuments": 1170,
   "localCanonicalPages": 2522,
   "localHtmlPages": 8340,
   "localRedirectPages": 5818,
@@ -57,20 +57,20 @@
     "articles": 190
   },
   "fullSplitComplete": false,
-  "externalLawDocuments": 904,
-  "externalJp02Documents": 714,
+  "externalLawDocuments": 1004,
+  "externalJp02Documents": 814,
   "japaneseEditionCoverage": {
-    "uniqueLawIDs": 1294,
-    "editionPages": 1304,
-    "currentEditionsMatchedToCensus": 1294,
+    "uniqueLawIDs": 1394,
+    "editionPages": 1404,
+    "currentEditionsMatchedToCensus": 1394,
     "currentEditionsBeforeBatch": 580,
-    "scopeAsOf": "2026-12-13T02:47:18.849781+00:00",
-    "scope": "Earlier dated national baseline and per-document observations retained. New Act snapshots match the separately observed official Act inventory dated 2026-12-13. Official Act inventory freshly fetched for this batch at 2026-12-13T02:47:18.849781+00:00. Prior documents and other law types were not refreshed. Not certification of national coverage or legal force.",
-    "newlyCoveredLawIDs": 704,
+    "scopeAsOf": "2026-12-13T02:55:51.623099+00:00",
+    "scope": "Earlier dated national baseline and per-document observations retained. New Act snapshots match the separately observed official Act inventory dated 2026-12-13. Official Act inventory freshly fetched for this batch at 2026-12-13T02:55:51.623099+00:00. Prior documents and other law types were not refreshed. Not certification of national coverage or legal force.",
+    "newlyCoveredLawIDs": 804,
     "additionalNewerEditions": 10,
     "observationScope": {
       "earliest": "2026-11-11T01:51:36.172244+00:00",
-      "latest": "2026-12-13T02:47:18.849781+00:00",
+      "latest": "2026-12-13T02:55:51.623099+00:00",
       "observations": [
         "2026-11-11T01:51:36.172244+00:00",
         "2026-11-11T02:53:12.314745+00:00",
@@ -81,7 +81,8 @@
         "2026-11-14T06:16:17.506799+00:00",
         "2026-11-14T06:32:46.700326+00:00",
         "2026-11-14T06:46:06.923687+00:00",
-        "2026-12-13T02:47:18.849781+00:00"
+        "2026-12-13T02:47:18.849781+00:00",
+        "2026-12-13T02:55:51.623099+00:00"
       ],
       "meaning": "Per-document dated API metadata observations; no certification of current legal force."
     },
@@ -89,16 +90,16 @@
     "incrementalBatch": {
       "newlyCoveredLawIDs": 100,
       "additionalNewerEditions": 0,
-      "previousUniqueLawIDs": 1194,
-      "previousEditionPages": 1204
+      "previousUniqueLawIDs": 1294,
+      "previousEditionPages": 1304
     }
   },
   "jp02LatestDeploymentReceipt": {
-    "commit": "d2740c843fa7619b28301800ccc7a39534bb6812",
-    "checkedAt": "2026-12-13T02:52:21.5439321Z",
+    "commit": "e928cbfca05fc2ab08cd49a60c97f8aa41470511",
+    "checkedAt": "2026-12-13T03:00:33.4029203Z",
     "publicFilesChecked": 118,
     "newLawPages": 100,
     "verificationScope": "New/changed public files and unchanged-page samples. Prior unchanged public bytes are covered by the previous exact-commit verification plus Git blob preservation. All child HTML was checked statically.",
-    "proofSha256": "29f198bd76fd447cea8be3d6ba56b450421a9e92a3c1a27294ddbb5a448a6261"
+    "proofSha256": "5a93ec4d00f37464e16eaf1880bc56b3734b38d9651e5ad94c0c276311f48d06"
   }
 }
