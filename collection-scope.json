@@ -36,14 +36,14 @@
       "status": "partial",
       "scope": "Verified original-language statutory snapshots are listed in the public portal and additions-catalog.json. National corpus incomplete.",
       "rights": "https://laws.e-gov.go.jp/law/345AC0000000048",
-      "addedDocuments": 1004,
-      "addedDocumentScope": "190 corrected snapshots in JP01 plus 814 selected editions in JP02. All 400 existing root Japanese articles and earlier URLs remain. Individual observation dates and source excerpts are preserved. Tables, figures and formulas omitted with notices. Partial collection and reproduction, not legal-force certification.",
+      "addedDocuments": 1254,
+      "addedDocumentScope": "190 corrected snapshots in JP01 plus 1064 selected editions in JP02. All 400 existing root Japanese articles and earlier URLs remain. Individual observation dates and source excerpts are preserved. Tables, figures and formulas omitted with notices. Partial collection and reproduction, not legal-force certification.",
       "additionsCatalog": "additions-catalog.json",
       "localLawDocuments": 400,
-      "externalLawDocuments": 1004,
-      "aggregateLawDocuments": 1404,
+      "externalLawDocuments": 1254,
+      "aggregateLawDocuments": 1654,
       "localAddedDocuments": 0,
-      "externalAddedDocuments": 1004,
+      "externalAddedDocuments": 1254,
       "canonicalRepositories": [
         "world-law-portal",
         "world-law-jp-01",
@@ -51,17 +51,17 @@
       ],
       "routingManifest": "jp190-routes.json",
       "editionCoverage": {
-        "uniqueLawIDs": 1394,
-        "editionPages": 1404,
-        "currentEditionsMatchedToCensus": 1394,
+        "uniqueLawIDs": 1644,
+        "editionPages": 1654,
+        "currentEditionsMatchedToCensus": 1644,
         "currentEditionsBeforeBatch": 580,
-        "scopeAsOf": "2026-12-13T02:55:51.623099+00:00",
-        "scope": "Earlier dated national baseline and per-document observations retained. New Act snapshots match the separately observed official Act inventory dated 2026-12-13. Official Act inventory freshly fetched for this batch at 2026-12-13T02:55:51.623099+00:00. Prior documents and other law types were not refreshed. Not certification of national coverage or legal force.",
-        "newlyCoveredLawIDs": 804,
+        "scopeAsOf": "2026-12-13T03:01:48.544235+00:00",
+        "scope": "Earlier dated national baseline and per-document observations retained. New Act snapshots match the separately observed official Act inventory dated 2026-12-13. Official Act inventory freshly fetched for this batch at 2026-12-13T03:01:48.544235+00:00. Prior documents and other law types were not refreshed. Not certification of national coverage or legal force.",
+        "newlyCoveredLawIDs": 1054,
         "additionalNewerEditions": 10,
         "observationScope": {
           "earliest": "2026-11-11T01:51:36.172244+00:00",
-          "latest": "2026-12-13T02:55:51.623099+00:00",
+          "latest": "2026-12-13T03:01:48.544235+00:00",
           "observations": [
             "2026-11-11T01:51:36.172244+00:00",
             "2026-11-11T02:53:12.314745+00:00",
@@ -73,16 +73,17 @@
             "2026-11-14T06:32:46.700326+00:00",
             "2026-11-14T06:46:06.923687+00:00",
             "2026-12-13T02:47:18.849781+00:00",
-            "2026-12-13T02:55:51.623099+00:00"
+            "2026-12-13T02:55:51.623099+00:00",
+            "2026-12-13T03:01:48.544235+00:00"
           ],
           "meaning": "Per-document dated API metadata observations; no certification of current legal force."
         },
         "baselineMeaning": "currentEditionsBeforeBatch=580 is the original pre-JP02-series current-edition baseline, not the prior incremental batch. newlyCoveredLawIDs and additionalNewerEditions are cumulative across JP02 batches.",
         "incrementalBatch": {
-          "newlyCoveredLawIDs": 100,
+          "newlyCoveredLawIDs": 250,
           "additionalNewerEditions": 0,
-          "previousUniqueLawIDs": 1294,
-          "previousEditionPages": 1304
+          "previousUniqueLawIDs": 1394,
+          "previousEditionPages": 1404
         }
       }
     },
@@ -288,7 +289,7 @@
   "pdfsProvided": false,
   "sourcePdfCopiesDisposed": true,
   "additionsCatalog": "additions-catalog.json",
-  "additionsAsOf": "2026-12-13T03:00:33.781262+00:00",
+  "additionsAsOf": "2026-12-13T03:08:18.002106+00:00",
   "jp190Transition": {
     "routingMode": "partial-jp190-external",
     "routingManifest": "jp190-routes.json",

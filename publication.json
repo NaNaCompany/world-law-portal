@@ -29,15 +29,15 @@
     "world-law-kr-acts",
     "world-law-kr-orders"
   ],
-  "lastAdditionAt": "2026-12-13T03:00:33.781262+00:00",
-  "additionsCatalogDocuments": 1170,
-  "aggregateAdditionalForeignDocuments": 3487,
+  "lastAdditionAt": "2026-12-13T03:08:18.002106+00:00",
+  "additionsCatalogDocuments": 1420,
+  "aggregateAdditionalForeignDocuments": 3737,
   "localLawDocuments": 2517,
   "externalJp190Documents": 190,
-  "aggregateLawDocuments": 3521,
+  "aggregateLawDocuments": 3771,
   "localAdditionsCatalogDocuments": 166,
-  "externalAdditionsCatalogDocuments": 1004,
-  "aggregateAdditionsCatalogDocuments": 1170,
+  "externalAdditionsCatalogDocuments": 1254,
+  "aggregateAdditionsCatalogDocuments": 1420,
   "localCanonicalPages": 2522,
   "localHtmlPages": 8340,
   "localRedirectPages": 5818,
@@ -57,20 +57,20 @@
     "articles": 190
   },
   "fullSplitComplete": false,
-  "externalLawDocuments": 1004,
-  "externalJp02Documents": 814,
+  "externalLawDocuments": 1254,
+  "externalJp02Documents": 1064,
   "japaneseEditionCoverage": {
-    "uniqueLawIDs": 1394,
-    "editionPages": 1404,
-    "currentEditionsMatchedToCensus": 1394,
+    "uniqueLawIDs": 1644,
+    "editionPages": 1654,
+    "currentEditionsMatchedToCensus": 1644,
     "currentEditionsBeforeBatch": 580,
-    "scopeAsOf": "2026-12-13T02:55:51.623099+00:00",
-    "scope": "Earlier dated national baseline and per-document observations retained. New Act snapshots match the separately observed official Act inventory dated 2026-12-13. Official Act inventory freshly fetched for this batch at 2026-12-13T02:55:51.623099+00:00. Prior documents and other law types were not refreshed. Not certification of national coverage or legal force.",
-    "newlyCoveredLawIDs": 804,
+    "scopeAsOf": "2026-12-13T03:01:48.544235+00:00",
+    "scope": "Earlier dated national baseline and per-document observations retained. New Act snapshots match the separately observed official Act inventory dated 2026-12-13. Official Act inventory freshly fetched for this batch at 2026-12-13T03:01:48.544235+00:00. Prior documents and other law types were not refreshed. Not certification of national coverage or legal force.",
+    "newlyCoveredLawIDs": 1054,
     "additionalNewerEditions": 10,
     "observationScope": {
       "earliest": "2026-11-11T01:51:36.172244+00:00",
-      "latest": "2026-12-13T02:55:51.623099+00:00",
+      "latest": "2026-12-13T03:01:48.544235+00:00",
       "observations": [
         "2026-11-11T01:51:36.172244+00:00",
         "2026-11-11T02:53:12.314745+00:00",
@@ -82,24 +82,25 @@
         "2026-11-14T06:32:46.700326+00:00",
         "2026-11-14T06:46:06.923687+00:00",
         "2026-12-13T02:47:18.849781+00:00",
-        "2026-12-13T02:55:51.623099+00:00"
+        "2026-12-13T02:55:51.623099+00:00",
+        "2026-12-13T03:01:48.544235+00:00"
       ],
       "meaning": "Per-document dated API metadata observations; no certification of current legal force."
     },
     "baselineMeaning": "currentEditionsBeforeBatch=580 is the original pre-JP02-series current-edition baseline, not the prior incremental batch. newlyCoveredLawIDs and additionalNewerEditions are cumulative across JP02 batches.",
     "incrementalBatch": {
-      "newlyCoveredLawIDs": 100,
+      "newlyCoveredLawIDs": 250,
       "additionalNewerEditions": 0,
-      "previousUniqueLawIDs": 1294,
-      "previousEditionPages": 1304
+      "previousUniqueLawIDs": 1394,
+      "previousEditionPages": 1404
     }
   },
   "jp02LatestDeploymentReceipt": {
-    "commit": "e928cbfca05fc2ab08cd49a60c97f8aa41470511",
-    "checkedAt": "2026-12-13T03:00:33.4029203Z",
-    "publicFilesChecked": 118,
-    "newLawPages": 100,
+    "commit": "ad7b6bf3155bd1f4c4205ab3db82ae7601ae97fd",
+    "checkedAt": "2026-12-13T03:08:17.7774331Z",
+    "publicFilesChecked": 268,
+    "newLawPages": 250,
     "verificationScope": "New/changed public files and unchanged-page samples. Prior unchanged public bytes are covered by the previous exact-commit verification plus Git blob preservation. All child HTML was checked statically.",
-    "proofSha256": "5a93ec4d00f37464e16eaf1880bc56b3734b38d9651e5ad94c0c276311f48d06"
+    "proofSha256": "02cc75bc24ecb526227a94d159e12cc23a63c79f9cd1e792ac27ce880416258c"
   }
 }
