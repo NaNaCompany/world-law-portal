@@ -207,3 +207,8 @@
 - Separate verifiedCountryDirectories metadata exposes the immutable country catalog with raw byte/record hashes, source pin and live receipt; previous Japan inline/external catalogs and every historical law HTML remain unchanged. Aggregate original-law counters include this separately validated100-record directory.
 - Existing four portal landing templates retain all original links and add the German directory/list. All prior Japanese source/prefix validators remain active; the new country validator verifies exact descriptor/catalog hashes, types, original-language metadata, no invented commencement, all links and duplicate IDs/bodies.
 - Official German portal consolidations are non-authentic. Original execution/build/retrieval remain distinct. Editorial annotations, tables/figures/formulas and external files omitted; no national completeness, present legal-force, indexing or browser-rendering guarantee.
+
+## 2026-12-13 — Pin the initial German catalog to an immutable path
+
+- Child cb62e2a21b6cb53fa018f08874c08697384f7cbe exact Pages built and all225 public files matched committed bytes before changing the descriptor. The100 source records and catalog bytes are identical to the earlier release; only the location moves to `https://nanalab.kr/world-law-de/catalog-shards/de-initial-20261213-batch1.json`.
+- This preparatory storage migration allows later selected additions without breaking the earlier parent SHA pin. All original HTML, sources, Japanese catalog/provenance pins, law counts, publisher integrations, main cards and sitemap URLs remain unchanged. No new legal content or coverage claim.

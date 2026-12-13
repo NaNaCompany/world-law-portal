@@ -3,7 +3,7 @@ import crypto from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 const sha=x=>crypto.createHash('sha256').update(x).digest('hex');
-const approvedDirectoryMetadataSha256='8a36be07d3f6d25e48bc2b00db45892efb4c2b1e3e776595951c7038c5d0ff48';
+const approvedDirectoryMetadataSha256='48174d5bdb341e6035141ac9f42b51c0fc6616f061adb2136810e87c5801d5e7';
 export async function validateCountryDirectories(read,previousRecords){
  const pub=JSON.parse(await read('publication.json'));
  const descriptors=pub.verifiedCountryDirectories;
@@ -13,7 +13,7 @@ export async function validateCountryDirectories(read,previousRecords){
  for(const descriptor of descriptors){
   assert.equal(descriptor.repository,'world-law-de');assert.equal(descriptor.country,'DE');
   assert.match(descriptor.verifiedCommit,/^[a-f0-9]{40}$/);assert.match(descriptor.catalogSha256,/^[a-f0-9]{64}$/);
-  assert.equal(descriptor.catalogUrl,'https://nanalab.kr/world-law-de/additions-catalog.json');
+  assert.equal(descriptor.catalogUrl,'https://nanalab.kr/world-law-de/catalog-shards/de-initial-20261213-batch1.json');
   assert.deepEqual(descriptor.languages,['ko','en','zh','es','de']);assert.deepEqual(descriptor.languagePaths,{ko:''});
   let raw;
   if(process.env.NANA_LAW_CATALOG_CACHE)raw=await fs.readFile(path.join(process.env.NANA_LAW_CATALOG_CACHE,descriptor.catalogSha256+'.json'));
