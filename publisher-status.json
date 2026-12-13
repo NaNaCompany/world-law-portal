@@ -8,9 +8,9 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 13235,
+  "aggregateAdditionalForeignDocuments": 13735,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 13269,
+  "aggregateLawDocuments": 13769,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
@@ -266,13 +266,38 @@
       "sourceReviewSha256": "423cce9f8a0a4933bd47158fa50ee7f2134674c7d91ed5b9f6440c9baaa55b55",
       "liveReceiptSha256": "b2aabb00d4d91f1f63e64650da5892d592ee87cb7b1fd4c10325677c98dda046",
       "publicFilesVerified": 4257
+    },
+    {
+      "country": "DE",
+      "repository": "world-law-de-02",
+      "verifiedCommit": "d961bdde239c35b666b3f9f9c9413ec2359df8fe",
+      "verifiedAt": "2026-12-13T16:13:00.341203+00:00",
+      "catalogUrl": "https://nanalab.kr/world-law-de-02/catalog-shards/de02-20261213-batch6.json",
+      "catalogSha256": "4fa25048a0ef45e1f4892259e95a977853df3dfb5d118cc345c4003d06825151",
+      "catalogBytes": 9523474,
+      "recordsSha256": "8ab9b1bb892cbbed17ede4d02f58358407ac93b8d3d3427389c0636a46ccbb91",
+      "documents": 500,
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es",
+        "de"
+      ],
+      "languagePaths": {
+        "ko": ""
+      },
+      "sourceScope": "Reviewed500 additional official German official normative snapshots and explicitly factual-only source headings. Original German partial non-authentic consolidation. 2 exclusion-empty or heading/deletion excerpts labelled; separate annex/adoption links do not certify current parent edition equality. No national completeness or legal-force certification.",
+      "sourceReviewSha256": "6db52313a35811c9a8c8f28a3e05119baf2ee0617771dba9604502e559d4ffec",
+      "liveReceiptSha256": "ed536de161f8ed2fb75456f9ae36e72b91a6cb6a24d5832cfdc849a8d95e4db8",
+      "publicFilesVerified": 1027
     }
   ],
-  "additionalCountryDirectoryDocuments": 2112,
-  "additionalCountryDirectoryNormativeBodyDocuments": 2079,
-  "additionalCountryDirectorySourceExcerpts": 21,
+  "additionalCountryDirectoryDocuments": 2612,
+  "additionalCountryDirectoryNormativeBodyDocuments": 2577,
+  "additionalCountryDirectorySourceExcerpts": 23,
   "additionalCountryDirectoryFactualHeadings": 4,
-  "additionalCountryDistinctSourceSnapshots": 2100,
+  "additionalCountryDistinctSourceSnapshots": 2600,
   "additionalCountryCorrectedRenderings": 12,
   "newOfficialSourceSnapshotsFromLatestRelease": 500,
   "newLegalAmendmentsFromLatestRelease": 0
