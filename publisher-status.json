@@ -8,29 +8,29 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 4226,
+  "aggregateAdditionalForeignDocuments": 4476,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 4260,
+  "aggregateLawDocuments": 4510,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
   "jp190RedirectPages": 190,
   "routingManifest": "jp190-routes.json",
   "fullSplitComplete": false,
-  "externalLawDocuments": 1743,
-  "externalJp02Documents": 1553,
+  "externalLawDocuments": 1993,
+  "externalJp02Documents": 1803,
   "japaneseEditionCoverage": {
-    "uniqueLawIDs": 2104,
-    "editionPages": 2143,
-    "currentEditionsMatchedToCensus": 2104,
+    "uniqueLawIDs": 2354,
+    "editionPages": 2393,
+    "currentEditionsMatchedToCensus": 2354,
     "currentEditionsBeforeBatch": 580,
-    "scopeAsOf": "2026-12-13T03:21:17.655588+00:00",
-    "scope": "Earlier dated national baseline and per-document observations retained. Newer Act edition snapshots match the separately observed official Act inventory dated 2026-12-13. Saved dated Act inventory reused; not a new census observation. Prior documents and other law types were not refreshed. Not certification of national coverage or legal force.",
-    "newlyCoveredLawIDs": 1514,
+    "scopeAsOf": "2026-12-13T03:37:41.905716+00:00",
+    "scope": "Earlier dated national baseline and per-document observations retained. New CabinetOrder snapshots match the separately observed official CabinetOrder inventory dated 2026-12-13. Official CabinetOrder inventory freshly fetched for this batch at 2026-12-13T03:37:41.905716+00:00. Prior documents and other law types were not refreshed. Not certification of national coverage or legal force.",
+    "newlyCoveredLawIDs": 1764,
     "additionalNewerEditions": 39,
     "observationScope": {
       "earliest": "2026-11-11T01:51:36.172244+00:00",
-      "latest": "2026-12-13T03:21:17.655588+00:00",
+      "latest": "2026-12-13T03:37:41.905716+00:00",
       "observations": [
         "2026-11-11T01:51:36.172244+00:00",
         "2026-11-11T02:53:12.314745+00:00",
@@ -45,16 +45,18 @@
         "2026-12-13T02:55:51.623099+00:00",
         "2026-12-13T03:01:48.544235+00:00",
         "2026-12-13T03:07:19.788534+00:00",
-        "2026-12-13T03:21:17.655588+00:00"
+        "2026-12-13T03:21:17.655588+00:00",
+        "2026-12-13T03:37:41.905716+00:00"
       ],
       "meaning": "Per-document dated API metadata observations; no certification of current legal force."
     },
     "baselineMeaning": "currentEditionsBeforeBatch=580 is the original pre-JP02-series current-edition baseline, not the prior incremental batch. newlyCoveredLawIDs and additionalNewerEditions are cumulative across JP02 batches.",
     "incrementalBatch": {
-      "newlyCoveredLawIDs": 0,
-      "additionalNewerEditions": 29,
+      "officialLawType": "CabinetOrder",
+      "newlyCoveredLawIDs": 250,
+      "additionalNewerEditions": 0,
       "previousUniqueLawIDs": 2104,
-      "previousEditionPages": 2114
+      "previousEditionPages": 2143
     },
     "currentEditionCounterMeaning": "Legacy cumulative distinct-law coverage across dated observations; not a fresh all-type current-force census. See actRevisionCoverage for the dated Act-only comparison.",
     "actRevisionCoverage": {
@@ -68,12 +70,11 @@
     }
   },
   "jp02LatestDeploymentReceipt": {
-    "commit": "2f5a0af7c9af5d83b69eec55deeb8b3d0e0a1ad7",
-    "checkedAt": "2026-12-13T03:32:26.3220343Z",
-    "publicFilesChecked": 47,
-    "newLawPages": 0,
-    "newerEditionPages": 29,
+    "commit": "f14f5e18dd1f7456654955468b8bb50d25da16fe",
+    "checkedAt": "2026-12-13T03:49:53.9053594Z",
+    "publicFilesChecked": 268,
+    "newLawPages": 250,
     "verificationScope": "New/changed public files and unchanged-page samples. Prior unchanged public bytes are covered by the previous exact-commit verification plus Git blob preservation. All child HTML was checked statically.",
-    "proofSha256": "55b5c81a91c1135e1e7c9655e3f386338f7cf3c1ddd64662e16bbe1dfac9f93e"
+    "proofSha256": "d3df216c691d61bf26ed7ce8d3e7bf73d32b84dfe667562c7d965ada57b2c567"
   }
 }
