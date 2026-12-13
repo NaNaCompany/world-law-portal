@@ -193,3 +193,10 @@
 - Japanese collection: 9000 distinct law IDs / 9039 editions. The prior 2365 JP04 source records retain an extra immutable prefix hash; JP02 validators/provenance, Act audit and existing legal HTML remain unchanged.
 - Four-language lists, existing templates, publisher scripts, banner and canonical sitemaps retained. New dated Rule observation: 2026-12-13T10:18:12.155167+00:00. Previous document dates retained; partial reproduction, no national completeness, legal-force or indexing certification.
 - Catalog schema2 preserves all earlier inline records and moves only the new Rule metadata to its immutable JP04 catalog shard. Consumers follow externalDocumentShards and verify exact byte/record hashes; the full validator resolves the same complete ordered records, all old pins and counts. No selected source was removed to satisfy the95MB per-file gate.
+
+## 2026-12-13 — Connect 1 verified history-selected ministerial snapshot in JP04
+
+- Child 1ac647da7c03c6d976125a4348d688ee47670222 was Pages built and 22 new/changed files and preserved-page samples matched committed bytes before connecting. Prior unchanged public bytes are covered by the previous exact-commit release and Git hashes.
+- Japanese collection: 9001 distinct law IDs / 9040 editions. The prior 2775 JP04 source records retain an extra immutable prefix hash; JP02 validators/provenance, Act audit and existing legal HTML remain unchanged.
+- Four-language lists, existing templates, publisher scripts, banner and canonical sitemaps retained. Actual per-law revision-history observation: 2026-12-13T11:16:13.555061+00:00. Previous document dates retained; partial reproduction, no national completeness, legal-force or indexing certification.
+- Catalog schema2 preserves all earlier8395 inline records and the existing410-record Rule shard descriptor unchanged. The new history-selected record is appended as a separate immutable shard; consumers resolve every descriptor with byte/record hashes, retaining all prior source and prefix checks. Older list observations are not changed to CurrentEnforced. No national completeness or independent legal-force claim.

@@ -1384192,11 +1384192,11 @@
       "sourceFragmentSha256": "49fdfcfa26b7cf1c00629f4d1eaea72d5ed8c384f9d380883a1ff4d2a2e64ef4"
     }
   ],
-  "updatedAt": "2026-12-13T10:49:07.911244+00:00",
-  "totalDocuments": 8805,
+  "updatedAt": "2026-12-13T11:47:44.338144+00:00",
+  "totalDocuments": 8806,
   "localDocuments": 166,
-  "externalDocuments": 8639,
-  "aggregateDocuments": 8805,
+  "externalDocuments": 8640,
+  "aggregateDocuments": 8806,
   "routingManifest": "jp190-routes.json",
   "inlineDocumentCount": 8395,
   "documentStorage": "inline-and-verified-external-shards-v1",
@@ -1384211,6 +1384211,16 @@
       "bytes": 4899104,
       "documents": 410,
       "recordsSha256": "0115a7adf93763e429ea02243c8e6414b44f3fccb94e127b99282a944575e7d4"
+    },
+    {
+      "id": "jp04-ministerial-history-current-20261213-batch1",
+      "repository": "world-law-jp-04",
+      "commit": "1ac647da7c03c6d976125a4348d688ee47670222",
+      "url": "https://nanalab.kr/world-law-jp-04/catalog-shards/jp04-ministerial-history-current-20261213-batch1.json",
+      "sha256": "d5c3e737d3c3065e61c27d1d5c2204f635fc132c18cba5490f1b5456fc5a8e56",
+      "bytes": 58920,
+      "documents": 1,
+      "recordsSha256": "c990aebf7a927763e1c69b50bf76a7b711430782c71c0aeae11e265137812c6f"
     }
   ]
 }
