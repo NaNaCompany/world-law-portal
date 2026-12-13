@@ -168,3 +168,15 @@
 - Child 631dc040557d595296243a8755711340da957e5c was Pages built and 235 new/changed files and preserved-page samples matched committed bytes before connecting. Prior unchanged public bytes are covered by the previous exact-commit release and Git hashes.
 - Japanese collection: 8085 distinct law IDs / 8124 editions. The prior 1643 JP04 source records retain an extra immutable prefix hash; JP02 validators/provenance, Act audit and existing legal HTML remain unchanged.
 - Four-language lists, existing templates, publisher scripts, banner and canonical sitemaps retained. Reused earlier official MinisterialOrdinance inventory observation: 2026-12-13T08:02:35.156364+00:00. Each exact body was retrieved again; later summary status-loss records preserved. Previous document dates retained; partial reproduction, no national completeness, legal-force or indexing certification.
+
+## 2026-12-13 — Connect 500 more verified MinisterialOrdinance snapshots in JP04
+
+- Child 67c0f085353b4e9f1ec3a6a10477918afc7c0245 was Pages built and 518 new/changed files and preserved-page samples matched committed bytes before connecting. Prior unchanged public bytes are covered by the previous exact-commit release and Git hashes.
+- Japanese collection: 8585 distinct law IDs / 8624 editions. The prior 1860 JP04 source records retain an extra immutable prefix hash; JP02 validators/provenance, Act audit and existing legal HTML remain unchanged.
+- Four-language lists, existing templates, publisher scripts, banner and canonical sitemaps retained. New dated MinisterialOrdinance observation: 2026-12-13T09:37:52.208220+00:00. Previous document dates retained; partial reproduction, no national completeness, legal-force or indexing certification.
+
+## 2026-12-13 — Link separately published machine translations
+
+- Added an eight-language machine-translation directory section to the four existing portal landing pages at the original-law batch publication boundary. Baseline b1d911c14b80242c5ec8b3c0478d7a2553b1701e contains 96 translated bodies of 12 previously deployed Japanese sources; exact Pages build and 208 public artifacts were verified. No original law body, date, revision, canonical URL or provenance pin changed.
+- Translated pages are published in world-law-i18n-01, retain official sources/reuse, omission notices and the small LLM-machine-translation footer, and load all four publisher integrations/GTM noscript/local guard/shared book banner. Original portal source-language document viewing and its existing interface remain available. This is selected machine-translated material without independent human legal review, not a full-corpus or official translation claim.
+- Pinned the exact reviewed translation-directory metadata and its live receipt in publication.json. The root link validator provisions only those eight verified landing URLs; unknown translation paths and other unprovisioned repositories still fail. All previous law/source/prefix/count assertions remain in place.

@@ -1,11 +1,12 @@
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
 const hash=x=>crypto.createHash('sha256').update(x).digest('hex');
-const approvedRecordsSha256="70a452e382d5404d9abbc65c18287793d831df352c70cacf8f5212e5c8898c7d";
+const approvedRecordsSha256="5b7bbf9718b334561bbad878ae3fe031a205fdf4c8405cc8d740439835a89831";
 export async function validateJp04Editions(read,registry){
  const records=registry.documents.filter(d=>d.repository==='world-law-jp-04');
  assert(records.length>0,'The connected JP04 corpus must not be empty');
  assert.equal(hash(JSON.stringify(records)),approvedRecordsSha256,'Exact reviewed JP04 source records required');
+ assert.equal(hash(JSON.stringify(records.slice(0,1860))),"70a452e382d5404d9abbc65c18287793d831df352c70cacf8f5212e5c8898c7d","Previous 1860 approved JP04 source records unchanged");
  assert.equal(hash(JSON.stringify(records.slice(0,1643))),"28d39ad88541cd9a1ba190a33d7438725c6027255695d7a661b437a754a187a2","Previous 1643 approved JP04 source records unchanged");
  assert.equal(hash(JSON.stringify(records.slice(0,1143))),"9d15c96c06f3154e72e9d92e5611993bcc05f4dfc80d088fb4267c7db2ea8005","Previous 1143 approved JP04 source records unchanged");
  assert.equal(hash(JSON.stringify(records.slice(0,1000))),"3075c762d67730bbc55b798fba3ee62ff08d52b9dfd78b549e707b95214a7ad6","Previous 1000 approved JP04 source records unchanged");
