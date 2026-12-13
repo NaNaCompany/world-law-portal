@@ -1,0 +1,23 @@
+import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
+const hash=x=>crypto.createHash('sha256').update(x).digest('hex');
+const approvedRecordsSha256="b0be596c678e6ba33d4e8456db619fe7a34737f7310c60da9c67657a2c2529bd";
+export async function validateJp04Editions(read,registry){
+ const records=registry.documents.filter(d=>d.repository==='world-law-jp-04');
+ assert(records.length>0,'The connected JP04 corpus must not be empty');
+ assert.equal(hash(JSON.stringify(records)),approvedRecordsSha256,'Exact reviewed JP04 source records required');
+ const old=JSON.parse(await read('catalog.json'));const baseline=[...(Array.isArray(old)?old:old.documents),...registry.documents.filter(d=>d.repository!=='world-law-jp-04')];
+ const existing=new Set(baseline.filter(d=>d.country==='JP').map(d=>d.lawIdentifier||((d.sourcePage||d.sourceData||'').match(/\/(?:law|law_data)\/([0-9A-Z]{15})/)||[])[1]).filter(Boolean));
+ const versions=new Set();const textHashes=new Set(baseline.map(d=>d.textSha256).filter(Boolean));
+ for(const d of records){
+  assert.equal(d.country,'JP');assert.equal(d.repository,'world-law-jp-04');assert.equal(d.officialLawType,'MinisterialOrdinance');assert.equal(d.kind,'ministerial-ordinance');assert.equal(d.editionIntent,'new-law');assert.equal(d.editionScope,'current-at-check');assert(!d.rootRedirect);
+  assert(!existing.has(d.lawIdentifier),'JP04 must not duplicate an existing law');existing.add(d.lawIdentifier);
+  const key=d.lawIdentifier+':'+d.revisionIdentifier;assert(!versions.has(key));versions.add(key);assert(!textHashes.has(d.textSha256));textHashes.add(d.textSha256);
+  assert.equal(d.canonicalUrl,'https://nanalab.kr/world-law-jp-04/'+d.localPath);assert.equal(d.localPath,'world-laws/'+d.id+'.html');assert.equal(d.sourceData,'https://laws.e-gov.go.jp/api/2/law_data/'+d.revisionIdentifier);assert.equal(d.bodyRevisionMetadata.law_type,d.officialLawType);assert.equal(d.bodyRevisionMetadata.law_revision_id,d.revisionIdentifier);
+  assert.equal(d.documentNature,'official-ministerial-ordinance');assert.equal(d.sourceReuseReview.documentNature,d.documentNature);assert.equal(d.sourceReuseReview.sourceSha256,d.sourceSha256);assert.equal(d.sourceReuseReview.policy,'PDL1.0');
+  for(const prefix of ['','en/','zh/','es/'])assert.equal((await read(prefix+'index.html')).split('href="'+d.canonicalUrl+'"').length-1,1);
+ }
+ const pub=JSON.parse(await read('publication.json'));const status=JSON.parse(await read('publisher-status.json'));assert.equal(pub.externalJp04Documents,records.length);assert.equal(status.externalJp04Documents,records.length);
+ const urls=new Set(records.map(d=>d.canonicalUrl));for(const suffix of ['','en/','zh/','es/','sitemap.xml'])urls.add('https://nanalab.kr/world-law-jp-04/'+suffix);
+ return {records,count:records.length,urls};
+}

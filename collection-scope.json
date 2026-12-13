@@ -36,33 +36,34 @@
       "status": "partial",
       "scope": "Verified original-language statutory snapshots are listed in the public portal and additions-catalog.json. National corpus incomplete.",
       "rights": "https://laws.e-gov.go.jp/law/345AC0000000048",
-      "addedDocuments": 5864,
-      "addedDocumentScope": "190 corrected snapshots in JP01, 2303 retained editions in JP02 and 1564 CabinetOrder / 66 ImperialOrder / 1741 MinisterialOrdinance snapshots in JP03. Earlier root/JP01/JP02/JP03 law pages, URLs and observation dates preserved. Partial original-language text; figures, tables and formulas omitted with source-position notices.",
+      "addedDocuments": 6364,
+      "addedDocumentScope": "190 corrected snapshots in JP01, 2303 retained editions in JP02, 3371 retained editions in JP03 and 500 new MinisterialOrdinance snapshots in JP04. Earlier articles, canonical URLs and source observation dates preserved. Figures, tables and formulas omitted with source-position notices.",
       "additionsCatalog": "additions-catalog.json",
       "localLawDocuments": 400,
-      "externalLawDocuments": 5864,
-      "aggregateLawDocuments": 6264,
+      "externalLawDocuments": 6364,
+      "aggregateLawDocuments": 6764,
       "localAddedDocuments": 0,
-      "externalAddedDocuments": 5864,
+      "externalAddedDocuments": 6364,
       "canonicalRepositories": [
         "world-law-portal",
         "world-law-jp-01",
         "world-law-jp-02",
-        "world-law-jp-03"
+        "world-law-jp-03",
+        "world-law-jp-04"
       ],
       "routingManifest": "jp190-routes.json",
       "editionCoverage": {
-        "uniqueLawIDs": 6225,
-        "editionPages": 6264,
-        "currentEditionsMatchedToCensus": 6225,
+        "uniqueLawIDs": 6725,
+        "editionPages": 6764,
+        "currentEditionsMatchedToCensus": 6725,
         "currentEditionsBeforeBatch": 580,
-        "scopeAsOf": "2026-12-13T06:47:23.946022+00:00",
-        "scope": "Earlier document dates retained. New MinisterialOrdinance snapshots match the official inventory observed 2026-12-13T06:19:01.951085+00:00. Existing Act audit is unchanged. Partial original-language text; not national completeness or legal-force certification. Actual saved official census observed 2026-12-13T06:19:01.951085+00:00 reused without changing its positive metadata. Later official summaries lost status fields for these same revisions; every body is fetched and its actual status/type/revision/effective metadata is independently required to match. This is not a fresh census observation.",
-        "newlyCoveredLawIDs": 5635,
+        "scopeAsOf": "2026-12-13T07:29:26.378123+00:00",
+        "scope": "Earlier dated observations and Act audit retained. New MinisterialOrdinance snapshots match the official inventory observed 2026-12-13T07:29:26.378123+00:00. Partial original-language text, not national completeness or independent legal-force certification.",
+        "newlyCoveredLawIDs": 6135,
         "additionalNewerEditions": 39,
         "observationScope": {
           "earliest": "2026-11-11T01:51:36.172244+00:00",
-          "latest": "2026-12-13T06:47:23.946022+00:00",
+          "latest": "2026-12-13T07:29:26.378123+00:00",
           "observations": [
             "2026-11-11T01:51:36.172244+00:00",
             "2026-11-11T02:53:12.314745+00:00",
@@ -86,18 +87,19 @@
             "2026-12-13T05:33:40.894734+00:00",
             "2026-12-13T05:49:13.530707+00:00",
             "2026-12-13T06:19:01.951085+00:00",
-            "2026-12-13T06:47:23.946022+00:00"
+            "2026-12-13T06:47:23.946022+00:00",
+            "2026-12-13T07:29:26.378123+00:00"
           ],
           "meaning": "Per-document dated API metadata observations; no certification of current legal force."
         },
         "baselineMeaning": "currentEditionsBeforeBatch=580 is the original pre-JP02-series current-edition baseline, not the prior incremental batch. newlyCoveredLawIDs and additionalNewerEditions are cumulative across JP02 batches.",
         "incrementalBatch": {
-          "repository": "world-law-jp-03",
+          "repository": "world-law-jp-04",
           "officialLawType": "MinisterialOrdinance",
-          "newlyCoveredLawIDs": 241,
+          "newlyCoveredLawIDs": 500,
           "additionalNewerEditions": 0,
-          "previousUniqueLawIDs": 5984,
-          "previousEditionPages": 6023
+          "previousUniqueLawIDs": 6225,
+          "previousEditionPages": 6264
         },
         "currentEditionCounterMeaning": "Legacy cumulative distinct-law coverage across dated observations; not a fresh all-type current-force census. See actRevisionCoverage for the dated Act-only comparison.",
         "actRevisionCoverage": {
@@ -313,7 +315,7 @@
   "pdfsProvided": false,
   "sourcePdfCopiesDisposed": true,
   "additionsCatalog": "additions-catalog.json",
-  "additionsAsOf": "2026-12-13T07:25:14.451787+00:00",
+  "additionsAsOf": "2026-12-13T07:49:48.190938+00:00",
   "jp190Transition": {
     "routingMode": "partial-jp190-external",
     "routingManifest": "jp190-routes.json",
