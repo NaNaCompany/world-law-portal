@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "complete": false,
   "description": "Verified additions to the legacy catalogue. Original-language source snapshots, not a complete or certified current-law database.",
   "documents": [
@@ -1384192,10 +1384192,25 @@
       "sourceFragmentSha256": "49fdfcfa26b7cf1c00629f4d1eaea72d5ed8c384f9d380883a1ff4d2a2e64ef4"
     }
   ],
-  "updatedAt": "2026-12-13T10:12:42.505961+00:00",
-  "totalDocuments": 8395,
+  "updatedAt": "2026-12-13T10:49:07.911244+00:00",
+  "totalDocuments": 8805,
   "localDocuments": 166,
-  "externalDocuments": 8229,
-  "aggregateDocuments": 8395,
-  "routingManifest": "jp190-routes.json"
+  "externalDocuments": 8639,
+  "aggregateDocuments": 8805,
+  "routingManifest": "jp190-routes.json",
+  "inlineDocumentCount": 8395,
+  "documentStorage": "inline-and-verified-external-shards-v1",
+  "storageNotice": "documents contains the unchanged inline records; also read every externalDocumentShards entry and verify its byte and record hashes. totalDocuments includes inline and external records.",
+  "externalDocumentShards": [
+    {
+      "id": "jp04-rule-20261213-batch1",
+      "repository": "world-law-jp-04",
+      "commit": "abc4f90a0a621cac707df1eb2c54c74fdde49734",
+      "url": "https://nanalab.kr/world-law-jp-04/catalog-shards/jp04-rule-20261213-batch1.json",
+      "sha256": "88324f71597257c4f566299457d81c952841a4c0c8c740a8517078aa15176c26",
+      "bytes": 4899104,
+      "documents": 410,
+      "recordsSha256": "0115a7adf93763e429ea02243c8e6414b44f3fccb94e127b99282a944575e7d4"
+    }
+  ]
 }

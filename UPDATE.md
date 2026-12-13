@@ -186,3 +186,10 @@
 - Child 28c7b714165114d285ba61c58b30ee92a130a821 was Pages built and 23 new/changed files and preserved-page samples matched committed bytes before connecting. Prior unchanged public bytes are covered by the previous exact-commit release and Git hashes.
 - Japanese collection: 8590 distinct law IDs / 8629 editions. The prior 2360 JP04 source records retain an extra immutable prefix hash; JP02 validators/provenance, Act audit and existing legal HTML remain unchanged.
 - Four-language lists, existing templates, publisher scripts, banner and canonical sitemaps retained. New dated MinisterialOrdinance observation: 2026-12-13T10:05:40.464686+00:00. Previous document dates retained; partial reproduction, no national completeness, legal-force or indexing certification.
+
+## 2026-12-13 — Connect 410 more verified Rule snapshots in JP04
+
+- Child abc4f90a0a621cac707df1eb2c54c74fdde49734 was Pages built and 431 new/changed files and preserved-page samples matched committed bytes before connecting. Prior unchanged public bytes are covered by the previous exact-commit release and Git hashes.
+- Japanese collection: 9000 distinct law IDs / 9039 editions. The prior 2365 JP04 source records retain an extra immutable prefix hash; JP02 validators/provenance, Act audit and existing legal HTML remain unchanged.
+- Four-language lists, existing templates, publisher scripts, banner and canonical sitemaps retained. New dated Rule observation: 2026-12-13T10:18:12.155167+00:00. Previous document dates retained; partial reproduction, no national completeness, legal-force or indexing certification.
+- Catalog schema2 preserves all earlier inline records and moves only the new Rule metadata to its immutable JP04 catalog shard. Consumers follow externalDocumentShards and verify exact byte/record hashes; the full validator resolves the same complete ordered records, all old pins and counts. No selected source was removed to satisfy the95MB per-file gate.
