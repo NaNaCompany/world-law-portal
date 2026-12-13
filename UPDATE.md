@@ -144,3 +144,9 @@
 - Added 500 new law IDs only after child 58e6c345ad9e11ad5ee1d5bb0f5814018a9dcf3f was Pages built and every 521 public artifact matched committed bytes. No empty public release.
 - Japanese collection: 6725 distinct law IDs / 6764 editions. Existing root/JP01/JP02/JP03 law bodies, observation dates and provenance pins preserved; independent JP04 source-record hash and canonical/type/nature/duplicate/link checks added.
 - Four-language lists, all publisher integrations, GTM noscript, central book banner and canonical sitemaps retained. Dated official observation 2026-12-13T07:29:26.378123+00:00. Partial original-language reproduction; no national completeness, legal-force or search indexing certification.
+
+## 2026-12-13 — Connect 500 more verified MinisterialOrdinance snapshots in JP04
+
+- Child d1326fe6a5137df91ef1ce4dac2c8654a3c26c12 was Pages built and 518 new/changed files and preserved-page samples matched committed bytes before connecting. Prior unchanged public bytes are covered by the previous exact-commit release and Git hashes.
+- Japanese collection: 7225 distinct law IDs / 7264 editions. The prior 500 JP04 source records retain an extra immutable prefix hash; JP02 validators/provenance, Act audit and existing legal HTML remain unchanged.
+- Four-language lists, existing templates, publisher scripts, banner and canonical sitemaps retained. New dated MinisterialOrdinance observation: 2026-12-13T08:02:35.156364+00:00. Previous document dates retained; partial reproduction, no national completeness, legal-force or indexing certification.

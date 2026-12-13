@@ -8,29 +8,29 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 8847,
+  "aggregateAdditionalForeignDocuments": 9347,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 8881,
+  "aggregateLawDocuments": 9381,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
   "jp190RedirectPages": 190,
   "routingManifest": "jp190-routes.json",
   "fullSplitComplete": false,
-  "externalLawDocuments": 6364,
+  "externalLawDocuments": 6864,
   "externalJp02Documents": 2303,
   "japaneseEditionCoverage": {
-    "uniqueLawIDs": 6725,
-    "editionPages": 6764,
-    "currentEditionsMatchedToCensus": 6725,
+    "uniqueLawIDs": 7225,
+    "editionPages": 7264,
+    "currentEditionsMatchedToCensus": 7225,
     "currentEditionsBeforeBatch": 580,
-    "scopeAsOf": "2026-12-13T07:29:26.378123+00:00",
-    "scope": "Earlier dated observations and Act audit retained. New MinisterialOrdinance snapshots match the official inventory observed 2026-12-13T07:29:26.378123+00:00. Partial original-language text, not national completeness or independent legal-force certification.",
-    "newlyCoveredLawIDs": 6135,
+    "scopeAsOf": "2026-12-13T08:02:35.156364+00:00",
+    "scope": "Earlier document dates retained. New MinisterialOrdinance snapshots match the official inventory observed 2026-12-13T08:02:35.156364+00:00. Existing Act audit is unchanged. Partial original-language text; not national completeness or legal-force certification.",
+    "newlyCoveredLawIDs": 6635,
     "additionalNewerEditions": 39,
     "observationScope": {
       "earliest": "2026-11-11T01:51:36.172244+00:00",
-      "latest": "2026-12-13T07:29:26.378123+00:00",
+      "latest": "2026-12-13T08:02:35.156364+00:00",
       "observations": [
         "2026-11-11T01:51:36.172244+00:00",
         "2026-11-11T02:53:12.314745+00:00",
@@ -55,7 +55,8 @@
         "2026-12-13T05:49:13.530707+00:00",
         "2026-12-13T06:19:01.951085+00:00",
         "2026-12-13T06:47:23.946022+00:00",
-        "2026-12-13T07:29:26.378123+00:00"
+        "2026-12-13T07:29:26.378123+00:00",
+        "2026-12-13T08:02:35.156364+00:00"
       ],
       "meaning": "Per-document dated API metadata observations; no certification of current legal force."
     },
@@ -65,8 +66,8 @@
       "officialLawType": "MinisterialOrdinance",
       "newlyCoveredLawIDs": 500,
       "additionalNewerEditions": 0,
-      "previousUniqueLawIDs": 6225,
-      "previousEditionPages": 6264
+      "previousUniqueLawIDs": 6725,
+      "previousEditionPages": 6764
     },
     "currentEditionCounterMeaning": "Legacy cumulative distinct-law coverage across dated observations; not a fresh all-type current-force census. See actRevisionCoverage for the dated Act-only comparison.",
     "actRevisionCoverage": {
@@ -96,13 +97,13 @@
     "proofSha256": "221db4ed11716e291b3eaa3f30a1210975d6198f083e05ab9f49e19e83a9100f",
     "scope": "New or changed public files and unchanged samples matched exact committed bytes. Prior unchanged files retain the previous public proof plus Git blob preservation; all child HTML and new private source projections checked."
   },
-  "externalJp04Documents": 500,
+  "externalJp04Documents": 1000,
   "jp04LatestDeploymentReceipt": {
-    "commit": "58e6c345ad9e11ad5ee1d5bb0f5814018a9dcf3f",
-    "checkedAt": "2026-12-13T07:49:13.925560+00:00",
-    "publicFilesChecked": 521,
+    "commit": "d1326fe6a5137df91ef1ce4dac2c8654a3c26c12",
+    "checkedAt": "2026-12-13T08:18:23.652913+00:00",
+    "publicFilesChecked": 518,
     "newLawPages": 500,
-    "proofSha256": "810e97d3ea5096e642d7cbd0515c06a68dddad76661139506b056fcecd502208",
-    "scope": "Every non-dot public file of the first complete JP04 release matched its exact committed bytes."
+    "proofSha256": "7eb58b500129b2e593d7c071e08a1555d39501a5bcd6ac1335135f5d4bf6ddec",
+    "scope": "New or changed public files and unchanged samples matched exact committed bytes. Prior unchanged files retain the previous public proof plus Git blob preservation; all child HTML and new private source projections checked."
   }
 }
