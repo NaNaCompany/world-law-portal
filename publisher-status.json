@@ -8,29 +8,29 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 3737,
+  "aggregateAdditionalForeignDocuments": 4197,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 3771,
+  "aggregateLawDocuments": 4231,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
   "jp190RedirectPages": 190,
   "routingManifest": "jp190-routes.json",
   "fullSplitComplete": false,
-  "externalLawDocuments": 1254,
-  "externalJp02Documents": 1064,
+  "externalLawDocuments": 1714,
+  "externalJp02Documents": 1524,
   "japaneseEditionCoverage": {
-    "uniqueLawIDs": 1644,
-    "editionPages": 1654,
-    "currentEditionsMatchedToCensus": 1644,
+    "uniqueLawIDs": 2104,
+    "editionPages": 2114,
+    "currentEditionsMatchedToCensus": 2104,
     "currentEditionsBeforeBatch": 580,
-    "scopeAsOf": "2026-12-13T03:01:48.544235+00:00",
-    "scope": "Earlier dated national baseline and per-document observations retained. New Act snapshots match the separately observed official Act inventory dated 2026-12-13. Official Act inventory freshly fetched for this batch at 2026-12-13T03:01:48.544235+00:00. Prior documents and other law types were not refreshed. Not certification of national coverage or legal force.",
-    "newlyCoveredLawIDs": 1054,
+    "scopeAsOf": "2026-12-13T03:07:19.788534+00:00",
+    "scope": "Earlier dated national baseline and per-document observations retained. New Act snapshots match the separately observed official Act inventory dated 2026-12-13. Official Act inventory freshly fetched for this batch at 2026-12-13T03:07:19.788534+00:00. Prior documents and other law types were not refreshed. Not certification of national coverage or legal force.",
+    "newlyCoveredLawIDs": 1514,
     "additionalNewerEditions": 10,
     "observationScope": {
       "earliest": "2026-11-11T01:51:36.172244+00:00",
-      "latest": "2026-12-13T03:01:48.544235+00:00",
+      "latest": "2026-12-13T03:07:19.788534+00:00",
       "observations": [
         "2026-11-11T01:51:36.172244+00:00",
         "2026-11-11T02:53:12.314745+00:00",
@@ -43,24 +43,25 @@
         "2026-11-14T06:46:06.923687+00:00",
         "2026-12-13T02:47:18.849781+00:00",
         "2026-12-13T02:55:51.623099+00:00",
-        "2026-12-13T03:01:48.544235+00:00"
+        "2026-12-13T03:01:48.544235+00:00",
+        "2026-12-13T03:07:19.788534+00:00"
       ],
       "meaning": "Per-document dated API metadata observations; no certification of current legal force."
     },
     "baselineMeaning": "currentEditionsBeforeBatch=580 is the original pre-JP02-series current-edition baseline, not the prior incremental batch. newlyCoveredLawIDs and additionalNewerEditions are cumulative across JP02 batches.",
     "incrementalBatch": {
-      "newlyCoveredLawIDs": 250,
+      "newlyCoveredLawIDs": 460,
       "additionalNewerEditions": 0,
-      "previousUniqueLawIDs": 1394,
-      "previousEditionPages": 1404
+      "previousUniqueLawIDs": 1644,
+      "previousEditionPages": 1654
     }
   },
   "jp02LatestDeploymentReceipt": {
-    "commit": "ad7b6bf3155bd1f4c4205ab3db82ae7601ae97fd",
-    "checkedAt": "2026-12-13T03:08:17.7774331Z",
-    "publicFilesChecked": 268,
-    "newLawPages": 250,
+    "commit": "289b228daed31463a5c07b9152ebd19204ecb04f",
+    "checkedAt": "2026-12-13T03:20:27.5600820Z",
+    "publicFilesChecked": 478,
+    "newLawPages": 460,
     "verificationScope": "New/changed public files and unchanged-page samples. Prior unchanged public bytes are covered by the previous exact-commit verification plus Git blob preservation. All child HTML was checked statically.",
-    "proofSha256": "02cc75bc24ecb526227a94d159e12cc23a63c79f9cd1e792ac27ce880416258c"
+    "proofSha256": "0bac5ce9c548216b762b991b5aab303895cf9a4cff25f246a349d4258a2153c8"
   }
 }
