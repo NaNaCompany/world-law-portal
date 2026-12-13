@@ -102,3 +102,9 @@
 - Child 9943c3d2a1f9b11dc9cfce366382c802bad71923 was Pages built and 519 new/changed files and preserved-page samples matched committed bytes before connecting. Prior unchanged public bytes are covered by the previous exact-commit release and Git hashes.
 - Japanese collection: 3854 distinct law IDs / 3893 editions. The prior 500 JP03 source records retain an extra immutable prefix hash; JP02 validators/provenance, Act audit and existing legal HTML remain unchanged.
 - Four-language lists, existing templates, publisher scripts, banner and canonical sitemaps retained. New dated CabinetOrder observation: 2026-12-13T04:53:50.724256+00:00. Previous document dates retained; partial reproduction, no national completeness, legal-force or indexing certification.
+
+## 2026-12-13 — Connect 564 more verified CabinetOrder snapshots in JP03
+
+- Child 165202d58f495f18ec6e61d74e6b847b16e6b461 was Pages built and 582 new/changed files and preserved-page samples matched committed bytes before connecting. Prior unchanged public bytes are covered by the previous exact-commit release and Git hashes.
+- Japanese collection: 4418 distinct law IDs / 4457 editions. The prior 1000 JP03 source records retain an extra immutable prefix hash; JP02 validators/provenance, Act audit and existing legal HTML remain unchanged.
+- Four-language lists, existing templates, publisher scripts, banner and canonical sitemaps retained. New dated CabinetOrder observation: 2026-12-13T05:12:38.883382+00:00. Previous document dates retained; partial reproduction, no national completeness, legal-force or indexing certification.
