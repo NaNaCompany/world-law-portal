@@ -1,11 +1,12 @@
 import assert from 'node:assert/strict';
 import crypto from 'node:crypto';
 const hash=x=>crypto.createHash('sha256').update(x).digest('hex');
-const approvedRecordsSha256="3075c762d67730bbc55b798fba3ee62ff08d52b9dfd78b549e707b95214a7ad6";
+const approvedRecordsSha256="9d15c96c06f3154e72e9d92e5611993bcc05f4dfc80d088fb4267c7db2ea8005";
 export async function validateJp04Editions(read,registry){
  const records=registry.documents.filter(d=>d.repository==='world-law-jp-04');
  assert(records.length>0,'The connected JP04 corpus must not be empty');
  assert.equal(hash(JSON.stringify(records)),approvedRecordsSha256,'Exact reviewed JP04 source records required');
+ assert.equal(hash(JSON.stringify(records.slice(0,1000))),"3075c762d67730bbc55b798fba3ee62ff08d52b9dfd78b549e707b95214a7ad6","Previous 1000 approved JP04 source records unchanged");
  assert.equal(hash(JSON.stringify(records.slice(0,500))),"b0be596c678e6ba33d4e8456db619fe7a34737f7310c60da9c67657a2c2529bd","Previous 500 approved JP04 source records unchanged");
  const old=JSON.parse(await read('catalog.json'));const baseline=[...(Array.isArray(old)?old:old.documents),...registry.documents.filter(d=>d.repository!=='world-law-jp-04')];
  const existing=new Set(baseline.filter(d=>d.country==='JP').map(d=>d.lawIdentifier||((d.sourcePage||d.sourceData||'').match(/\/(?:law|law_data)\/([0-9A-Z]{15})/)||[])[1]).filter(Boolean));
