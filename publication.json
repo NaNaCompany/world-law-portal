@@ -31,10 +31,10 @@
   ],
   "lastAdditionAt": "2026-12-13T11:47:44.338144+00:00",
   "additionsCatalogDocuments": 8806,
-  "aggregateAdditionalForeignDocuments": 11223,
+  "aggregateAdditionalForeignDocuments": 11723,
   "localLawDocuments": 2517,
   "externalJp190Documents": 190,
-  "aggregateLawDocuments": 11257,
+  "aggregateLawDocuments": 11757,
   "localAdditionsCatalogDocuments": 166,
   "externalAdditionsCatalogDocuments": 8640,
   "aggregateAdditionsCatalogDocuments": 8806,
@@ -199,7 +199,32 @@
       "sourceScope": "Official-portal non-authentic consolidated legislative wording; original German, partial reproduction; no national completeness, legal-force or indexing claim.",
       "liveReceiptSha256": "931f8039c89a7d21b55f4af2f5fbf09286f3cf7a32b9b4909157ee2a1a33432b",
       "publicFilesVerified": 225
+    },
+    {
+      "country": "DE",
+      "repository": "world-law-de",
+      "verifiedCommit": "1d069a26a4db50f93c3cccf99b95ab393b642b4b",
+      "verifiedAt": "2026-12-13T12:47:09.923647+00:00",
+      "catalogUrl": "https://nanalab.kr/world-law-de/catalog-shards/de-20261213-batch2.json",
+      "catalogSha256": "164504c67fa1aced9ff06b92c898c43b692cae35a88160261d2d30ea91ce2565",
+      "catalogBytes": 8777176,
+      "recordsSha256": "bc51d5b2a1f672e61f22761287f75b5cc7d54ba5a0d4db14277e157d0983687d",
+      "documents": 500,
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es",
+        "de"
+      ],
+      "languagePaths": {
+        "ko": ""
+      },
+      "sourceScope": "Reviewed500 additional official-portal German statutory/ordinance/decree/notice snapshots; original German, partial non-authentic consolidation. One official-source heading/metadata excerpt is labelled. No national completeness or current legal-force certification.",
+      "sourceReviewSha256": "f0fdc3f4580e1410c97424a6cc2cf4fab8e9b911a44706b749763ed764bc1f1c",
+      "liveReceiptSha256": "b871d98f161169cc2b224431b5f6075c2bacc8ddf17ef3e08186800cb6f8212c",
+      "publicFilesVerified": 1226
     }
   ],
-  "additionalCountryDirectoryDocuments": 100
+  "additionalCountryDirectoryDocuments": 600
 }

@@ -212,3 +212,9 @@
 
 - Child cb62e2a21b6cb53fa018f08874c08697384f7cbe exact Pages built and all225 public files matched committed bytes before changing the descriptor. The100 source records and catalog bytes are identical to the earlier release; only the location moves to `https://nanalab.kr/world-law-de/catalog-shards/de-initial-20261213-batch1.json`.
 - This preparatory storage migration allows later selected additions without breaking the earlier parent SHA pin. All original HTML, sources, Japanese catalog/provenance pins, law counts, publisher integrations, main cards and sitemap URLs remain unchanged. No new legal content or coverage claim.
+
+## 2026-12-13 — Connect500 more verified German snapshots
+
+- Child 1d069a26a4db50f93c3cccf99b95ab393b642b4b exact Pages built and every1226 public file matched committed bytes before connecting. Germany now has600 selected records in immutable100+500 catalogs. Previous100-record descriptor, source hashes, law pages, Japan catalogs/pins and original observation dates retained.
+- New500:157 acts,284 ordinances,52 official notices,7 individually inspected official decrees;146,292 retained leaves,9,245 exact-position omissions. One heading/metadata-only source excerpt is explicitly labelled; no missing statutory text reconstructed.
+- All prior root source checks remain, with complete600-record German hashes/counts/links/type/duplicate checks; the earlier100-record descriptor has an additional immutable prefix pin. Existing publisher integrations, central banner, canonical sitemaps and templates retained. No national completeness, legal-force, browser-rendering, ad-delivery or indexing certification.
