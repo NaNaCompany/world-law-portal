@@ -304,3 +304,11 @@ Verified child: bc3f064ad3476eba29597fd7449e49112af6f532; public files: 2029
 - Both older repositories,1000previous de03lawHTML,13oldcatalogdescriptors/rawpins,all historical pages,old publication crosslinks,Japan9001/9040 and root8336nonlandingHTML remain unchanged.4publisher integrations/GTMnoscript/sharedbanner/localguard retained. Existingde03map grows1005to1505URLs;no new app card or duplicate sitemap address. No national completeness,current force,humanlegalreview,actual ad delivery or indexing guarantee.
 
 Verified child: 43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee; public files: 3031
+
+## 2026-12-14 — Connect55reviewed German official-source snapshots
+
+- Exact childGit/Pages/allpublicHTTP verified before connection. New55:52retained bodies/3actual source absences,including2factual-only tariff/implementing headings whose unprovided body/type/rights remain unapproved. Germany6155source identities/6167renderings/6182HTML,5981preferred bodies/174excerpts including17factual headings;12historical processing corrections preserved. This completes rows of the retained dated6155entry inventory,not national completeness.
+-55official XML/ZIP/own form/3actual public-service delegation clauses/statutory self-identification/reuse/edition and body projections verified against6100sources+12variants.19369retained leaves/1918position omissions;7compoundpre formula blocks omitted entirely with internal variables,units,conditions/assumptions and private-standard references. No private standard or absent body reconstructed/licensed by default.
+- Prior1500de03lawHTML,3catalogs/semantic plans,14descriptor/rawpins,both older repositories,all old histories/WRVpartial1919constitution/1987differentcountry scopes,Japan9001/9040 and root8336nonlandingHTML unchanged.4publisher integrations/noscript/sharedbanner/localguard retained. Existingde03map1505to1560URLs;no duplicate app card or map address. No currentforce,humanlegalreview,ad delivery or indexing guarantee.
+
+Verified child: 6b57be4ea7aaf632ca8ab000bcd91e31458a733a; public files: 3143
