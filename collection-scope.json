@@ -15,11 +15,11 @@
       "status": "partial",
       "scope": "미국 연방 법률 원문 발췌 및 법률편집물 각 1건. 주법·규칙 전수 제외",
       "bulk": "https://www.govinfo.gov/bulkdata/",
-      "addedDocuments": 151,
+      "addedDocuments": 209,
       "addedDocumentScope": "Only individually listed original-language source snapshots in additions-catalog.json; not the full national corpus, not a certified statement of current force.",
       "additionsCatalog": "additions-catalog.json",
       "retainedLocalAddedDocuments": 112,
-      "additionalDirectoryDocuments": 39,
+      "additionalDirectoryDocuments": 97,
       "additionalDirectorySourceUnit": "U.S.Code section",
       "additionalDirectories": [
         {
@@ -49,9 +49,37 @@
           "liveReceiptSha256": "7f9eb74d0865788778c0cd1751631112a91a21cbc6667b7c4d3a9b28ea77200c",
           "publicFilesVerified": 103,
           "sourceScope": "39own original-English positive-law U.S.Code Title1sections from official OLRC releaseOnline@119-154.14note-contained sections not promoted to code pages.31307retained non-whitespace statutory characters,631source leaves/59position omissions,official39HTML/XML agreement and scoped legislative-government reuse verified. All114earlier U.S.records/historical pages and alllegacyDE/JPdescriptors preserved. Release label,XML-created and retrieval facts distinct;not39wholeActs,newlegalamendments,nationalcoverage or current-force certification."
+        },
+        {
+          "country": "US",
+          "repository": "world-law-us",
+          "sourceFamily": "OLRC-USLM-positive-law-code-sections",
+          "verifiedCommit": "12d40d4b78c289c66ef3f3cc16fbc14dd2651beb",
+          "verifiedAt": "2026-12-14T02:15:37.338442+00:00",
+          "catalogUrl": "https://nanalab.kr/world-law-us/catalog-shards/us-title3-pl119-154-20261214.json",
+          "catalogSha256": "45b4bcf6aca55b6980977b15e7bed64e7abe4a0e72edf94bd0f1ef5c4700f8f1",
+          "catalogBytes": 431819,
+          "recordsSha256": "b4712cc0d55420f64c27a0ab4087435da57b4060180d91046842e300b0af1e60",
+          "documents": 58,
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es"
+          ],
+          "languagePaths": {
+            "ko": "",
+            "en": "en/",
+            "zh": "zh/",
+            "es": "es/"
+          },
+          "sourceReviewSha256": "d0e2008c589b85583a45046ed2a83e02e0e85b12b24968f7c97bb8f54b6dfa05",
+          "liveReceiptSha256": "41b1e3b6b603e136b64ca7b2e1f9478058af04e16d07b0352d386971b34d06db",
+          "publicFilesVerified": 221,
+          "sourceScope": "58own original-English positive-law U.S.Code Title3sections from official OLRC releaseOnline@119-154;all64own candidates assessed.6empty repealed placeholders and24note-contained sections not counted as statutory body pages.71075retained non-whitespace statutory characters,2303source leaves/110position omissions;all58officialHTMLstatutory containers/XML/own1948enactment/scopedreuse/duplicates reviewed. Existing39Title1pages/catalog and114earlierUSrecords/history preserved. Source-created/release/retrieval/individual commencement distinct;not58wholeActs,newlegalamendments,nationalcoverage or currentforce certification."
         }
       ],
-      "additionalDirectoryScope": "39original English Title1sections fromOLRCOnline@119-154;earlier2base/112local additions and source history remain unchanged. Not complete national coverage."
+      "additionalDirectoryScope": "97original English Title1and3sections fromOLRCOnline@119-154;earlier2base/112local additions and all source history retained.6empty repealed placeholders not counted as body pages. Not complete national coverage."
     },
     {
       "country": "ES",

@@ -326,3 +326,8 @@ Verified child: 19af0520cd4e079ca1c9ce1e42eba78daa8caa20; public files: 3153
 - EarlierU.S.114records/all historical pages/root8336nonlandingHTML and all16German descriptors/rawpins/Japanese9001IDs/9040editions preserved. Added a separate additional-country source validator without relaxing any oldcountry/source/partial-constitution/same-wording distinction.4rootlanguage directories link all39newsections. All publisher integrations/noscript/banner/localguard remain.
 - Existing rootcanonicalmap/robots/oldlawpages unchanged;the main sitemap index will register the new childleaf after parent live proof. No national-completeness,current-force,independent human legal-review,ad-delivery or indexing guarantee.
 Verified child: cbf7cb1904bdbbda7717c6798cae8278e912a40d
+
+## 2026-12-14 — Add58verified Title3code sections
+
+- Child 12d40d4b78c289c66ef3f3cc16fbc14dd2651beb exactPages/all221publicHTTPentities verified before connection.58nonempty own sections/71075statutory characters/2303source leaves/110omission positions.6empty repealed placeholders and24note-contained sections not counted as body pages.97USdirectory sections total. Own1948enactment/scopedreuse/official58HTMLstatutory containers/XML/ZIP/edition/body/duplicates verified.
+- Original39Title1bodyHTML/catalog/descriptor and exact validator unchanged;new boundedTitle3validator plus combined exactmetadata wrapper. All16DEdescriptors/6170records/JP9001IDs9040editions/root8336nonlandingHTML/previousUS114andhistory retained. OriginalJP190validator changes only module import path;other guards unchanged. All4publisher tags/noscript/banner/localguard remain. No currentforce/nationalcompleteness/humanreview/ad delivery/indexing guarantee.
