@@ -15,11 +15,11 @@
       "status": "partial",
       "scope": "미국 연방 법률 원문 발췌 및 법률편집물 각 1건. 주법·규칙 전수 제외",
       "bulk": "https://www.govinfo.gov/bulkdata/",
-      "addedDocuments": 9545,
+      "addedDocuments": 11230,
       "addedDocumentScope": "Only individually listed original-language source snapshots in additions-catalog.json; not the full national corpus, not a certified statement of current force.",
       "additionsCatalog": "additions-catalog.json",
       "retainedLocalAddedDocuments": 112,
-      "additionalDirectoryDocuments": 9433,
+      "additionalDirectoryDocuments": 11118,
       "additionalDirectorySourceUnit": "U.S.Code section",
       "additionalDirectories": [
         {
@@ -329,9 +329,37 @@
           "liveReceiptSha256": "5f893c8738d9a0db9206e9de4150b96f382bee2f73e9cfe2f170a1ba7055f9c7",
           "publicFilesVerified": 2083,
           "sourceScope": "1028 original-English Title2 non-positive-law code snapshots,1028identifiers and1028bodyhashes. Not whole Acts or an entire title enacted as one Act. All official own body and credit containers,scoped government-text reuse,context,version,duplicates and exact projection verified. Printed24 Revised Statutes citations preserved without invented Public Law links or individual enactment dates. Exact comparison-only reference presentation policies preserve source wording and mixed6314 operative B/C tail.1463270nonwhitespacecharacters/40668retainedleaves/2059omissions/60negativechecks. Two normative table omissions create two partial pages.584empty status blocks and26note-contained sections not body pages. Same appropriation sentence as three earlier Title7 contexts retains identities/citations without asserting unique wording. Previous8405pages/catalogs/renderers/history unchanged. XMLcreation2026-04-17/release2026-12-02/retrieval/commencement distinct. No national completeness,current-force,human review,ad delivery or indexing guarantee."
+        },
+        {
+          "country": "US",
+          "repository": "world-law-us-02",
+          "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+          "verifiedCommit": "de6653e29ec00400c81584508fb34b58554c83cc",
+          "verifiedAt": "2026-12-14T11:09:19.971351+00:00",
+          "catalogUrl": "https://nanalab.kr/world-law-us-02/catalog-shards/us-title12-pl119-154-20261214.json",
+          "catalogSha256": "af31bfc626119f07be979251a44f1fd0ac36425ba95acca1d981209cb82e5e1a",
+          "catalogBytes": 17269425,
+          "recordsSha256": "d2610b365c2b9bac4cd81608ff89d6d5e2c9074e397007b96eb7d221303641e7",
+          "documents": 1685,
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es"
+          ],
+          "languagePaths": {
+            "ko": "",
+            "en": "en/",
+            "zh": "zh/",
+            "es": "es/"
+          },
+          "sourceReviewSha256": "da8ed750e77f674781c5e7e71fb7fabbb2cb71f34bd95ec580dc29d1ba04c4aa",
+          "liveReceiptSha256": "ce1562c840110673558da96a8a6a2240073fc0a39429a2271b9efefed6b8ca53",
+          "publicFilesVerified": 5464,
+          "sourceScope": "1685 original-English Title12 non-positive-law code snapshots/1685identifiers/1674bodyhashes,not wholeActs or one enacted whole title. All own official bodies and original source credits,scoped government-text reuse,context,edition,duplicates and exact source projection checked.13printedR.S.credits including one(part) retain original wording without invented dates/PLlinks.39exact factual reference-number dash differences and4empty repealed subdivision labels/3documents are comparison-only; original XML labels and words remain with disclosure. Four normative tables/3partial pages omitted.314empty statuses/81note-contained sections not bodies.5same-prose groups/16snapshots plus one earlierTitle7 wording preserve distinct contexts/citations.5809788nonwhitespacechars/146627leaves/3711omissions/80sourcecorruption+14combinedactualbodycorruptionchecks.112items/11subitems/3ProvidedThatclauses reviewed. Prior9433originals and all earlier catalogs/renderers/guards/history preserved. OriginalTitle2 strict public assertions replayed over immutable previous bytes; combined2713sources/2717HTML checked. XMLcreation2026-07-23/release2026-12-02/retrieval/commencement distinct. No completeness,currentforce,humanreview,addelivery,indexing guarantee."
         }
       ],
-      "additionalDirectoryScope": "9433 original-English snapshots/9430identifiers/9383retainedbodyhashes across US and US02 storage. Title2 separately stored,non-positive-law compilation.40table-partial pages in total. Prior8405originals/oldroot114/history preserved. Empty status and note-contained sections are not body pages. No national completeness or current-force certification."
+      "additionalDirectoryScope": "11118originalEnglishsnapshots/11115identifiers/11056bodyhashes across US+US02 storage,with all12Titlepackages. Title12 non-positive compilation.43table-partial pages in total. Prior9433originals/rootUS114/history preserved;status-only/note-contained notbodypages. No national completeness/current-force certification."
     },
     {
       "country": "ES",
