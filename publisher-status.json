@@ -8,9 +8,9 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 28411,
+  "aggregateAdditionalForeignDocuments": 28476,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 28445,
+  "aggregateLawDocuments": 28510,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
@@ -865,10 +865,38 @@
       "liveReceiptSha256": "ce1562c840110673558da96a8a6a2240073fc0a39429a2271b9efefed6b8ca53",
       "publicFilesVerified": 5464,
       "sourceScope": "1685 original-English Title12 non-positive-law code snapshots/1685identifiers/1674bodyhashes,not wholeActs or one enacted whole title. All own official bodies and original source credits,scoped government-text reuse,context,edition,duplicates and exact source projection checked.13printedR.S.credits including one(part) retain original wording without invented dates/PLlinks.39exact factual reference-number dash differences and4empty repealed subdivision labels/3documents are comparison-only; original XML labels and words remain with disclosure. Four normative tables/3partial pages omitted.314empty statuses/81note-contained sections not bodies.5same-prose groups/16snapshots plus one earlierTitle7 wording preserve distinct contexts/citations.5809788nonwhitespacechars/146627leaves/3711omissions/80sourcecorruption+14combinedactualbodycorruptionchecks.112items/11subitems/3ProvidedThatclauses reviewed. Prior9433originals and all earlier catalogs/renderers/guards/history preserved. OriginalTitle2 strict public assertions replayed over immutable previous bytes; combined2713sources/2717HTML checked. XMLcreation2026-07-23/release2026-12-02/retrieval/commencement distinct. No completeness,currentforce,humanreview,addelivery,indexing guarantee."
+    },
+    {
+      "country": "US",
+      "repository": "world-law-us-02",
+      "sourceFamily": "OLRC-USLM-positive-law-code-sections",
+      "verifiedCommit": "c749837c3900a582690bf55dbd5f8b10a633c630",
+      "verifiedAt": "2026-12-14T11:58:48.019529+00:00",
+      "catalogUrl": "https://nanalab.kr/world-law-us-02/catalog-shards/us-title13-pl119-154-20261214.json",
+      "catalogSha256": "2b9143140132bc2521d57fef12018736fab4f3091fed6b27885249d265463a6f",
+      "catalogBytes": 638872,
+      "recordsSha256": "d5bb9675baa3a0bdb88ce0375ee5d8c67d8d6978a25484664fa9e01c25058ea0",
+      "documents": 65,
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "sourceReviewSha256": "6de0af188b946d4e91c0cac828eabb4e52134809b8edf03b7745edb291ce3f88",
+      "liveReceiptSha256": "272c64236d68e28906361f931d4f502fdce17cce33ed2bda4e815bf3872915f5",
+      "publicFilesVerified": 5603,
+      "sourceScope": "65 original-English Title13 positive-law code snapshots/65identifiers/65bodyhashes,not65wholeActs. Exact own official bodies and source credits,government-text reuse,context,edition,duplicates and source-bound projection verified. Positive-law codification: ActAug31,1954,ch1158,section1,68Stat1012,verified separately against XML summary and actual official FrontMatter without equating their different wording. This does not date all current provisions to1954. XMLcreation2025-08-11T12:10:45,Online@119-154release2026-12-02,retrieval and individual commencement distinct.53558nonwhitespacechars/1215leaves/125omissions/60sourcecorruption+20combinedactualbodycorruptionchecks. No aliases,retainedforeignnodes,retained-body citationexceptions,empty-subdivisionexceptions,tables or partialpages.83sourceCredit factual reference dash mappings are comparison-only;original citations retained.5repealed empty blocks not bodypages. Prior11118originals and all12US descriptors/renderers/guards/history preserved. Original v1/v2 strict public assertions replayed over immutable previous bytes; combined2778sources/2782HTML checked. No completeness,currentforce,humanreview,addelivery,indexing guarantee."
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 11118,
-  "additionalVerifiedDirectoryStatutoryCharacters": 26188144,
+  "additionalVerifiedDirectoryDocuments": 11183,
+  "additionalVerifiedDirectoryStatutoryCharacters": 26241702,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 12
+  "additionalVerifiedDirectorySourcePackages": 13
 }
