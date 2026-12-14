@@ -308,10 +308,10 @@
     },
     {
       "country": "DE",
-      "addedDocuments": 6167,
-      "externalLawDocuments": 6167,
-      "aggregateLawDocuments": 6167,
-      "addedDocumentScope": "6155distinct official-source identities/6167renderings/6182HTML across3German repositories;5981preferred bodies/174excerpts including17factual headings.12processing corrections preserved. New52body records/3actual absences including2factual-only ambiguous underlying works. All retained dated6155inventory rows processed,not national completeness. No missing wording reconstructed,current-force certification or private-standard clearance.",
+      "addedDocuments": 6170,
+      "externalLawDocuments": 6170,
+      "aggregateLawDocuments": 6170,
+      "addedDocumentScope": "6155distinct official-source identities/6170renderings/6185HTML across3German repositories;5984preferred bodies/171excerpts including17factual headings.15processing corrections preserve all older originals. Latest3recoveries retain exact official announcement wording within narrowly reviewed XMLmarkup;not3newlaws,official editions or legal amendments. All retained dated6155inventory rows processed,not national completeness. No missing wording reconstructed,current-force certification or private-standard clearance.",
       "directory": {
         "country": "DE",
         "repository": "world-law-de",
@@ -713,13 +713,41 @@
           "sourceReviewSha256": "1cc3f23e15c80219f737f206c2cf7d8c3b96f13b8dcbe2b99d7b6dadd482848e",
           "liveReceiptSha256": "838e59180745edc90f886e05b81f362ee4de4f3c7350ca3aaaf90b8eb80aa008",
           "publicFilesVerified": 3143
+        },
+        {
+          "country": "DE",
+          "repository": "world-law-de-03",
+          "verifiedCommit": "19af0520cd4e079ca1c9ce1e42eba78daa8caa20",
+          "verifiedAt": "2026-12-14T00:43:45.973539+00:00",
+          "catalogUrl": "https://nanalab.kr/world-law-de-03/catalog-shards/de03-official-announcement-recovery-20261214.json",
+          "catalogSha256": "9ad15667531aa11250d190b4e239fcaee4db429043c7c29dbe24b61348cffb6b",
+          "catalogBytes": 39655,
+          "recordsSha256": "ce6020aa8ac815abc3fe2f31b1dbeeaeb993ef8438487fad95a1e6868dbd6de0",
+          "documents": 3,
+          "recordRole": "rendering-correction",
+          "newOfficialSourceSnapshots": 0,
+          "newLegalAmendments": 0,
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es",
+            "de"
+          ],
+          "languagePaths": {
+            "ko": ""
+          },
+          "sourceScope": "Three separately linked processing corrections of existing German official notice snapshots. Own official promulgation and exact operative wording independently matched to official HTML under UrhG5(1). One precise source/tree/XPath/subtree/text-bound XML noindex exception per source; no general source-annotation inclusion. Original source/XML/ZIP/build/execution/retrieval/edition facts and all previous HTML remain unchanged.1152non-whitespace characters recovered; new official-source IDs/legal amendments0. No current-force certification or private/editorial content clearance.",
+          "sourceReviewSha256": "2be18a8831d689e32744fc4198372f792df236dee003947b29d523c995d1eea5",
+          "liveReceiptSha256": "99734255285c5aca4c2e36551579649124d23fbc3440b59c075aa6f5ae277ab7",
+          "publicFilesVerified": 3153
         }
       ],
-      "retainedNormativeBodyDocuments": 5981,
-      "sourceExcerptDocuments": 174,
+      "retainedNormativeBodyDocuments": 5984,
+      "sourceExcerptDocuments": 171,
       "factualHeadingDocuments": 17,
       "distinctSourceSnapshots": 6155,
-      "correctedRenderingSnapshots": 12
+      "correctedRenderingSnapshots": 15
     }
   ],
   "collectionPolicy": {

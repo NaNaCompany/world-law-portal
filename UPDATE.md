@@ -312,3 +312,10 @@ Verified child: 43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee; public files: 3031
 - Prior1500de03lawHTML,3catalogs/semantic plans,14descriptor/rawpins,both older repositories,all old histories/WRVpartial1919constitution/1987differentcountry scopes,Japan9001/9040 and root8336nonlandingHTML unchanged.4publisher integrations/noscript/sharedbanner/localguard retained. Existingde03map1505to1560URLs;no duplicate app card or map address. No currentforce,humanlegalreview,ad delivery or indexing guarantee.
 
 Verified child: 6b57be4ea7aaf632ca8ab000bcd91e31458a733a; public files: 3143
+
+## 2026-12-14 — Connect3reviewed official-announcement corrections
+
+- Exact childGit/Pages/allpublicHTTP verified before connection. Three same-edition processing corrections recover1152non-whitespace characters of officially promulgated announcement wording,independently matched to officialHTML/UrhG5(1). No global source-annotation inclusion;all3source/tree/position/subtree/text/HTMLproofs pinned. New official-source IDs/legal amendments0.
+- Germany6155source identities/6170renderings/6185HTML,5984preferred bodies/171excerpts including17factual headings;15processing corrections. Prior15catalogdescriptors/rawpins/all oldlawHTML/source facts/WRVpartial1919constitution/1987differentcountry scopes/Japancoverage/root8336nonlandingHTML preserved. All4tags/noscript/banner/localguard retained. No currentforce,nationalcompleteness,humanlegalreview,ad delivery or indexing guarantee.
+
+Verified child: 19af0520cd4e079ca1c9ce1e42eba78daa8caa20; public files: 3153

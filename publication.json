@@ -31,10 +31,10 @@
   ],
   "lastAdditionAt": "2026-12-13T11:47:44.338144+00:00",
   "additionsCatalogDocuments": 8806,
-  "aggregateAdditionalForeignDocuments": 17290,
+  "aggregateAdditionalForeignDocuments": 17293,
   "localLawDocuments": 2517,
   "externalJp190Documents": 190,
-  "aggregateLawDocuments": 17324,
+  "aggregateLawDocuments": 17327,
   "localAdditionsCatalogDocuments": 166,
   "externalAdditionsCatalogDocuments": 8640,
   "aggregateAdditionsCatalogDocuments": 8806,
@@ -552,14 +552,42 @@
       "sourceReviewSha256": "1cc3f23e15c80219f737f206c2cf7d8c3b96f13b8dcbe2b99d7b6dadd482848e",
       "liveReceiptSha256": "838e59180745edc90f886e05b81f362ee4de4f3c7350ca3aaaf90b8eb80aa008",
       "publicFilesVerified": 3143
+    },
+    {
+      "country": "DE",
+      "repository": "world-law-de-03",
+      "verifiedCommit": "19af0520cd4e079ca1c9ce1e42eba78daa8caa20",
+      "verifiedAt": "2026-12-14T00:43:45.973539+00:00",
+      "catalogUrl": "https://nanalab.kr/world-law-de-03/catalog-shards/de03-official-announcement-recovery-20261214.json",
+      "catalogSha256": "9ad15667531aa11250d190b4e239fcaee4db429043c7c29dbe24b61348cffb6b",
+      "catalogBytes": 39655,
+      "recordsSha256": "ce6020aa8ac815abc3fe2f31b1dbeeaeb993ef8438487fad95a1e6868dbd6de0",
+      "documents": 3,
+      "recordRole": "rendering-correction",
+      "newOfficialSourceSnapshots": 0,
+      "newLegalAmendments": 0,
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es",
+        "de"
+      ],
+      "languagePaths": {
+        "ko": ""
+      },
+      "sourceScope": "Three separately linked processing corrections of existing German official notice snapshots. Own official promulgation and exact operative wording independently matched to official HTML under UrhG5(1). One precise source/tree/XPath/subtree/text-bound XML noindex exception per source; no general source-annotation inclusion. Original source/XML/ZIP/build/execution/retrieval/edition facts and all previous HTML remain unchanged.1152non-whitespace characters recovered; new official-source IDs/legal amendments0. No current-force certification or private/editorial content clearance.",
+      "sourceReviewSha256": "2be18a8831d689e32744fc4198372f792df236dee003947b29d523c995d1eea5",
+      "liveReceiptSha256": "99734255285c5aca4c2e36551579649124d23fbc3440b59c075aa6f5ae277ab7",
+      "publicFilesVerified": 3153
     }
   ],
-  "additionalCountryDirectoryDocuments": 6167,
-  "additionalCountryDirectoryNormativeBodyDocuments": 5981,
-  "additionalCountryDirectorySourceExcerpts": 174,
+  "additionalCountryDirectoryDocuments": 6170,
+  "additionalCountryDirectoryNormativeBodyDocuments": 5984,
+  "additionalCountryDirectorySourceExcerpts": 171,
   "additionalCountryDirectoryFactualHeadings": 17,
   "additionalCountryDistinctSourceSnapshots": 6155,
-  "additionalCountryCorrectedRenderings": 12,
-  "newOfficialSourceSnapshotsFromLatestRelease": 55,
+  "additionalCountryCorrectedRenderings": 15,
+  "newOfficialSourceSnapshotsFromLatestRelease": 0,
   "newLegalAmendmentsFromLatestRelease": 0
 }
