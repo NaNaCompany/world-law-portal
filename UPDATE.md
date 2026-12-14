@@ -319,3 +319,10 @@ Verified child: 6b57be4ea7aaf632ca8ab000bcd91e31458a733a; public files: 3143
 - Germany6155source identities/6170renderings/6185HTML,5984preferred bodies/171excerpts including17factual headings;15processing corrections. Prior15catalogdescriptors/rawpins/all oldlawHTML/source facts/WRVpartial1919constitution/1987differentcountry scopes/Japancoverage/root8336nonlandingHTML preserved. All4tags/noscript/banner/localguard retained. No currentforce,nationalcompleteness,humanlegalreview,ad delivery or indexing guarantee.
 
 Verified child: 19af0520cd4e079ca1c9ce1e42eba78daa8caa20; public files: 3153
+
+## 2026-12-14 — Connect39original English U.S.Code Title1sections
+
+- Exact childGit/Pages/all103publicHTTP entities verified before connection.39own code sections,31307retained statutory non-whitespace characters/631source leaves/59omission positions;14note-contained sections do not inflate page count. SourceOLRCOnline@119-154,own positive-law title/enactment/reuse/XML/HTML/source-version/duplicate evidence reviewed. Not39wholeActs or newlegalamendments.
+- EarlierU.S.114records/all historical pages/root8336nonlandingHTML and all16German descriptors/rawpins/Japanese9001IDs/9040editions preserved. Added a separate additional-country source validator without relaxing any oldcountry/source/partial-constitution/same-wording distinction.4rootlanguage directories link all39newsections. All publisher integrations/noscript/banner/localguard remain.
+- Existing rootcanonicalmap/robots/oldlawpages unchanged;the main sitemap index will register the new childleaf after parent live proof. No national-completeness,current-force,independent human legal-review,ad-delivery or indexing guarantee.
+Verified child: cbf7cb1904bdbbda7717c6798cae8278e912a40d

@@ -31,10 +31,10 @@
   ],
   "lastAdditionAt": "2026-12-13T11:47:44.338144+00:00",
   "additionsCatalogDocuments": 8806,
-  "aggregateAdditionalForeignDocuments": 17293,
+  "aggregateAdditionalForeignDocuments": 17332,
   "localLawDocuments": 2517,
   "externalJp190Documents": 190,
-  "aggregateLawDocuments": 17327,
+  "aggregateLawDocuments": 17366,
   "localAdditionsCatalogDocuments": 166,
   "externalAdditionsCatalogDocuments": 8640,
   "aggregateAdditionsCatalogDocuments": 8806,
@@ -589,5 +589,39 @@
   "additionalCountryDistinctSourceSnapshots": 6155,
   "additionalCountryCorrectedRenderings": 15,
   "newOfficialSourceSnapshotsFromLatestRelease": 0,
-  "newLegalAmendmentsFromLatestRelease": 0
+  "newLegalAmendmentsFromLatestRelease": 0,
+  "verifiedAdditionalCountryDirectories": [
+    {
+      "country": "US",
+      "repository": "world-law-us",
+      "sourceFamily": "OLRC-USLM-positive-law-code-sections",
+      "verifiedCommit": "cbf7cb1904bdbbda7717c6798cae8278e912a40d",
+      "verifiedAt": "2026-12-14T01:31:36.857750+00:00",
+      "catalogUrl": "https://nanalab.kr/world-law-us/catalog-shards/us-title1-pl119-154-20261214.json",
+      "catalogSha256": "24d83a60f762eeb152b6bba2f0df2ba9e9ab09607811b76fe98d42365fd90aec",
+      "catalogBytes": 279855,
+      "recordsSha256": "5ecd582998711291b248ae273d2d5f2ca303ab64194dc379fe16ccdbc2f2c083",
+      "documents": 39,
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "sourceReviewSha256": "c34d06679dd1ffd72086c15d3fb3c0d71ae7bad33b94be53845beb4c6b9997ce",
+      "liveReceiptSha256": "7f9eb74d0865788778c0cd1751631112a91a21cbc6667b7c4d3a9b28ea77200c",
+      "publicFilesVerified": 103,
+      "sourceScope": "39own original-English positive-law U.S.Code Title1sections from official OLRC releaseOnline@119-154.14note-contained sections not promoted to code pages.31307retained non-whitespace statutory characters,631source leaves/59position omissions,official39HTML/XML agreement and scoped legislative-government reuse verified. All114earlier U.S.records/historical pages and alllegacyDE/JPdescriptors preserved. Release label,XML-created and retrieval facts distinct;not39wholeActs,newlegalamendments,nationalcoverage or current-force certification."
+    }
+  ],
+  "additionalVerifiedDirectoryDocuments": 39,
+  "additionalVerifiedDirectoryStatutoryCharacters": 31307,
+  "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
+  "additionalVerifiedDirectorySourcePackages": 1
 }
