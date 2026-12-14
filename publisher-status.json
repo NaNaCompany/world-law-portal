@@ -8,9 +8,9 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 18566,
+  "aggregateAdditionalForeignDocuments": 19118,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 18600,
+  "aggregateLawDocuments": 19152,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
@@ -641,10 +641,38 @@
       "liveReceiptSha256": "944521969368957c4bbc01b57d0684574d0fb810e1f6239b8cd7b0ddfde91a1c",
       "publicFilesVerified": 2581,
       "sourceScope": "1129 original-English Title5 source snapshots,1127 code identifiers/1116 distinct retained wordings,OLRCOnline@119-154. All1129actual official ownHTMLcontainers/rights/edition/projections checked.2same-numbered enactment pairs and9same-prose context groups22records retained;no latest-wins deletion.72578retained leaves/2331source-position omissions/12tables in9partial pages.193note-contained sections/34empty status blocks not ownbody pages.10marked government factual inline repeal notices are not certified operative wording. Exact source-tree/QName/URL-pinned renderer;retainedforeignnodes0. All144previous original bodyHTML/3catalogs/renderers/oldUS114/history preserved. Source-created/release/retrieval/commencement distinct;no nationalcoverage/currentforce/humanlegalreview/indexing guarantee."
+    },
+    {
+      "country": "US",
+      "repository": "world-law-us",
+      "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+      "verifiedCommit": "bb7cf50da700189bb22fa72693250d80efa9e9dc",
+      "verifiedAt": "2026-12-14T04:12:44.851704+00:00",
+      "catalogUrl": "https://nanalab.kr/world-law-us/catalog-shards/us-title6-pl119-154-20261214.json",
+      "catalogSha256": "188b9f05374963b814ec16e37ec949c6d4600b5eb003fde8b20769fb1d4d891c",
+      "catalogBytes": 5306487,
+      "recordsSha256": "c407b8dcc234f029ffd1c7be3e24cab1084cc4b178ab3b7ba6fc7e769335d755",
+      "documents": 552,
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "sourceReviewSha256": "ecebc281417df3d5d6043c3b2de4ba91705a5438fc4fdecedcc786306b16e3e9",
+      "liveReceiptSha256": "1337a43b485c4cde89547311d97ddd418f90df8ec64f019d96e364fda881d702",
+      "publicFilesVerified": 3691,
+      "sourceScope": "552 original-English Title6 code compilation snapshots/552identifiers/552distinct retained wordings,OLRCOnline@119-154. Source metadata is nonpositive law;the entire title is not claimed enacted as positive law. All552actual ownofficialHTMLcontainers and factual sourceCredit containers/XML/rights/edition/projections/duplicates checked. Four real index address aliases preserve original sourceIDs/words;initial403retained and identicalnormalrequest succeeded.50071retained leaves/1105omissions;no normative tables/media omitted in these552bodies.61note-contained sections/17emptyphysical status blocks not newbody pages.38reviewed hierarchy containers;strict originalUSLMnamespace and552exactsource-tree/officialURLpins. Old1273bodyHTML/fourcatalogs/renderers/Title5helper/oldUS114/history retained. Original source-created/release/retrieval/commencement distinct;no nationalcoverage/currentforce/humanreview/indexing guarantee."
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 1273,
-  "additionalVerifiedDirectoryStatutoryCharacters": 2670896,
+  "additionalVerifiedDirectoryDocuments": 1825,
+  "additionalVerifiedDirectoryStatutoryCharacters": 4197747,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 4
+  "additionalVerifiedDirectorySourcePackages": 5
 }
