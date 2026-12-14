@@ -31,10 +31,10 @@
   ],
   "lastAdditionAt": "2026-12-13T11:47:44.338144+00:00",
   "additionsCatalogDocuments": 8806,
-  "aggregateAdditionalForeignDocuments": 25698,
+  "aggregateAdditionalForeignDocuments": 26726,
   "localLawDocuments": 2517,
   "externalJp190Documents": 190,
-  "aggregateLawDocuments": 25732,
+  "aggregateLawDocuments": 26760,
   "localAdditionsCatalogDocuments": 166,
   "externalAdditionsCatalogDocuments": 8640,
   "aggregateAdditionsCatalogDocuments": 8806,
@@ -870,10 +870,38 @@
       "liveReceiptSha256": "de9dbdae976a1145b7d1ed017cbbdd4b96dc460f4eb567b6739f25182389eaaa",
       "publicFilesVerified": 16881,
       "sourceScope": "278 original-English positive-law Title11 snapshots / 278 identifiers / 277 retained body hashes, OLRC Online@119-154. Title codification P.L.95-598,titleI,s101,November6,1978 is distinct from later enactments and amendments. All278 official own bodies and original source-credit containers, scoped reuse, context, editions, duplicates and exact projection verified. One exact factual repeal-reference presentation case; original wording unchanged. 607128 nonwhitespace characters,16692 retained leaves,584 omissions; no new normative tables,figures,formulas or partial pages. Two repealed status blocks and two note-contained sections are not body pages. Identical prose in753/767 retains separate legal identities/context/citations. Seventeen source items,517 foreign nodes entirely inside omitted notes,278 exact tree/URL pins and60 corruption cases checked. Earlier8127 bodies/nine catalogs/renderers/helpers/history preserved. XML creation2026-11-13T01:13:27/release2026-12-02/retrieval/commencement distinct. No national completeness,current-force,human review,ad delivery or indexing guarantee."
+    },
+    {
+      "country": "US",
+      "repository": "world-law-us-02",
+      "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+      "verifiedCommit": "f05a277f078a86dd5fe2c2cc568ff67f8fec3889",
+      "verifiedAt": "2026-12-14T10:19:25.344108+00:00",
+      "catalogUrl": "https://nanalab.kr/world-law-us-02/catalog-shards/us-title2-pl119-154-20261214.json",
+      "catalogSha256": "0d2dcf3ad9aaefc59e51fd5d4d0d007a24351e31974ad2f47c348961a4caf3b6",
+      "catalogBytes": 9916819,
+      "recordsSha256": "a183f4be59c6359cda3a536bca9a467ddd22d9a3a3b2320fa5b1ac497d720f93",
+      "documents": 1028,
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "sourceReviewSha256": "9626e20ef71c87a82ec3fca3143f5e6619a72871d934fdfa33ef5fc2a3701910",
+      "liveReceiptSha256": "5f893c8738d9a0db9206e9de4150b96f382bee2f73e9cfe2f170a1ba7055f9c7",
+      "publicFilesVerified": 2083,
+      "sourceScope": "1028 original-English Title2 non-positive-law code snapshots,1028identifiers and1028bodyhashes. Not whole Acts or an entire title enacted as one Act. All official own body and credit containers,scoped government-text reuse,context,version,duplicates and exact projection verified. Printed24 Revised Statutes citations preserved without invented Public Law links or individual enactment dates. Exact comparison-only reference presentation policies preserve source wording and mixed6314 operative B/C tail.1463270nonwhitespacecharacters/40668retainedleaves/2059omissions/60negativechecks. Two normative table omissions create two partial pages.584empty status blocks and26note-contained sections not body pages. Same appropriation sentence as three earlier Title7 contexts retains identities/citations without asserting unique wording. Previous8405pages/catalogs/renderers/history unchanged. XMLcreation2026-04-17/release2026-12-02/retrieval/commencement distinct. No national completeness,current-force,human review,ad delivery or indexing guarantee."
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 8405,
-  "additionalVerifiedDirectoryStatutoryCharacters": 18915086,
+  "additionalVerifiedDirectoryDocuments": 9433,
+  "additionalVerifiedDirectoryStatutoryCharacters": 20378356,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 10
+  "additionalVerifiedDirectorySourcePackages": 11
 }
