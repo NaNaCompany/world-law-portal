@@ -31,10 +31,10 @@
   ],
   "lastAdditionAt": "2026-12-13T11:47:44.338144+00:00",
   "additionsCatalogDocuments": 8806,
-  "aggregateAdditionalForeignDocuments": 38262,
+  "aggregateAdditionalForeignDocuments": 39826,
   "localLawDocuments": 2517,
   "externalJp190Documents": 190,
-  "aggregateLawDocuments": 38296,
+  "aggregateLawDocuments": 39860,
   "localAdditionsCatalogDocuments": 166,
   "externalAdditionsCatalogDocuments": 8640,
   "aggregateAdditionsCatalogDocuments": 8806,
@@ -1328,10 +1328,70 @@
       },
       "directorySitemapSha256": "8144c0c18c2e5a7d2c29429ecf3eda3249be5cdb2a8788f9a124731671eecfa4",
       "directorySitemapBytes": 99204
+    },
+    {
+      "repository": "world-law-us-04",
+      "country": "US",
+      "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+      "verifiedCommit": "71220f4c690c90a9dc9fe7fce2d52c495043e83b",
+      "verifiedAt": "2026-12-14T20:38:50.153085+00:00",
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "catalogUrl": "https://nanalab.kr/world-law-us-04/catalog-shards/us-title20-pl119-154-20261215.json",
+      "catalogSha256": "17afec9891bf7880a4fb9c904946872f697559dddadc3eba720de634b827459e",
+      "catalogBytes": 18947451,
+      "recordsSha256": "69713b8ffcd4abbf5ce817d891f6efb608d4c3453085baf6850272048d36e169",
+      "documents": 1564,
+      "sourceReviewSha256": "85cd10831de31a11c71b271fe7d31cccb4977f8e2274d49a6898ac3392278dd0",
+      "liveReceiptSha256": "e9f129fa855a931ca8d1f86666711c1d4c182814d7e00ec78299ba49a159a117",
+      "publicFilesVerified": 3159,
+      "sourceScope": "Official non-positive-law Title20 federal legislative snapshots only. All1564own bodies/headings/credits matched actual official HTML. No title-wide enactment or individual commencement date is inferred;9literal R.S. credits have no invented date or XML ref. XML creation2026-04-17,release current-through2026-12-02,retrieval and individual legal operation remain distinct.154observed official-index address aliases preserve original en-dash source identifiers/numbers.17short factual repeal fields have18source-bound comparison-only references,including one separately identified renumbering citation;all original words and operative hierarchy remain unchanged. SourceCredit4643factual comparisons are separate.9normative tables in4records are omitted at source positions and explicitly partial.465empty status blocks and92note-contained sections are accounted separately,not reconstructed bodies.23copyright/external-material contexts reproduce only federal legislative wording;no private instructional materials,textbooks,certificates,student data,accessible-format copies,manufacturing data,private works or transferred copyrights are copied or licensed. Six same-prose groups andonecross-old appropriation group preserve distinct credits,programs and statutory contexts;1555exact retained wordings are new to the prior US directory. Source fiscal periods,including2005-2010and2009-plus-five-years,are preserved and do not certify current funding. Eligible enacted notes remain separate intake candidates. No national completeness,current-force,current appropriation,human-review,indexing or ad-delivery guarantee.",
+      "rootDiscoveryMode": "immutable-release-directory",
+      "immutableReleaseBase": "https://nanalab.kr/world-law-us-04/source-releases/us-title20-pl119-154-20261215/",
+      "directorySourceSnapshots": 1564,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "newCodeSectionSnapshots": 1564,
+      "directorySitemapURLs": 1568,
+      "directorySitemapURL": "https://nanalab.kr/world-law-us-04/source-releases/us-title20-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPages": {
+        "ko": {
+          "path": "source-releases/us-title20-pl119-154-20261215/index.html",
+          "sha256": "7fe456b3930241113d853f950bd388879759cd7255c3bca14d335eaf26608e73",
+          "bytes": 581788
+        },
+        "en": {
+          "path": "source-releases/us-title20-pl119-154-20261215/en/index.html",
+          "sha256": "07905cafd7227393a90b0bc423852097046081c6ceef126a9b72c6cf1fcc2376",
+          "bytes": 581737
+        },
+        "zh": {
+          "path": "source-releases/us-title20-pl119-154-20261215/zh/index.html",
+          "sha256": "002394da6d2d938eeaf02cdc726dafcc92568dbeaf107b59627d32d4684123b5",
+          "bytes": 581607
+        },
+        "es": {
+          "path": "source-releases/us-title20-pl119-154-20261215/es/index.html",
+          "sha256": "e8e0a338b9a6895087aedd5b36e05bc17d99ad874398a59b8bab1b27dc711672",
+          "bytes": 581796
+        }
+      },
+      "directorySitemapSha256": "00a814f9a79787396d6a56b994ba7725b8f254bb35c9429dc7b4d72036cad6e5",
+      "directorySitemapBytes": 177819
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 20969,
-  "additionalVerifiedDirectoryStatutoryCharacters": 48233725,
+  "additionalVerifiedDirectoryDocuments": 22533,
+  "additionalVerifiedDirectoryStatutoryCharacters": 52908051,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 20
+  "additionalVerifiedDirectorySourcePackages": 21
 }
