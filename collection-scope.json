@@ -15,11 +15,11 @@
       "status": "partial",
       "scope": "미국 연방 법률 원문 발췌 및 법률편집물 각 1건. 주법·규칙 전수 제외",
       "bulk": "https://www.govinfo.gov/bulkdata/",
-      "addedDocuments": 4721,
+      "addedDocuments": 8239,
       "addedDocumentScope": "Only individually listed original-language source snapshots in additions-catalog.json; not the full national corpus, not a certified statement of current force.",
       "additionsCatalog": "additions-catalog.json",
       "retainedLocalAddedDocuments": 112,
-      "additionalDirectoryDocuments": 4609,
+      "additionalDirectoryDocuments": 8127,
       "additionalDirectorySourceUnit": "U.S.Code section",
       "additionalDirectories": [
         {
@@ -245,9 +245,37 @@
           "liveReceiptSha256": "521ef970b1d1a56b6fde2c003d871434229965bcdd70e79bb15603dc8f9076f1",
           "publicFilesVerified": 9277,
           "sourceScope": "33 original-English positive-law Title9 code snapshots/33 identifiers/33 retained wordings, OLRCOnline@119-154. Title codification note: ActJuly30,1947,ch392,section1,61Stat669; each later enactment/amendment source citation remains distinct. Not every current section is asserted enacted1947. All33 actualownbody/sourceCredit/XML/scopedreuse/context/version/dedup/projection verified, all bodies directly match with no presentation mapping. 429retainedleaves/66sourcepositionomissions, no new normative tables/media/formulas/empty placeholders/note-contained sections or unrecognized retained structures. Exact33source-tree/URLpins and60negativecases, original strict schemas/namespaces unchanged. Initial copied prefix-classifier issue corrected inintake-v2 while original full33source ledger remains preserved. Earlier4576bodypages/sevencatalogs/renderers/helpers/oldUS114/history retained. XMLcreation2025-08-11T12:08:57/release2026-12-02/retrieval/commencement distinct. No nationalcomplete/currentforce/humanreview/ad delivery/indexing guarantee."
+        },
+        {
+          "country": "US",
+          "repository": "world-law-us",
+          "sourceFamily": "OLRC-USLM-positive-law-code-sections",
+          "verifiedCommit": "202d886cec61ff1a9c8ca648ec9dc345febbb2f2",
+          "verifiedAt": "2026-12-14T08:35:48.553960+00:00",
+          "catalogUrl": "https://nanalab.kr/world-law-us/catalog-shards/us-title10-pl119-154-20261214.json",
+          "catalogSha256": "3fdbb99a2296fc308a963c5066295df87470f9ec1bdc0af71b0295efb6572f17",
+          "catalogBytes": 38751972,
+          "recordsSha256": "5f0f3febb3c71fd99195a5de2310976dacd8a754494d7d745a04f557d12be988",
+          "documents": 3518,
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es"
+          ],
+          "languagePaths": {
+            "ko": "",
+            "en": "en/",
+            "zh": "zh/",
+            "es": "es/"
+          },
+          "sourceReviewSha256": "8bcede9b71867c2e236c7891838677c90f5c5bae2cff3ae10e96a3758e6b3ddd",
+          "liveReceiptSha256": "57480538944416701452df8071b597c5cf33b69a7652fba772f3cdea3a336a3e",
+          "publicFilesVerified": 16319,
+          "sourceScope": "3518originalEnglishpositive-lawTitle10codesnapshots/3517identifiers/3507retainedwordings,OLRCOnline@119-154. TitlecodificationActAug10,1956distinctfromlaterenactments. All3518non-tablebodies/3517actualcredits/separate6302enactedbasis/scopedreuse/context/edition/dedup/projectionverified. Two130genactmentsseparatelypreserved;10sameprosecontexts21records. 207947leaves/6973omissions/32tables/22partialpages. FiveomittedformulatablesinthreedocumentsarenotfulltextmatchedtoofficialHTML;completeofficialXMLlinked. Sevenrelocatedfootergroups/nineHTMLparagraphsomitted. 515status-onlyblocksand312notecontainedsectionsnotcountedasbodypages. Originalwordsunchanged;exacttreeURLpins/60negativecases. Earlier4609bodies/eightcatalogs/renderers/helpers/historypreserved. XMLcreated2026-04-17T11:10:48/release2026-12-02/retrieval/commencementdistinct. No nationalcompleteness/currentforce/humanreview/addelivery/indexingguarantee."
         }
       ],
-      "additionalDirectoryScope": "4609original-English source snapshots/4607code identifiers/Title1,3,4,5,6,7,8,9;Title6,7,8nonpositive compilations and positive-lawTitle9 codification identified separately. Sixteen earlier table-partial pages, two earlier same-number pairs and23earlier same-prose context groups preserved. Earlier2base/112local additions/history retained. No empty status or notes counted as newbody pages; no national/currentforce certification."
+      "additionalDirectoryScope": "8127originalEnglishsources/8124codeidentifiers/Title1,3,4,5,6,7,8,9,10; positive/nonpositivecodestatusdistinct.38tablepartialpages,3samenumberpairsand33sameprosegroupspreserved. Earlier2base/112localadditions/historyretained. Noempty/note-sourceblocksaddedasbodypages; no national/currentforcecertification."
     },
     {
       "country": "ES",
