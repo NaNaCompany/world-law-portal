@@ -1,0 +1,40 @@
+// Distinct positive-law Title11 code family; previous positive/nonpositive guards remain unchanged.
+import assert from 'node:assert/strict';
+import crypto from 'node:crypto';
+import fs from 'node:fs/promises';
+import path from 'node:path';
+const sha=v=>crypto.createHash('sha256').update(v).digest('hex');
+const FAMILY='OLRC-USLM-positive-law-code-sections';
+export async function validateTitle11Directories(read,previousRecords){
+ const pub=JSON.parse(await read('publication.json')),status=JSON.parse(await read('publisher-status.json')),descriptors=pub.verifiedAdditionalCountryDirectories;
+ assert.equal(descriptors.length,1);assert.equal(sha(JSON.stringify(descriptors)),'7ed65bb7761a315d9e3add0be142e6b884bde634ff1770f921aeedbf1d7d0650');assert.deepEqual(status.verifiedAdditionalCountryDirectories,descriptors);
+ const dsc=descriptors[0];assert.equal(dsc.repository,'world-law-us');assert.equal(dsc.country,'US');assert.equal(dsc.sourceFamily,FAMILY);assert.equal(dsc.documents,278);assert.match(dsc.verifiedCommit,/^[a-f0-9]{40}$/);
+ assert.equal(dsc.catalogUrl,'https://nanalab.kr/world-law-us/catalog-shards/us-title11-pl119-154-20261214.json');assert.equal(dsc.catalogSha256,'99681b5023ec524cc991de7ac725a08418c2cec3a7bc1a57b464eba662755b3e');assert.equal(dsc.catalogBytes,2778532);
+ assert.deepEqual(dsc.languages,['ko','en','zh','es']);assert.deepEqual(dsc.languagePaths,{ko:'',en:'en/',zh:'zh/',es:'es/'});
+ let raw;if(process.env.NANA_LAW_CATALOG_CACHE)raw=await fs.readFile(path.join(process.env.NANA_LAW_CATALOG_CACHE,dsc.catalogSha256+'.json'));
+ else{const response=await fetch(dsc.catalogUrl,{redirect:'error',signal:AbortSignal.timeout(60000)});assert.equal(response.status,200);assert((response.headers.get('content-type')||'').startsWith('application/json'));raw=Buffer.from(await response.arrayBuffer());}
+ assert.equal(raw.length,dsc.catalogBytes);assert.equal(sha(raw),dsc.catalogSha256);const catalog=JSON.parse(raw.toString('utf8'));
+ assert.equal(catalog.repository,'world-law-us');assert.equal(catalog.country,'US');assert.equal(catalog.sourceFamily,FAMILY);assert.equal(catalog.officialRelease,'Online@119-154');assert.equal(catalog.totalDocuments,278);assert.equal(catalog.distinctCodeSections,278);assert.equal(catalog.distinctRetainedBodyHashes,277);assert.equal(catalog.documents.length,278);assert.equal(sha(JSON.stringify(catalog.documents)),dsc.recordsSha256);
+ const landings=await Promise.all(['','en/','zh/','es/'].map(p=>read(p+'index.html'))),priorIDs=new Set(previousRecords.map(d=>d.id)),priorBodies=new Set(previousRecords.map(d=>d.retainedStatutoryBodySha256||d.textSha256)),priorSources=new Set(previousRecords.map(d=>d.sourceIdentifier));
+ const ids=new Set(),keys=new Set(),sources=new Set(),bodies=new Set(),urls=new Set(),records=[],aliases=[],bodyGroups=new Map();let characters=0,leaves=0,omissions=0,partial=0,tables=0,factualRecords=0;
+ for(const d of catalog.documents){
+  assert.equal(d.country,'US');assert.equal(d.repository,'world-law-us');assert.equal(d.kind,'statutory-code-section');assert.equal(d.documentLanguage,'en');assert.equal(d.codeTitle,11);assert.equal(d.machineTranslation,false);
+  assert(!priorIDs.has(d.id)&&!ids.has(d.id));assert(!priorSources.has(d.sourceIdentifier)&&!sources.has(d.sourceIdentifier));assert(!priorBodies.has(d.retainedStatutoryBodySha256));ids.add(d.id);sources.add(d.sourceIdentifier);bodies.add(d.retainedStatutoryBodySha256);
+  assert.match(d.id,/^us-usc-t11-s[0-9][a-z0-9]*(?:-[a-z0-9]+)*-pl119-154-0f987cd223a7$/);const route=d.id.slice('us-usc-t11-'.length).split('-pl119')[0];assert.equal(d.sourcePage,'https://uscode.house.gov/us/usc/119-154/t11/'+route+'/');assert.equal(d.sourceIdentifier,'/us/usc/t11/s'+d.sectionNumber);
+  assert.equal(d.sourceSnapshotIdentityKey,d.sourceIdentifier+'|'+d.sourceSectionXMLSha256);assert(!keys.has(d.sourceSnapshotIdentityKey));keys.add(d.sourceSnapshotIdentityKey);
+  assert.equal(d.sourceSha256,'0f987cd223a79c5270f7f51230c081c5efab4abf52300064aef35455e47388df');assert.equal(d.archiveSha256,'520e1fc0c5c223719f9a4fe5dca014bb3e743e88dfecc7dc599b21f16abe3d1d');assert.equal(d.sourceData,'https://uscode.house.gov/download/releasepoints/us/pl/119/154/xml_usc11@119-154.zip');
+  assert.equal(d.sourceReleaseIdentifier,'Online@119-154');assert.equal(d.revisionIdentifier,'Online@119-154');assert.equal(d.releasePointDate,'2026-12-02');assert.equal(d.sourceXMLCreatedMetadata,'2026-11-13T01:13:27');assert(d.retrievedAt.startsWith('2026-12-14T08:51:57'));
+  assert.equal(d.positiveLawTitleMetadataObserved,true);assert.equal(d.authoritativePromulgatedOriginal,false);assert.equal(d.currentLegalForceCertified,false);assert.equal(d.effectiveDate,null);assert.equal(d.originalExecutionDate,null);
+  assert.equal(d.sourceReuseReview.policy,'US-government-legislative-text-17USC105');assert.equal(d.sourceReuseReview.retainedBodyOnlyApproved,true);assert.equal(d.sourceReuseReview.sourceSha256,d.sourceSha256);assert.equal(d.sourceReuseReview.sourceIdentifier,d.sourceIdentifier);assert(d.sourceCredit&&d.sourceContext.length);assert.equal(d.sourceContext[0].sourceIdentifier,'/us/usc/t11');
+  assert.equal(d.structuredRendering.renderer,'uslm-section-text-v9-title11');assert(d.projection.retainedLeaves>0&&d.projection.omittedSubtrees>0&&d.retainedStatutoryBodyNonWhitespaceCharacters>0);const tableCount=d.omissions.filter(o=>o.reason==='table').length;assert.equal(d.officialSourceExcerpt,tableCount>0);tables+=tableCount;if(tableCount){partial++;assert(d.sourceExcerptReason&&d.versionLabel.includes('PARTIAL REPRODUCTION'));}assert.equal(d.sameNumberedSeparateEnactment,false);factualRecords+=Number(d.retainedInlineFactualRepealNotices.length>0);assert(d.versionLabel.includes('positive-law Title 11 compilation'));
+  if(d.officialIndexAddressAlias){const a=d.officialIndexAddressAlias;assert.equal(a.sourceSnapshotIdentityKey,d.sourceSnapshotIdentityKey);assert.equal(a.sourceIdentifierUnchanged,d.sourceIdentifier);assert.equal(a.officialURL,d.sourcePage);aliases.push(d.sourceIdentifier);}else assert.equal(route,'s'+d.sectionNumber);
+  assert.equal(d.localPath,'world-laws/'+d.id+'.html');assert.equal(d.canonicalUrl,'https://nanalab.kr/world-law-us/'+d.localPath);for(const html of landings){assert.equal(html.split('href="'+d.canonicalUrl+'"').length-1,1);assert(html.includes('id="country-US-directory"'));}
+  if(!bodyGroups.has(d.retainedStatutoryBodySha256))bodyGroups.set(d.retainedStatutoryBodySha256,[]);bodyGroups.get(d.retainedStatutoryBodySha256).push(d);characters+=d.retainedStatutoryBodyNonWhitespaceCharacters;leaves+=d.projection.retainedLeaves;omissions+=d.projection.omittedSubtrees;urls.add(d.canonicalUrl);records.push(d);
+ }
+ assert.equal(ids.size,278);assert.equal(keys.size,278);assert.equal(sources.size,278);assert.equal(bodies.size,277);assert.equal(characters,607128);assert.equal(leaves,16692);assert.equal(omissions,584);assert.equal(partial,0);assert.equal(tables,0);assert.equal(factualRecords,1);assert.equal(aliases.length,0);
+ const repeated=[...bodyGroups.entries()].filter(([,rows])=>rows.length>1);assert.equal(repeated.length,1);assert.equal(repeated.reduce((n,[,rows])=>n+rows.length,0),2);
+ for(const[hash,rows]of bodyGroups)for(const d of rows){if(rows.length===1)assert.equal(d.sameWordingDifferentContext,null);else{const c=d.sameWordingDifferentContext;assert.equal(c.bodySha256,hash);assert.equal(c.distinctStatutoryContextsVerified,true);assert.equal(c.newUniqueWordingAsserted,false);assert.deepEqual([...c.peerIDs].sort(),rows.filter(p=>p.id!==d.id).map(p=>p.id).sort());}}
+ for(const prefix of['','en/','zh/','es/'])urls.add('https://nanalab.kr/world-law-us/'+prefix);urls.add('https://nanalab.kr/world-law-us/sitemap.xml');assert.equal(urls.size,283);
+ for(const actual of[pub,status]){assert.equal(actual.additionalVerifiedDirectoryDocuments,278);assert.equal(actual.additionalVerifiedDirectoryStatutoryCharacters,607128);assert.equal(actual.additionalVerifiedDirectorySourcePackages,1);}
+ return {records,urls,count:278,sourceSectionUnit:'original positive-law code section snapshots,not 278 whole Acts'};
+}

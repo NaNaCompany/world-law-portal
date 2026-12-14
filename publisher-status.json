@@ -8,9 +8,9 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 25420,
+  "aggregateAdditionalForeignDocuments": 25698,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 25454,
+  "aggregateLawDocuments": 25732,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
@@ -781,10 +781,38 @@
       "liveReceiptSha256": "57480538944416701452df8071b597c5cf33b69a7652fba772f3cdea3a336a3e",
       "publicFilesVerified": 16319,
       "sourceScope": "3518originalEnglishpositive-lawTitle10codesnapshots/3517identifiers/3507retainedwordings,OLRCOnline@119-154. TitlecodificationActAug10,1956distinctfromlaterenactments. All3518non-tablebodies/3517actualcredits/separate6302enactedbasis/scopedreuse/context/edition/dedup/projectionverified. Two130genactmentsseparatelypreserved;10sameprosecontexts21records. 207947leaves/6973omissions/32tables/22partialpages. FiveomittedformulatablesinthreedocumentsarenotfulltextmatchedtoofficialHTML;completeofficialXMLlinked. Sevenrelocatedfootergroups/nineHTMLparagraphsomitted. 515status-onlyblocksand312notecontainedsectionsnotcountedasbodypages. Originalwordsunchanged;exacttreeURLpins/60negativecases. Earlier4609bodies/eightcatalogs/renderers/helpers/historypreserved. XMLcreated2026-04-17T11:10:48/release2026-12-02/retrieval/commencementdistinct. No nationalcompleteness/currentforce/humanreview/addelivery/indexingguarantee."
+    },
+    {
+      "country": "US",
+      "repository": "world-law-us",
+      "sourceFamily": "OLRC-USLM-positive-law-code-sections",
+      "verifiedCommit": "e8a25d989feed59cefb3858582e20380258bac0f",
+      "verifiedAt": "2026-12-14T09:25:37.819291+00:00",
+      "catalogUrl": "https://nanalab.kr/world-law-us/catalog-shards/us-title11-pl119-154-20261214.json",
+      "catalogSha256": "99681b5023ec524cc991de7ac725a08418c2cec3a7bc1a57b464eba662755b3e",
+      "catalogBytes": 2778532,
+      "recordsSha256": "a460017bcf56db8159430a5e5bdc6de3eaffb3d50e2b756d7e6e47ae4d11ee38",
+      "documents": 278,
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "sourceReviewSha256": "a8670a8696995d4ed79e7898c2980e6f0230613b209bc9098532f14094ad251b",
+      "liveReceiptSha256": "de9dbdae976a1145b7d1ed017cbbdd4b96dc460f4eb567b6739f25182389eaaa",
+      "publicFilesVerified": 16881,
+      "sourceScope": "278 original-English positive-law Title11 snapshots / 278 identifiers / 277 retained body hashes, OLRC Online@119-154. Title codification P.L.95-598,titleI,s101,November6,1978 is distinct from later enactments and amendments. All278 official own bodies and original source-credit containers, scoped reuse, context, editions, duplicates and exact projection verified. One exact factual repeal-reference presentation case; original wording unchanged. 607128 nonwhitespace characters,16692 retained leaves,584 omissions; no new normative tables,figures,formulas or partial pages. Two repealed status blocks and two note-contained sections are not body pages. Identical prose in753/767 retains separate legal identities/context/citations. Seventeen source items,517 foreign nodes entirely inside omitted notes,278 exact tree/URL pins and60 corruption cases checked. Earlier8127 bodies/nine catalogs/renderers/helpers/history preserved. XML creation2026-11-13T01:13:27/release2026-12-02/retrieval/commencement distinct. No national completeness,current-force,human review,ad delivery or indexing guarantee."
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 8127,
-  "additionalVerifiedDirectoryStatutoryCharacters": 18307958,
+  "additionalVerifiedDirectoryDocuments": 8405,
+  "additionalVerifiedDirectoryStatutoryCharacters": 18915086,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 9
+  "additionalVerifiedDirectorySourcePackages": 10
 }
