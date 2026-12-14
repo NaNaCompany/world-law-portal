@@ -8,9 +8,9 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 28922,
+  "aggregateAdditionalForeignDocuments": 31427,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 28956,
+  "aggregateLawDocuments": 31461,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
@@ -921,10 +921,65 @@
       "liveReceiptSha256": "5d7d7f66b63638d914c1d4a5f42241f411f87e24a5153eb0bdbf1f4372a4c605",
       "publicFilesVerified": 6504,
       "sourceScope": "446 original-English Title14 positive-law code snapshots/446identifiers/446bodyhashes,not446wholeActs. Own official bodies/sourcecredits,scopedgovernmenttextreuse,context,edition,dedup and exact projection verified.1949-08-04ch393section1,63Stat495 codification verified against distinct exact XML and officialFrontMatter explanations,notdatingallcurrentsections1949. Three exact factual retained-repeal ref dash mappings are comparison-only;1411separate sourceCredit reference dash mappings,originalwordsretained.27items+17subitems insection2533retainlabels/parents/order/attributes;239foreignXHTMLnodesallinsideomittednotes,retained0. No normative tables/partialpages/aliases. Three empty statuses includingTransferred and3note-contained sections are not bodypages.566164nonwhitespacechars/18580leaves/901omissions/60sourcecorruption+26combinedactualbodycorruptionchecks. Prior11183originals and all13USdescriptors/renderers/guards/history preserved. Alloldv1/v2/v3strictpublicassertionsreplayedoverexactimmutablepreviousbytes;combined3224sources/3228HTMLchecked. XMLcreation2026-03-26T12:24:59/release2026-12-02/retrieval/commencement/currentforce distinct. Initialunapprovedsource-layout/enactment-link/FrontMatterphraseassumptionsandcorrectionsretained. No completeness,currentforce,humanreview,addelivery,indexing guarantee."
+    },
+    {
+      "country": "US",
+      "repository": "world-law-us-02",
+      "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+      "verifiedCommit": "e7dd0ec4f60684efea87b4ac7d580e537af2219b",
+      "verifiedAt": "2026-12-14T13:53:15.043208+00:00",
+      "catalogUrl": "https://nanalab.kr/world-law-us-02/catalog-shards/us-title15-pl119-154-20261214.json",
+      "catalogSha256": "7bb2ce2c6b459e4e806486c31c2d9b59a7dca43a9a36e53c029d0e2f5dcf4e58",
+      "catalogBytes": 25800279,
+      "recordsSha256": "25ef683ab24fc428e0a314c7ce846fe7bb863603a018e51a72d0f4f263f17bce",
+      "documents": 2505,
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "sourceReviewSha256": "51cf51ffd45aef5097414f2928b9633388a416a667bda4045b0b7f9120d7dff5",
+      "liveReceiptSha256": "cb4feeb83ba62f354480808632faf7aeb2495250520f6d1b708f973e5f75fcb3",
+      "publicFilesVerified": 11523,
+      "sourceScope": "2,505 original English non-positive-law Title 15 code snapshots, 2,505 identifiers and 2,502 body hashes; 2,500 wordings are new to the US directory. These are code sections, not whole Acts. Official bodies, credits, scoped government-text reuse, edition, context and duplicates verified. Standard reference data and private works are not licensed or reproduced. Three partial pages omit two tables and eight figure references at their source positions; file URLs are not followed. 197 empty status blocks and 94 note-contained sections are not body pages. 23 factual repeal fields in 21 records have 24 narrowly pinned reference-dash comparison mappings; all original characters retained. 5,570 separate source-credit mappings. R.S.3569 citation preserved without an invented date or link. New item/subitem/level/proviso hierarchy verified. No completeness, current-force, human-review, ad-delivery or indexing guarantee.",
+      "rootDiscoveryMode": "verified-child-directory",
+      "directorySourceSnapshots": 5729,
+      "directorySitemapURLs": 5733,
+      "directoryHTMLPages": {
+        "ko": {
+          "path": "index.html",
+          "sha256": "071c7ac26686a385ec3d317b240adbd853d7838ac7737326e4846692982fa5fc",
+          "bytes": 2155419
+        },
+        "en": {
+          "path": "en/index.html",
+          "sha256": "2732b90bc5e71049a966e80fbce8fc32aa04f1bb495a2a1c1ed91e6feb3b0649",
+          "bytes": 2155396
+        },
+        "zh": {
+          "path": "zh/index.html",
+          "sha256": "d68ace982b486e434dbb9e7a7732584256d92ff5fa5c14587d24f06b1b6cb884",
+          "bytes": 2155269
+        },
+        "es": {
+          "path": "es/index.html",
+          "sha256": "e0c88e93c0bd3400fe4958b16cf83a1813a4e58ad2ba05b1029da3beb6cd108a",
+          "bytes": 2155418
+        }
+      },
+      "directorySitemapSha256": "026f3adcc3921755bdd72484769131759dd1f001afffdaba407797e48fb8d7ba",
+      "directorySitemapBytes": 646940
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 11629,
-  "additionalVerifiedDirectoryStatutoryCharacters": 26807866,
+  "additionalVerifiedDirectoryDocuments": 14134,
+  "additionalVerifiedDirectoryStatutoryCharacters": 34625648,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 14
+  "additionalVerifiedDirectorySourcePackages": 15
 }
