@@ -31,10 +31,10 @@
   ],
   "lastAdditionAt": "2026-12-13T11:47:44.338144+00:00",
   "additionsCatalogDocuments": 8806,
-  "aggregateAdditionalForeignDocuments": 37290,
+  "aggregateAdditionalForeignDocuments": 37389,
   "localLawDocuments": 2517,
   "externalJp190Documents": 190,
-  "aggregateLawDocuments": 37324,
+  "aggregateLawDocuments": 37423,
   "localAdditionsCatalogDocuments": 166,
   "externalAdditionsCatalogDocuments": 8640,
   "aggregateAdditionsCatalogDocuments": 8806,
@@ -1208,10 +1208,70 @@
       },
       "directorySitemapSha256": "d6bc01388aad23303842cbe5c2015d2c493fd7a0610ef8e2cdfda757ebc73dfa",
       "directorySitemapBytes": 141668
+    },
+    {
+      "repository": "world-law-us-03",
+      "country": "US",
+      "sourceFamily": "OLRC-USLM-compiled-Act-and-federal-court-rule-text",
+      "verifiedCommit": "6720c2c303dae8d8ba75812f4e27030389593e13",
+      "verifiedAt": "2026-12-14T18:19:02.080355+00:00",
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "catalogUrl": "https://nanalab.kr/world-law-us-03/catalog-shards/us-title18a-pl119-154-20261215.json",
+      "catalogSha256": "feeb0c7af09726dc570cd816f0ea294db66689165ee98c44a3fa69279237f74e",
+      "catalogBytes": 1486399,
+      "recordsSha256": "0ffb7a29e3030db906d17230c716e02e5b7c7fc12c748ee2f9f8b6c0f0503186",
+      "documents": 99,
+      "sourceReviewSha256": "af431cce92ba27116ef1d0fd692261e595cda5a6179799eb3840a205c33e9467",
+      "liveReceiptSha256": "591af0c745f320ba554d9888decf8303e5c5e4d9a1df1c2c35aa5780c43e8f55",
+      "publicFilesVerified": 12003,
+      "sourceScope": "26 original enacted compiled-Act section snapshots from the Interstate Agreement on Detainers Act and Classified Information Procedures Act, plus73original Federal Rules of Criminal Procedure snapshots. All99own bodies and credits match actual official HTML. The Appendix compilation metadata is non-positive-law; individual enacted Acts and Supreme Court/Congress procedural rules have separate authority. The original rule-set adoption in1944,transmittal1945,effect1946,later rule-specific credits,XML creation2026-12-07,release2026-12-02,retrieval and individual commencement are distinct. The source compilation label as amended toDecember1,2026 does not mean a2026amendment; the official Judiciary page reports last amendments2023 and no2026Criminal Rules amendment. Current28USC2072/2074 authority is not assigned as the original1944enabling enactment. Current17USC105 and Copyright Office government-edicts guidance are scoped to these government legal words; no underlying private case evidence,classified material,models,works or transferred rights are copied or licensed. All committee/editorial notes and media are omitted at marked source positions. No normative media occurs in these99bodies. Four own rule statuses,one outside repeal range andone note-contained section are not body pages. Rule54heading/footnote and differing outside status-heading presentations are retained observations,not source edits or invented status attributes. Prior Title18 rule-reference numbers are not automatic current-rule mappings. All99identities and wordings are new to the prior US directory. No completeness,current-force,human-review,indexing or ad-delivery certification.",
+      "rootDiscoveryMode": "immutable-release-directory",
+      "immutableReleaseBase": "https://nanalab.kr/world-law-us-03/source-releases/us-title18a-pl119-154-20261215/",
+      "directorySourceSnapshots": 99,
+      "compiledActSections": 26,
+      "federalCourtRules": 73,
+      "newCodeSectionSnapshots": 0,
+      "directorySitemapURLs": 103,
+      "directorySitemapURL": "https://nanalab.kr/world-law-us-03/source-releases/us-title18a-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPages": {
+        "ko": {
+          "path": "source-releases/us-title18a-pl119-154-20261215/index.html",
+          "sha256": "61b97388017e514982965ffb180283e77bc28c572f34de43d9999520bb949b52",
+          "bytes": 48384
+        },
+        "en": {
+          "path": "source-releases/us-title18a-pl119-154-20261215/en/index.html",
+          "sha256": "e7c3ba9fe67bca2f0ec90f42c03b8eb9dfa656193831fb8cfe57fae8d914f20c",
+          "bytes": 48341
+        },
+        "zh": {
+          "path": "source-releases/us-title18a-pl119-154-20261215/zh/index.html",
+          "sha256": "5b24c9c7072cf99668a51a61c6aa0624dde638de825a68d2c515d039f1edd755",
+          "bytes": 48210
+        },
+        "es": {
+          "path": "source-releases/us-title18a-pl119-154-20261215/es/index.html",
+          "sha256": "154284512776a19b749e4931ea25ab5c0a198020a101e0f4ac1f4c2b1ee9e3f0",
+          "bytes": 48403
+        }
+      },
+      "directorySitemapSha256": "1af008c5da5315a9122b4dd0ee936ae208e60c5e50972f35c74fc6082867ea83",
+      "directorySitemapBytes": 12472
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 19997,
-  "additionalVerifiedDirectoryStatutoryCharacters": 45529998,
+  "additionalVerifiedDirectoryDocuments": 20096,
+  "additionalVerifiedDirectoryStatutoryCharacters": 45714657,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 18
+  "additionalVerifiedDirectorySourcePackages": 19
 }

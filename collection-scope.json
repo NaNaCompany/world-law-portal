@@ -15,11 +15,11 @@
       "status": "partial",
       "scope": "미국 연방 법률 원문 발췌 및 법률편집물 각 1건. 주법·규칙 전수 제외",
       "bulk": "https://www.govinfo.gov/bulkdata/",
-      "addedDocuments": 20109,
+      "addedDocuments": 20208,
       "addedDocumentScope": "Only individually listed original-language source snapshots in additions-catalog.json; not the full national corpus, not a certified statement of current force.",
       "additionsCatalog": "additions-catalog.json",
       "retainedLocalAddedDocuments": 112,
-      "additionalDirectoryDocuments": 19997,
+      "additionalDirectoryDocuments": 20096,
       "additionalDirectorySourceUnit": "U.S.Code section",
       "additionalDirectories": [
         {
@@ -639,9 +639,69 @@
           },
           "directorySitemapSha256": "d6bc01388aad23303842cbe5c2015d2c493fd7a0610ef8e2cdfda757ebc73dfa",
           "directorySitemapBytes": 141668
+        },
+        {
+          "repository": "world-law-us-03",
+          "country": "US",
+          "sourceFamily": "OLRC-USLM-compiled-Act-and-federal-court-rule-text",
+          "verifiedCommit": "6720c2c303dae8d8ba75812f4e27030389593e13",
+          "verifiedAt": "2026-12-14T18:19:02.080355+00:00",
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es"
+          ],
+          "languagePaths": {
+            "ko": "",
+            "en": "en/",
+            "zh": "zh/",
+            "es": "es/"
+          },
+          "catalogUrl": "https://nanalab.kr/world-law-us-03/catalog-shards/us-title18a-pl119-154-20261215.json",
+          "catalogSha256": "feeb0c7af09726dc570cd816f0ea294db66689165ee98c44a3fa69279237f74e",
+          "catalogBytes": 1486399,
+          "recordsSha256": "0ffb7a29e3030db906d17230c716e02e5b7c7fc12c748ee2f9f8b6c0f0503186",
+          "documents": 99,
+          "sourceReviewSha256": "af431cce92ba27116ef1d0fd692261e595cda5a6179799eb3840a205c33e9467",
+          "liveReceiptSha256": "591af0c745f320ba554d9888decf8303e5c5e4d9a1df1c2c35aa5780c43e8f55",
+          "publicFilesVerified": 12003,
+          "sourceScope": "26 original enacted compiled-Act section snapshots from the Interstate Agreement on Detainers Act and Classified Information Procedures Act, plus73original Federal Rules of Criminal Procedure snapshots. All99own bodies and credits match actual official HTML. The Appendix compilation metadata is non-positive-law; individual enacted Acts and Supreme Court/Congress procedural rules have separate authority. The original rule-set adoption in1944,transmittal1945,effect1946,later rule-specific credits,XML creation2026-12-07,release2026-12-02,retrieval and individual commencement are distinct. The source compilation label as amended toDecember1,2026 does not mean a2026amendment; the official Judiciary page reports last amendments2023 and no2026Criminal Rules amendment. Current28USC2072/2074 authority is not assigned as the original1944enabling enactment. Current17USC105 and Copyright Office government-edicts guidance are scoped to these government legal words; no underlying private case evidence,classified material,models,works or transferred rights are copied or licensed. All committee/editorial notes and media are omitted at marked source positions. No normative media occurs in these99bodies. Four own rule statuses,one outside repeal range andone note-contained section are not body pages. Rule54heading/footnote and differing outside status-heading presentations are retained observations,not source edits or invented status attributes. Prior Title18 rule-reference numbers are not automatic current-rule mappings. All99identities and wordings are new to the prior US directory. No completeness,current-force,human-review,indexing or ad-delivery certification.",
+          "rootDiscoveryMode": "immutable-release-directory",
+          "immutableReleaseBase": "https://nanalab.kr/world-law-us-03/source-releases/us-title18a-pl119-154-20261215/",
+          "directorySourceSnapshots": 99,
+          "compiledActSections": 26,
+          "federalCourtRules": 73,
+          "newCodeSectionSnapshots": 0,
+          "directorySitemapURLs": 103,
+          "directorySitemapURL": "https://nanalab.kr/world-law-us-03/source-releases/us-title18a-pl119-154-20261215/sitemap.xml",
+          "directoryHTMLPages": {
+            "ko": {
+              "path": "source-releases/us-title18a-pl119-154-20261215/index.html",
+              "sha256": "61b97388017e514982965ffb180283e77bc28c572f34de43d9999520bb949b52",
+              "bytes": 48384
+            },
+            "en": {
+              "path": "source-releases/us-title18a-pl119-154-20261215/en/index.html",
+              "sha256": "e7c3ba9fe67bca2f0ec90f42c03b8eb9dfa656193831fb8cfe57fae8d914f20c",
+              "bytes": 48341
+            },
+            "zh": {
+              "path": "source-releases/us-title18a-pl119-154-20261215/zh/index.html",
+              "sha256": "5b24c9c7072cf99668a51a61c6aa0624dde638de825a68d2c515d039f1edd755",
+              "bytes": 48210
+            },
+            "es": {
+              "path": "source-releases/us-title18a-pl119-154-20261215/es/index.html",
+              "sha256": "154284512776a19b749e4931ea25ab5c0a198020a101e0f4ac1f4c2b1ee9e3f0",
+              "bytes": 48403
+            }
+          },
+          "directorySitemapSha256": "1af008c5da5315a9122b4dd0ee936ae208e60c5e50972f35c74fc6082867ea83",
+          "directorySitemapBytes": 12472
         }
       ],
-      "additionalDirectoryScope": "19,997 original English code snapshots,19,994 identifiers and19,889 body hashes across18 title packages. Positive-law and non-positive-law compilation status distinguished.52 partial reproductions:51 table-omission pages and1 figure-omission page. Empty statuses and note-contained sections are not body pages. Source-release discovery is immutable; all historical direct links and source versions remain. No completeness or current-force certification."
+      "additionalDirectoryScope": "20,096 original English legal-text snapshots:19,997 code sections,26 compiled-Act sections and73 federal court rules;20,093 distinct source identifiers and19,988 retained body hashes. Eighteen code-title packages andone Appendix package. Compilation positive/non-positive-law status and individual Act/rule authority are distinct.52 partial pages:51 omit tables and1 omits figures. Empty statuses,rule-reference placeholders and note-contained sections are not body pages. Fixed source-release discovery,historical editions and direct links remain. No completeness or current-force certification."
     },
     {
       "country": "ES",
