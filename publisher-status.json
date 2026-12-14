@@ -8,9 +8,9 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 43474,
+  "aggregateAdditionalForeignDocuments": 43623,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 43508,
+  "aggregateLawDocuments": 43657,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
@@ -1447,12 +1447,72 @@
       },
       "directorySitemapSha256": "757d61c9bcdfdf0fb43fe708848bbb232894e243ff11210f1ed2470c48310db8",
       "directorySitemapBytes": 339131
+    },
+    {
+      "repository": "world-law-us-04",
+      "country": "US",
+      "sourceFamily": "OLRC-USLM-positive-law-code-sections",
+      "verifiedCommit": "3e3bd3b3ae0a33f6c01410aa2b24637a06d69b24",
+      "verifiedAt": "2026-12-14T23:35:11.381927+00:00",
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "catalogUrl": "https://nanalab.kr/world-law-us-04/catalog-shards/us-title23-pl119-154-20261215.json",
+      "catalogSha256": "f1941bcb44993945e150ef1769d0954a32fdb32fa853287dc4373d4e3a28a509",
+      "catalogBytes": 1956632,
+      "recordsSha256": "e7271ebfbfc19419f7f1a61315a6488ccccc2b95e6b485be823327197f58b192",
+      "documents": 149,
+      "sourceReviewSha256": "05339dbfdd1b68229c490b33329ce0a326d283180a73c07320eaf185053b3144",
+      "liveReceiptSha256": "6a2c6b646d7044c45d271fc40c2ac2feaf2802dc50ea39d575f9ed809cfcbe53",
+      "publicFilesVerified": 10804,
+      "sourceScope": "Official positive-law Title 23 federal code snapshots only. All 149 own bodies, headings and source credits matched actual official HTML. The title codification under Public Law 85-767, section 1, August 27, 1958, 72 Stat. 885, is independently located in original XML, actual official front matter and section 101 credit. The title enactment, later amendments, XML creation 2026-09-09, release current-through 2026-12-02, retrieval and individual commencement remain distinct. No claim assigns all current provisions to 1958 or certifies current applicability or funding. No body punctuation or factual-reference normalization is needed. All original numbers, words, qualified hierarchy, 117 items and four subitems remain. Twenty-three empty status blocks and 28 note-contained sections are not reconstructed body pages. Forty-nine foreign XHTML nodes occur wholly inside omitted editorial notes; no normative tables, figures or formulas occur in the retained own bodies. Statutory references to planning products, environmental documents, licenses, non-proprietary connectors and protected data do not reproduce or license actual underlying plans, reports, private standards, personal data, contractor works or confidential material. Public domain lands are not a copyright license. All 149 exact retained body hashes are new to the prior separated US directory, not asserted nationally unique meanings. No matching older Title 23 source identity was found among 114 existing root US metadata records; no historical page is deleted or overwritten. Eligible enacted notes remain separate intake candidates. No national completeness, individual current-force, current-funding, human-review, indexing or ad-delivery guarantee.",
+      "rootDiscoveryMode": "immutable-release-directory",
+      "immutableReleaseBase": "https://nanalab.kr/world-law-us-04/source-releases/us-title23-pl119-154-20261215/",
+      "directorySourceSnapshots": 149,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "newCodeSectionSnapshots": 149,
+      "directorySitemapURLs": 153,
+      "directorySitemapURL": "https://nanalab.kr/world-law-us-04/source-releases/us-title23-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPages": {
+        "ko": {
+          "path": "source-releases/us-title23-pl119-154-20261215/index.html",
+          "sha256": "2d05c177ca3302f2274f9491f54525611294cfb9cc1e96111179ce9b06f012e1",
+          "bytes": 63412
+        },
+        "en": {
+          "path": "source-releases/us-title23-pl119-154-20261215/en/index.html",
+          "sha256": "3ada01a828f984e427783a6d4aa0069b57a33def220e1115737df1c2c8543a96",
+          "bytes": 63407
+        },
+        "zh": {
+          "path": "source-releases/us-title23-pl119-154-20261215/zh/index.html",
+          "sha256": "30504764ead1bc3f4fc3e70a8343cddd55c47af8e1677a5902b5f4918d5ccbd8",
+          "bytes": 63296
+        },
+        "es": {
+          "path": "source-releases/us-title23-pl119-154-20261215/es/index.html",
+          "sha256": "37e75b0419d5c19232ce0ee5273674a474bb975651759fd0e602942e2a8c94bc",
+          "bytes": 63470
+        }
+      },
+      "directorySitemapSha256": "71902f17c3bffbfef11533f00f37f40eb72efa647435e30418f8197aa1409fbc",
+      "directorySitemapBytes": 17223
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 26181,
-  "additionalVerifiedDirectoryStatutoryCharacters": 61669319,
+  "additionalVerifiedDirectoryDocuments": 26330,
+  "additionalVerifiedDirectoryStatutoryCharacters": 62756696,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 23,
+  "additionalVerifiedDirectorySourcePackages": 24,
   "machineTranslationDirectoryExtensions": [
     {
       "schemaVersion": 1,
