@@ -31,10 +31,10 @@
   ],
   "lastAdditionAt": "2026-12-13T11:47:44.338144+00:00",
   "additionsCatalogDocuments": 8806,
-  "aggregateAdditionalForeignDocuments": 28476,
+  "aggregateAdditionalForeignDocuments": 28922,
   "localLawDocuments": 2517,
   "externalJp190Documents": 190,
-  "aggregateLawDocuments": 28510,
+  "aggregateLawDocuments": 28956,
   "localAdditionsCatalogDocuments": 166,
   "externalAdditionsCatalogDocuments": 8640,
   "aggregateAdditionsCatalogDocuments": 8806,
@@ -954,10 +954,38 @@
       "liveReceiptSha256": "272c64236d68e28906361f931d4f502fdce17cce33ed2bda4e815bf3872915f5",
       "publicFilesVerified": 5603,
       "sourceScope": "65 original-English Title13 positive-law code snapshots/65identifiers/65bodyhashes,not65wholeActs. Exact own official bodies and source credits,government-text reuse,context,edition,duplicates and source-bound projection verified. Positive-law codification: ActAug31,1954,ch1158,section1,68Stat1012,verified separately against XML summary and actual official FrontMatter without equating their different wording. This does not date all current provisions to1954. XMLcreation2025-08-11T12:10:45,Online@119-154release2026-12-02,retrieval and individual commencement distinct.53558nonwhitespacechars/1215leaves/125omissions/60sourcecorruption+20combinedactualbodycorruptionchecks. No aliases,retainedforeignnodes,retained-body citationexceptions,empty-subdivisionexceptions,tables or partialpages.83sourceCredit factual reference dash mappings are comparison-only;original citations retained.5repealed empty blocks not bodypages. Prior11118originals and all12US descriptors/renderers/guards/history preserved. Original v1/v2 strict public assertions replayed over immutable previous bytes; combined2778sources/2782HTML checked. No completeness,currentforce,humanreview,addelivery,indexing guarantee."
+    },
+    {
+      "country": "US",
+      "repository": "world-law-us-02",
+      "sourceFamily": "OLRC-USLM-positive-law-code-sections",
+      "verifiedCommit": "3828f13a9dacb5f759916f982b2c9a468c96d0d0",
+      "verifiedAt": "2026-12-14T12:33:00.749097+00:00",
+      "catalogUrl": "https://nanalab.kr/world-law-us-02/catalog-shards/us-title14-pl119-154-20261214.json",
+      "catalogSha256": "b24b95dada36d76d67f683e1cdfc5c241f1ce053fa06697bae357e9cf1e5bb06",
+      "catalogBytes": 4564037,
+      "recordsSha256": "305b4ff0fa5ec6cd35159469d56cf28ce477106398ce78454dcf9a9f59e49fea",
+      "documents": 446,
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "sourceReviewSha256": "bab78c9673b5c105c394ad9bac22dca20a1903d27a03753c1c37c4e8e1ac146b",
+      "liveReceiptSha256": "5d7d7f66b63638d914c1d4a5f42241f411f87e24a5153eb0bdbf1f4372a4c605",
+      "publicFilesVerified": 6504,
+      "sourceScope": "446 original-English Title14 positive-law code snapshots/446identifiers/446bodyhashes,not446wholeActs. Own official bodies/sourcecredits,scopedgovernmenttextreuse,context,edition,dedup and exact projection verified.1949-08-04ch393section1,63Stat495 codification verified against distinct exact XML and officialFrontMatter explanations,notdatingallcurrentsections1949. Three exact factual retained-repeal ref dash mappings are comparison-only;1411separate sourceCredit reference dash mappings,originalwordsretained.27items+17subitems insection2533retainlabels/parents/order/attributes;239foreignXHTMLnodesallinsideomittednotes,retained0. No normative tables/partialpages/aliases. Three empty statuses includingTransferred and3note-contained sections are not bodypages.566164nonwhitespacechars/18580leaves/901omissions/60sourcecorruption+26combinedactualbodycorruptionchecks. Prior11183originals and all13USdescriptors/renderers/guards/history preserved. Alloldv1/v2/v3strictpublicassertionsreplayedoverexactimmutablepreviousbytes;combined3224sources/3228HTMLchecked. XMLcreation2026-03-26T12:24:59/release2026-12-02/retrieval/commencement/currentforce distinct. Initialunapprovedsource-layout/enactment-link/FrontMatterphraseassumptionsandcorrectionsretained. No completeness,currentforce,humanreview,addelivery,indexing guarantee."
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 11183,
-  "additionalVerifiedDirectoryStatutoryCharacters": 26241702,
+  "additionalVerifiedDirectoryDocuments": 11629,
+  "additionalVerifiedDirectoryStatutoryCharacters": 26807866,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 13
+  "additionalVerifiedDirectorySourcePackages": 14
 }
