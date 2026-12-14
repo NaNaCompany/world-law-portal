@@ -8,9 +8,9 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 36038,
+  "aggregateAdditionalForeignDocuments": 37290,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 36072,
+  "aggregateLawDocuments": 37324,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
@@ -1090,10 +1090,67 @@
       },
       "directorySitemapSha256": "c9e4ef3bdd5d17a192e8c7ccae1a58b01c93473c199c3080018365912fbcf9f5",
       "directorySitemapBytes": 17398
+    },
+    {
+      "repository": "world-law-us-03",
+      "country": "US",
+      "sourceFamily": "OLRC-USLM-positive-law-code-sections",
+      "verifiedCommit": "c44249f4b2da51895abf00d46e0160b42d293878",
+      "verifiedAt": "2026-12-14T17:25:27.310115+00:00",
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "catalogUrl": "https://nanalab.kr/world-law-us-03/catalog-shards/us-title18-pl119-154-20261215.json",
+      "catalogSha256": "dc522d42cace1e83324adf5cd86560015683fd6dfa93ee9e6482f03f7eba5c08",
+      "catalogBytes": 13976707,
+      "recordsSha256": "092e384f17ffb468917e644ca89632cc8bef9a1bbd22a127a689e986a3207011",
+      "documents": 1252,
+      "sourceReviewSha256": "ffdaa644826c2404dc0d0d5c0c8364f08694dda07a62e6c88383cb8835e12b8c",
+      "liveReceiptSha256": "06e0fc6707afd7ca8260091c2d243088a0fe7c05442bcd94bc8f5302e6ec6ab9",
+      "publicFilesVerified": 11790,
+      "sourceScope": "1,252 original English positive-law Title18 code snapshots,1,252 new identifiers,1,251 distinct body hashes and1,250 wordings new to the previous directory. Own bodies,credits,scoped government-text reuse,context,edition,deduplication and exact projections verified. The1948title codification is distinct from later individual enactments,XML creation,release,retrieval and commencement. Six bounded factual repeal-content references and one separately bound bold Appendix A repeal reference are comparison-only; original characters,operative ancestors,siblings and tails remain unchanged.3,409separate sourceCredit citation comparisons. Section1162omits a normative jurisdiction table and is explicitly partial. One same-prose explosives/firearms group and one cross-existing firearms/Coastal Barrier severability preserve distinct contexts and credits.78empty status blocks,69rule-reference placeholders and32note-contained sections are not body pages; historical rule references are not inferred repealed or mapped to current rules by number alone. Actual official rules and eligible enacted notes remain in scope for separate intake. All132private source and15actual-public-body corruption checks passed. Existing18,745USrecords,DE/JP history,all old source modules,fixed release directories and parent direct links preserved. Mentioned private works,software,recordings,labels,certificates,packaging and records are not copied or licensed. No completeness,current-force,human-review,indexing or ad-delivery certification.",
+      "rootDiscoveryMode": "immutable-release-directory",
+      "immutableReleaseBase": "https://nanalab.kr/world-law-us-03/source-releases/us-title18-pl119-154-20261215/",
+      "directorySourceSnapshots": 1252,
+      "directorySitemapURLs": 1256,
+      "directorySitemapURL": "https://nanalab.kr/world-law-us-03/source-releases/us-title18-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPages": {
+        "ko": {
+          "path": "source-releases/us-title18-pl119-154-20261215/index.html",
+          "sha256": "ce65f8468fd290dfed65702b9380b081f87a189305df1c2957e73ac5d2f1762b",
+          "bytes": 472972
+        },
+        "en": {
+          "path": "source-releases/us-title18-pl119-154-20261215/en/index.html",
+          "sha256": "52c471a6836fb1d2225a3061a6aa7bc54386900f0ebb69d743358eb63aaa83da",
+          "bytes": 472934
+        },
+        "zh": {
+          "path": "source-releases/us-title18-pl119-154-20261215/zh/index.html",
+          "sha256": "ce821f2ef06d3d347fdc93313f36c896755ebbe3cd9e29beae90878e4196ebd5",
+          "bytes": 472780
+        },
+        "es": {
+          "path": "source-releases/us-title18-pl119-154-20261215/es/index.html",
+          "sha256": "31446123cc001c2950c522d01601bc7afe8c14b8c4c56876fdcaec84a99dcd1f",
+          "bytes": 472969
+        }
+      },
+      "directorySitemapSha256": "d6bc01388aad23303842cbe5c2015d2c493fd7a0610ef8e2cdfda757ebc73dfa",
+      "directorySitemapBytes": 141668
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 18745,
-  "additionalVerifiedDirectoryStatutoryCharacters": 43272472,
+  "additionalVerifiedDirectoryDocuments": 19997,
+  "additionalVerifiedDirectoryStatutoryCharacters": 45529998,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 17
+  "additionalVerifiedDirectorySourcePackages": 18
 }
