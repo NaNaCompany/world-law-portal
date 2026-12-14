@@ -31,10 +31,10 @@
   ],
   "lastAdditionAt": "2026-12-13T11:47:44.338144+00:00",
   "additionsCatalogDocuments": 8806,
-  "aggregateAdditionalForeignDocuments": 21583,
+  "aggregateAdditionalForeignDocuments": 21869,
   "localLawDocuments": 2517,
   "externalJp190Documents": 190,
-  "aggregateLawDocuments": 21617,
+  "aggregateLawDocuments": 21903,
   "localAdditionsCatalogDocuments": 166,
   "externalAdditionsCatalogDocuments": 8640,
   "aggregateAdditionsCatalogDocuments": 8806,
@@ -758,10 +758,38 @@
       "liveReceiptSha256": "430c3b598432ecc8caa233fca9e8fc9a1b2d59fc87fd0e899940b091f830df05",
       "publicFilesVerified": 8627,
       "sourceScope": "2465 original-English Title7 code compilation snapshots /2465 source identifiers /2441 distinct retained wordings,OLRCOnline@119-154. Nonpositive title metadata;no enacted-whole-title/current-force assertion. All2465actual ownbody/sourceCredit containers/XML/scoped rights/contexts/versions/dedup/projections verified.131actual index address aliases preserve original IDs/words;14same-prose legal-context groups/38records kept.178102retained leaves/4798omissions;28normative tables in7partial pages;19source-footer groups/94officialHTMLtable-note paragraphs bound to omittedtables.19factual repeal-citation source cases comparison-only,not raw/rendered normalization.461emptyphysical status blocks/78note-contained sections not newbody pages.546reviewedhierarchy/proviso containers;foreignXHTML4787onlyinsideomittedtables,retainedforeign0;2465exactsource-tree/URLpins/60corruption cases. Old1825bodyHTML/fivecatalogs/renderers/helpers/oldUS114/history retained. No nationalcomplete/humanlegalreview/ad delivery/indexing guarantee."
+    },
+    {
+      "country": "US",
+      "repository": "world-law-us",
+      "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+      "verifiedCommit": "0c59775bec5ae594f0adfd2a291f55f38f486521",
+      "verifiedAt": "2026-12-14T05:46:57.123560+00:00",
+      "catalogUrl": "https://nanalab.kr/world-law-us/catalog-shards/us-title8-pl119-154-20261214.json",
+      "catalogSha256": "7488429fdc5f6ee88f5c4b7047328a77bc53bf02ea9f9a4e10b93248f91d6207",
+      "catalogBytes": 2905188,
+      "recordsSha256": "b894554fb54e057d3cde811591e288d8667be9108506c6a7f3067dd7b85cbbd1",
+      "documents": 286,
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "sourceReviewSha256": "156833d91fff71d30b37b2035fb879de70e932bc4f6176deffaa89da458b45ad",
+      "liveReceiptSha256": "89aa62fd5bafba3e2479e2fa11f4588927244e8b421e3b3d75eb15d2889fe4d4",
+      "publicFilesVerified": 9205,
+      "sourceScope": "286 original-English Title8 non-positive-law code compilation snapshots/286 source identifiers/286 retained wordings. OLRCOnline@119-154. All286actualownbodies/sourceCredit/XML/scopedreuse/context/version/dedup/projections verified. One actual index address alias preserves original words and source identity.35613retainedleaves/670omissions;no newnormative tables/figures/formulas. Six factual repeal-citation cases are source-bound comparison only,including just first106/95/s2/c reference in mixed operative content;raw/renderedwording unchanged.90emptyphysical status blocks/90note-contained sections not newbody pages. item178/subitem23/subsubitem5/level7 hierarchy nodes,286exacttree/URLpins/60negativecases.32foreignXHTMLnodes only inside omittednotes. Earlier4290bodypages/sixcatalogs/renderers/helpers/oldUS114/history retained. Sourcecreation2026-04-17T11:10:40/release2026-12-02/retrieval/commencement distinct. No wholepositive-law title/currentforce/nationalcomplete/humanreview/ad delivery/indexing guarantee."
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 4290,
-  "additionalVerifiedDirectoryStatutoryCharacters": 10268037,
+  "additionalVerifiedDirectoryDocuments": 4576,
+  "additionalVerifiedDirectoryStatutoryCharacters": 11637484,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 6
+  "additionalVerifiedDirectorySourcePackages": 7
 }
