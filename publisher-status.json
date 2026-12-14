@@ -8,9 +8,9 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 19118,
+  "aggregateAdditionalForeignDocuments": 21583,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 19152,
+  "aggregateLawDocuments": 21617,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
@@ -669,10 +669,38 @@
       "liveReceiptSha256": "1337a43b485c4cde89547311d97ddd418f90df8ec64f019d96e364fda881d702",
       "publicFilesVerified": 3691,
       "sourceScope": "552 original-English Title6 code compilation snapshots/552identifiers/552distinct retained wordings,OLRCOnline@119-154. Source metadata is nonpositive law;the entire title is not claimed enacted as positive law. All552actual ownofficialHTMLcontainers and factual sourceCredit containers/XML/rights/edition/projections/duplicates checked. Four real index address aliases preserve original sourceIDs/words;initial403retained and identicalnormalrequest succeeded.50071retained leaves/1105omissions;no normative tables/media omitted in these552bodies.61note-contained sections/17emptyphysical status blocks not newbody pages.38reviewed hierarchy containers;strict originalUSLMnamespace and552exactsource-tree/officialURLpins. Old1273bodyHTML/fourcatalogs/renderers/Title5helper/oldUS114/history retained. Original source-created/release/retrieval/commencement distinct;no nationalcoverage/currentforce/humanreview/indexing guarantee."
+    },
+    {
+      "country": "US",
+      "repository": "world-law-us",
+      "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+      "verifiedCommit": "9ac918443f1ba69d2fbf1c52f934a36d67d7da19",
+      "verifiedAt": "2026-12-14T05:07:37.760664+00:00",
+      "catalogUrl": "https://nanalab.kr/world-law-us/catalog-shards/us-title7-pl119-154-20261214.json",
+      "catalogSha256": "5199d8022f9606fa1f4eccd5825121068bc37e000aab89819b8555fe60f1d5a2",
+      "catalogBytes": 23697776,
+      "recordsSha256": "7ae65e72825fab1bb74dde50e84c8e95456a21ad1049b2110a00aaa33a54d315",
+      "documents": 2465,
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "sourceReviewSha256": "7286cb707bb7ab7fd37c48c258467ac6213bda06889db9754c717a312cc87b56",
+      "liveReceiptSha256": "430c3b598432ecc8caa233fca9e8fc9a1b2d59fc87fd0e899940b091f830df05",
+      "publicFilesVerified": 8627,
+      "sourceScope": "2465 original-English Title7 code compilation snapshots /2465 source identifiers /2441 distinct retained wordings,OLRCOnline@119-154. Nonpositive title metadata;no enacted-whole-title/current-force assertion. All2465actual ownbody/sourceCredit containers/XML/scoped rights/contexts/versions/dedup/projections verified.131actual index address aliases preserve original IDs/words;14same-prose legal-context groups/38records kept.178102retained leaves/4798omissions;28normative tables in7partial pages;19source-footer groups/94officialHTMLtable-note paragraphs bound to omittedtables.19factual repeal-citation source cases comparison-only,not raw/rendered normalization.461emptyphysical status blocks/78note-contained sections not newbody pages.546reviewedhierarchy/proviso containers;foreignXHTML4787onlyinsideomittedtables,retainedforeign0;2465exactsource-tree/URLpins/60corruption cases. Old1825bodyHTML/fivecatalogs/renderers/helpers/oldUS114/history retained. No nationalcomplete/humanlegalreview/ad delivery/indexing guarantee."
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 1825,
-  "additionalVerifiedDirectoryStatutoryCharacters": 4197747,
+  "additionalVerifiedDirectoryDocuments": 4290,
+  "additionalVerifiedDirectoryStatutoryCharacters": 10268037,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 5
+  "additionalVerifiedDirectorySourcePackages": 6
 }
