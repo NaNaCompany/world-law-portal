@@ -8,9 +8,9 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 31427,
+  "aggregateAdditionalForeignDocuments": 35888,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 31461,
+  "aggregateLawDocuments": 35922,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
@@ -976,10 +976,67 @@
       },
       "directorySitemapSha256": "026f3adcc3921755bdd72484769131759dd1f001afffdaba407797e48fb8d7ba",
       "directorySitemapBytes": 646940
+    },
+    {
+      "repository": "world-law-us-03",
+      "country": "US",
+      "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+      "verifiedCommit": "885d47dd729c75b010facf2c12befb48a87ed79a",
+      "verifiedAt": "2026-12-14T14:59:35.642475+00:00",
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "catalogUrl": "https://nanalab.kr/world-law-us-03/catalog-shards/us-title16-pl119-154-20261214.json",
+      "catalogSha256": "15d3d1d5e8ed9544ff213efc145406ccdb4eac3600fc3ceaa206598051cc82bf",
+      "catalogBytes": 47159442,
+      "recordsSha256": "46ad3200607d3ec5735dd3edf07d18a45d0ee8dc6bbc7add95b2624fd3f82aa0",
+      "documents": 4461,
+      "sourceReviewSha256": "49c9e4602fd516984ab35d1ef2f72603ef6a3f82e7fc8bca3c2f81ca824d06b4",
+      "liveReceiptSha256": "000d77f55edd30823aa441fa0491c633d55ecd8ee0f9cbfeef08cde3f7fec901",
+      "publicFilesVerified": 8956,
+      "sourceScope": "4,461 original English non-positive-law Title16 code snapshots,4,461 identifiers,4,432 body hashes and4,422 wordings new to the US directory; not whole Acts. Bodies,credits,scoped government-text reuse,context,edition,deduplication and exact projections verified. Five partial pages omit thirteen tables;645 empty statuses and303 note-contained sections are not body pages. Fifteen exact factual repeal-reference comparisons and one separately bounded bracketed Act identifier comparison preserve original source/rendered characters and operative siblings/tails. The identifier is not a repeal notice or a reclassified paragraph. SourceCredit has7,054 separate comparisons. Four R.S. credits remain without invented dates or links. The same legislative credits classified in Title16/478a andTitle7/1012a are not independent enactments. Nested levels and all232 new structure nodes preserved. Underlying Memorial/private works are not licensed or copied. All141 source and15 actual-public-body corruption checks passed. Existing14,134 US sources,old source modules,DE/JP history and parent direct links preserved. No completeness,current-force,human-review,indexing or ad-delivery certification.",
+      "rootDiscoveryMode": "immutable-release-directory",
+      "immutableReleaseBase": "https://nanalab.kr/world-law-us-03/source-releases/us-title16-pl119-154-20261214/",
+      "directorySourceSnapshots": 4461,
+      "directorySitemapURLs": 4465,
+      "directorySitemapURL": "https://nanalab.kr/world-law-us-03/source-releases/us-title16-pl119-154-20261214/sitemap.xml",
+      "directoryHTMLPages": {
+        "ko": {
+          "path": "source-releases/us-title16-pl119-154-20261214/index.html",
+          "sha256": "a54b304bcd3f49ddd0fea37f6b14edfd9279be7d04ae449866698fd9d1741eb1",
+          "bytes": 1700297
+        },
+        "en": {
+          "path": "source-releases/us-title16-pl119-154-20261214/en/index.html",
+          "sha256": "de3b4f55e1149fbf0c6a55353314ced95d6865498c18e6362b7a96ae1b6068d0",
+          "bytes": 1700233
+        },
+        "zh": {
+          "path": "source-releases/us-title16-pl119-154-20261214/zh/index.html",
+          "sha256": "809e0eec735dc61ba96a2d232d9a6b578a533877ce7c03758936cd2e3a8423ac",
+          "bytes": 1700155
+        },
+        "es": {
+          "path": "source-releases/us-title16-pl119-154-20261214/es/index.html",
+          "sha256": "161126592a79c2650301031491fb69312e2c87273d775d9d0f8ab0f0af760c38",
+          "bytes": 1700252
+        }
+      },
+      "directorySitemapSha256": "ed3740dd9862280130899c88248bd0033b171eac33ed898d44a49bedb95cc91c",
+      "directorySitemapBytes": 508580
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 14134,
-  "additionalVerifiedDirectoryStatutoryCharacters": 34625648,
+  "additionalVerifiedDirectoryDocuments": 18595,
+  "additionalVerifiedDirectoryStatutoryCharacters": 42600890,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 15
+  "additionalVerifiedDirectorySourcePackages": 16
 }
