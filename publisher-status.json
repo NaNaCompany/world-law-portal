@@ -8,9 +8,9 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 54193,
+  "aggregateAdditionalForeignDocuments": 54368,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 54227,
+  "aggregateLawDocuments": 54402,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
@@ -2407,12 +2407,72 @@
       },
       "directorySitemapSha256": "037498a39fbbd97b78703f202fe86f1d56f5ac6578e2dde7df44250e035254bd",
       "directorySitemapBytes": 130952
+    },
+    {
+      "repository": "world-law-us-06",
+      "country": "US",
+      "sourceFamily": "OLRC-USLM-positive-law-code-sections",
+      "verifiedCommit": "37c5576959a30196cadcf26c1c6339b6261edcff",
+      "verifiedAt": "2026-12-15T12:46:51.437005+00:00",
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "catalogUrl": "https://nanalab.kr/world-law-us-06/catalog-shards/us-title39-pl119-154-20261215.json",
+      "catalogSha256": "2a94843590e04b2df94624d864ff120cde8da0c1b6d5efb1ea1187eb6ff8b429",
+      "catalogBytes": 3753367,
+      "recordsSha256": "bc0c7a9c3003b234de594120ae1c6a5ffe6e3a4859b3c2568f4434fa6f24b996",
+      "documents": 175,
+      "sourceReviewSha256": "605c2bb564af9923a20190f0624f5b5d81db44fc4d79a07b977d42476c5af8a1",
+      "liveReceiptSha256": "a751e45979560c31141b2e91e2b8d0fdc496728cfd8337ba0f5193e93ff73e0d",
+      "publicFilesVerified": 7384,
+      "sourceScope": "175original English Title39Code snapshots. The1960citation,1970revision/reenactment and multiple historical1970/1971effective-date groups are distinct from current individual operation. Notes and factual annotations retain their original positions;no private IP,standards or records copied. Full scoped review: https://nanalab.kr/world-law-us-06/source-releases/us-title39-pl119-154-20261215/license/",
+      "rootDiscoveryMode": "immutable-release-directory",
+      "immutableReleaseBase": "https://nanalab.kr/world-law-us-06/source-releases/us-title39-pl119-154-20261215/",
+      "directorySourceSnapshots": 175,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "newCodeSectionSnapshots": 175,
+      "directorySitemapURLs": 179,
+      "directorySitemapURL": "https://nanalab.kr/world-law-us-06/source-releases/us-title39-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPages": {
+        "ko": {
+          "path": "source-releases/us-title39-pl119-154-20261215/index.html",
+          "sha256": "bfdf32fe728c5cc33ed90458f52879f59e95698db72daea27abf6017408e7dc7",
+          "bytes": 69022
+        },
+        "en": {
+          "path": "source-releases/us-title39-pl119-154-20261215/en/index.html",
+          "sha256": "680761ef62c2ffa3541bf0b4f58b9021ebf5d37ebcfbbdbe54a99bd959ab5eab",
+          "bytes": 69060
+        },
+        "zh": {
+          "path": "source-releases/us-title39-pl119-154-20261215/zh/index.html",
+          "sha256": "752bc6cfebbce4b7314e0882a40bb2ca8617df083346970f6fcfed98addce2ea",
+          "bytes": 68936
+        },
+        "es": {
+          "path": "source-releases/us-title39-pl119-154-20261215/es/index.html",
+          "sha256": "9324a66d04e1582baa141b7bcd7ee20c2568d5805dab521d590e5ec92c44a5d3",
+          "bytes": 69033
+        }
+      },
+      "directorySitemapSha256": "a0830b24a77c8cbc8c2c257d6354c2c6f4b918fdfc17eaa64f303f3f073fe33d",
+      "directorySitemapBytes": 20275
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 36900,
-  "additionalVerifiedDirectoryStatutoryCharacters": 88960956,
+  "additionalVerifiedDirectoryDocuments": 37075,
+  "additionalVerifiedDirectoryStatutoryCharacters": 89302812,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 39,
+  "additionalVerifiedDirectorySourcePackages": 40,
   "machineTranslationDirectoryExtensions": [
     {
       "schemaVersion": 1,
