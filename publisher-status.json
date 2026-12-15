@@ -8,9 +8,9 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 53039,
+  "aggregateAdditionalForeignDocuments": 54193,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 53073,
+  "aggregateLawDocuments": 54227,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
@@ -2347,12 +2347,72 @@
       },
       "directorySitemapSha256": "7b829cb1dd29017b537ac532f833862bae5c8d43111d4a372594f828be3dd415",
       "directorySitemapBytes": 20530
+    },
+    {
+      "repository": "world-law-us-06",
+      "country": "US",
+      "sourceFamily": "OLRC-USLM-positive-law-code-sections",
+      "verifiedCommit": "38cde918f7d87e3e1b29d5b20cec556f80912dcc",
+      "verifiedAt": "2026-12-15T11:27:25.217857+00:00",
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "catalogUrl": "https://nanalab.kr/world-law-us-06/catalog-shards/us-title38-pl119-154-20261215.json",
+      "catalogSha256": "a86183b09b32ed11023177c2bc4ca6b61596985af0d3a7a3bc7f3bf9a9584fc7",
+      "catalogBytes": 21733283,
+      "recordsSha256": "e9bc60dd4fd1cdf33c56fe25c639b35a6b6e6cf97a9dce22d8e77cb5cfe6bc2b",
+      "documents": 1154,
+      "sourceReviewSha256": "2f5bac3016cb079034a095e70ab66c67d4c6141d7388d897538a6dfe5a48720d",
+      "liveReceiptSha256": "00ec1a701dab780eefd85ea4c73352f9ec08e63d5fd08a9cdd1d8afad505682a",
+      "publicFilesVerified": 7017,
+      "sourceScope": "1154original positive-law Title38Code snapshots/1153sourceIDs/1154bodywordings.9partial pages omit10normative tables. Both1167sources arise from different2022Acts and keep their original numbers,footnote markers and actual addresses.1958codification/conditional1959historical commencement/1991savings do not date all current provisions. Full scoped review: https://nanalab.kr/world-law-us-06/source-releases/us-title38-pl119-154-20261215/license/",
+      "rootDiscoveryMode": "immutable-release-directory",
+      "immutableReleaseBase": "https://nanalab.kr/world-law-us-06/source-releases/us-title38-pl119-154-20261215/",
+      "directorySourceSnapshots": 1154,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "newCodeSectionSnapshots": 1154,
+      "directorySitemapURLs": 1158,
+      "directorySitemapURL": "https://nanalab.kr/world-law-us-06/source-releases/us-title38-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPages": {
+        "ko": {
+          "path": "source-releases/us-title38-pl119-154-20261215/index.html",
+          "sha256": "c544d82dea3f4efd43b52d4d8de054f7964fb9ea0d2770de53b2da05a5a8501a",
+          "bytes": 436526
+        },
+        "en": {
+          "path": "source-releases/us-title38-pl119-154-20261215/en/index.html",
+          "sha256": "45b597ee94753e4b381717daeef5e412ef20addccb5eb8953324746adb70327b",
+          "bytes": 438532
+        },
+        "zh": {
+          "path": "source-releases/us-title38-pl119-154-20261215/zh/index.html",
+          "sha256": "cb878b01b6f59fe7f84ecb9981d3e467fa32cda363d0a83b9a2927079b7c258a",
+          "bytes": 436461
+        },
+        "es": {
+          "path": "source-releases/us-title38-pl119-154-20261215/es/index.html",
+          "sha256": "953d89578de1df490d32252bd1191171fdf88617a8e62d3b04a3b026b77efd52",
+          "bytes": 436573
+        }
+      },
+      "directorySitemapSha256": "037498a39fbbd97b78703f202fe86f1d56f5ac6578e2dde7df44250e035254bd",
+      "directorySitemapBytes": 130952
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 35746,
-  "additionalVerifiedDirectoryStatutoryCharacters": 86197733,
+  "additionalVerifiedDirectoryDocuments": 36900,
+  "additionalVerifiedDirectoryStatutoryCharacters": 88960956,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 38,
+  "additionalVerifiedDirectorySourcePackages": 39,
   "machineTranslationDirectoryExtensions": [
     {
       "schemaVersion": 1,
