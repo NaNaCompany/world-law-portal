@@ -8,9 +8,9 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 56028,
+  "aggregateAdditionalForeignDocuments": 56967,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 56062,
+  "aggregateLawDocuments": 57001,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
@@ -2715,12 +2715,75 @@
       "publicSourceReviewURL": "https://nanalab.kr/world-law-us-07/source-releases/us-title42-pl119-154-20261216-batch1/source-review.json",
       "publicSourceReviewSha256": "8feaf6a33767a26ff08bd5830eda0c1d82a3d235e51ac0f2db314423398ce3d7",
       "publicSourceReviewBytes": 8066
+    },
+    {
+      "repository": "world-law-us-07",
+      "country": "US",
+      "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+      "verifiedCommit": "33ad0b6e876df87921fce8ca9c5dbf59e1764749",
+      "verifiedAt": "2026-12-15T19:22:00.719355+00:00",
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "catalogUrl": "https://nanalab.kr/world-law-us-07/catalog-shards/us-title42-pl119-154-20261216-batch2.json",
+      "catalogSha256": "0cc532dd0a0ee4b23968c7edeee6d5175923f45e7cb6bd10729b5bf1a2de219c",
+      "catalogBytes": 18694300,
+      "recordsSha256": "de31c4530c1fc03bbad71d91277e48b8e1142b213476948a8f9e84067fe75d2d",
+      "documents": 939,
+      "sourceReviewSha256": "eb678141876b63187a288ff997b03380877fcbf701683800347cdaf8308bad33",
+      "liveReceiptSha256": "a9adc480a3c16bec9d1740340454f04d3612d9d13018fe128265d5a8e958230c",
+      "publicFilesVerified": 3826,
+      "sourceScope": "Verified original English statutory wording from the official OLRC non-positive-law Title42 compilation Online@119-154. Each admitted own body, printed number/heading and supplied legislative source credit independently matches the actual linked official HTML. This title is not asserted enacted as one positive-law title. Preserve provided underlying dates and credits separately from the release-point date, XML creation and retrieval; no individual commencement or present force is certified. Only federal legislative wording and factual identification are approved for government-text reuse under17USC105 and the scoped official-source evidence. Government hosting does not license private standards, contractual data, assigned copyrights, faculty/contractor works, illustrations or editorial additions. Keyword/structure/media/legacy-credit/mismatch/history/dedup cases remain pending outside this batch. Notes, factual credits and navigation are excluded from the statutory body at marked source positions; supplied credits remain separately displayed. Figures,tables and formulas are excluded under the text-only policy; none occur within these admitted normative bodies. No missing text is reconstructed. The unmodified complete official archive stays private because its omitted/unreviewed material is outside this approval; link its official URL and record its complete hashes. Existing originals and histories stay unchanged. No national completeness,indexing,human legal-review or individual-rights guarantee.",
+      "rootDiscoveryMode": "immutable-release-directory",
+      "immutableReleaseBase": "https://nanalab.kr/world-law-us-07/source-releases/us-title42-pl119-154-20261216-batch2/",
+      "directorySourceSnapshots": 939,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "newCodeSectionSnapshots": 939,
+      "directorySitemapURLs": 944,
+      "directorySitemapURL": "https://nanalab.kr/world-law-us-07/source-releases/us-title42-pl119-154-20261216-batch2/sitemap.xml",
+      "directoryHTMLPages": {
+        "ko": {
+          "path": "source-releases/us-title42-pl119-154-20261216-batch2/index.html",
+          "sha256": "804d4e3a039eb2f0c9e4fba7cf06dd2c80261dd4bea66111a2fb8dc2ce9c0f73",
+          "bytes": 367446
+        },
+        "en": {
+          "path": "source-releases/us-title42-pl119-154-20261216-batch2/en/index.html",
+          "sha256": "b82a72d5fc58c64badd76e0a346df5608f5a5d34688aea501597e26fd06b4777",
+          "bytes": 367473
+        },
+        "zh": {
+          "path": "source-releases/us-title42-pl119-154-20261216-batch2/zh/index.html",
+          "sha256": "36c97ab6ddee01166ebb59d9b8be329b040ca90768717f4da0b8aa7d3a851050",
+          "bytes": 367459
+        },
+        "es": {
+          "path": "source-releases/us-title42-pl119-154-20261216-batch2/es/index.html",
+          "sha256": "64ba1064841b4d9e27f16bfdc89f51fcedd563b33e1eb12d1e1f7f2514f059b5",
+          "bytes": 367493
+        }
+      },
+      "directorySitemapSha256": "31eb520e185f5e8ae59429634d1e94539d6e1e5beae15d3cfb903adeb5e07901",
+      "directorySitemapBytes": 108813,
+      "publicSourceReviewURL": "https://nanalab.kr/world-law-us-07/source-releases/us-title42-pl119-154-20261216-batch2/source-review.json",
+      "publicSourceReviewSha256": "df1d2e00501d275b2f981c222fababae360528f290f19620c8b86fd026df457f",
+      "publicSourceReviewBytes": 7919
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 38717,
-  "additionalVerifiedDirectoryStatutoryCharacters": 93366935,
+  "additionalVerifiedDirectoryDocuments": 39656,
+  "additionalVerifiedDirectoryStatutoryCharacters": 97591926,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 43,
+  "additionalVerifiedDirectorySourcePackages": 44,
   "machineTranslationDirectoryExtensions": [
     {
       "schemaVersion": 1,
