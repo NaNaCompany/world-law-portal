@@ -15,11 +15,11 @@
       "status": "partial",
       "scope": "미국 연방 법률 원문 발췌 및 법률편집물 각 1건. 주법·규칙 전수 제외",
       "bulk": "https://www.govinfo.gov/bulkdata/",
-      "addedDocuments": 30374,
+      "addedDocuments": 31089,
       "addedDocumentScope": "Only individually listed original-language source snapshots in additions-catalog.json; not the full national corpus, not a certified statement of current force.",
       "additionsCatalog": "additions-catalog.json",
       "retainedLocalAddedDocuments": 112,
-      "additionalDirectoryDocuments": 30262,
+      "additionalDirectoryDocuments": 30977,
       "additionalDirectorySourceUnit": "U.S.Code section",
       "additionalDirectories": [
         {
@@ -1299,9 +1299,69 @@
           },
           "directorySitemapSha256": "23862cea91a2e162451c77f4ec00c36f0803e6a226f063307bfe15620622e94b",
           "directorySitemapBytes": 86847
+        },
+        {
+          "repository": "world-law-us-05",
+          "country": "US",
+          "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+          "verifiedCommit": "b906cb6795cec3d487b2366c648c870035e46709",
+          "verifiedAt": "2026-12-15T04:11:06.191845+00:00",
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es"
+          ],
+          "languagePaths": {
+            "ko": "",
+            "en": "en/",
+            "zh": "zh/",
+            "es": "es/"
+          },
+          "catalogUrl": "https://nanalab.kr/world-law-us-05/catalog-shards/us-title29-pl119-154-20261215.json",
+          "catalogSha256": "c2c00472acf4374b5ad66b4e5f3de593d24a90732df039289c6ce723bf45024c",
+          "catalogBytes": 11386323,
+          "recordsSha256": "fe16b792b954c20d8f46dde4b9b9c8f02731fe4a8b9e5a540435a03ff1657a9e",
+          "documents": 715,
+          "sourceReviewSha256": "1c8a3a1a338a25f17ee32b232161f1f6555c22697095f49dec69cfb862e77d70",
+          "liveReceiptSha256": "56ed7de7c0e163f1e6f75665f09479eee59a514d16b32383115bc3f86be2debb",
+          "publicFilesVerified": 6886,
+          "sourceScope": "Official non-positive-law Title29 federal Code compilation snapshots only. All715 own bodies, headings and provided legislative credits matched actual official HTML. Preserve original source identifiers, original case/en dashes/numbers, words, qualified hierarchy, attributes, parents, children, siblings and tails. The17 exact ASCII-hyphen official address bindings do not change original section numbers or legal wording. Twenty-one field-bound factual PubL display comparisons in10sources and1821 SourceCredit display comparisons never normalize retained XML/rendered statutory words. All715 own headings matched directly, with no own-number footnote exception. Original Acts, amendments, renumbering, Reorganization Plans and Executive Orders remain distinct components; no title-wide enactment, universal1935/1938/1974date or current commencement is inferred. Preserve the printed1952date in the source557 1950Plan19credit rather than silently correcting it; source216 has no stated plan effective date and none is imputed. All878 physical sections are accounted for as715 own nonempty snapshots,130 empty status blocks and33 note-contained nodes. No missing wording is reconstructed and note-contained sections are not automatically admitted. Ten whole normative tables are omitted at original positions in6explicitly partial pages. All510foreign nodes are under verified omitted ancestors:467normative-table descendants and43editorial-note descendants, not all normative. All210 retained item/subitem/level/proviso containers retain exact structure. Notes and factual credits are omitted from structured bodies at marked positions; original credit words remain separately displayed. The severability wording in new144 and677 is also present in oldTitle15s77z, but1933/1947/1970 enactments and their chapter referents are distinct. Preserve all identities, citations, bodies and peer/cross-source links. The715 snapshots have714 hashes and713 wordings new to the previousUS directory, not715 unique wholeActs or nationally unique meanings. ANSI equipment standards, state licensing/certification, confidential/proprietary records and60/40S&P/Lehman index references are legislative rules only; no actual private standard, index series/returns/constituents/methodology, private work, license, contract or private/personal record is reproduced or licensed. Public-domain Indian land is not a copyright declaration. Only retained federal legislative wording and factual identification are approved; government hosting alone is insufficient. Source creation, release, retrieval, enactment and individual legal operation are distinct. Existing originals and historical editions remain. Eligible enacted-note intake, German missing-body recovery and laterChina/Europe/unlisted countries remain in scope. No completeness, current legal force, present funding, human legal review, indexing or advertising delivery guarantee.",
+          "rootDiscoveryMode": "immutable-release-directory",
+          "immutableReleaseBase": "https://nanalab.kr/world-law-us-05/source-releases/us-title29-pl119-154-20261215/",
+          "directorySourceSnapshots": 715,
+          "compiledActSections": 0,
+          "federalCourtRules": 0,
+          "newCodeSectionSnapshots": 715,
+          "directorySitemapURLs": 719,
+          "directorySitemapURL": "https://nanalab.kr/world-law-us-05/source-releases/us-title29-pl119-154-20261215/sitemap.xml",
+          "directoryHTMLPages": {
+            "ko": {
+              "path": "source-releases/us-title29-pl119-154-20261215/index.html",
+              "sha256": "2f5e570cae04ae241cdb6b848851763410aabb9de999081f86258824091f985a",
+              "bytes": 269631
+            },
+            "en": {
+              "path": "source-releases/us-title29-pl119-154-20261215/en/index.html",
+              "sha256": "542f0b3098cd6a1e8091b5936c9509d2a5000d4f360c0e14b42a1ea04828da67",
+              "bytes": 269609
+            },
+            "zh": {
+              "path": "source-releases/us-title29-pl119-154-20261215/zh/index.html",
+              "sha256": "4ed02cb43508edc89680167a75b2c1d1f351c05b0d9b334e200c679cc020f790",
+              "bytes": 269501
+            },
+            "es": {
+              "path": "source-releases/us-title29-pl119-154-20261215/es/index.html",
+              "sha256": "d6863e4f9d2f6cd3dae1c451a43d74d3a69acb3b089a8723a29b095d93179683",
+              "bytes": 269636
+            }
+          },
+          "directorySitemapSha256": "1286ef90ddb7bb331a529ecbbc64b714ef45f13d64b9930429f4a1e8946f0b01",
+          "directorySitemapBytes": 81099
         }
       ],
-      "additionalDirectoryScope": "30,262 original English legal-text snapshots:30,163 code sections,26 compiled-Act sections and73 federal court rules;30,258 source identifiers and30,121 retained body hashes.28 Code-title packages and one Appendix. Positive-law Title28 is distinguished from non-positive-law compilations. Two original1932 sections are separate1996 enactments.122 partial pages:121 omit tables and1 omits figures. Original title codification, individual enactments, commencement and source metadata remain distinct. Empty statuses, external HTS/rule references and note-contained sections are not body pages. Preserve fixed release discovery and historical editions. No completeness or current-force certification."
+      "additionalDirectoryScope": "30,977 original English legal-text snapshots:30,878 Code sections,26 compiled-Act sections and73 court rules;30,973 source identifiers and30,834 retained body hashes.29 Code titles and one Appendix package. Title28 positive-law status is distinguished from non-positive-law compilations, including Title29. Same-numbered separate enactments and same-wording different Acts retain original identities and chapter contexts.128 partial pages:127 omit tables and1 omits figures. Original Acts,Reorganization Plans,Executive Orders and printed dates remain distinct;no universal enactment/current-commencement inference. Empty statuses,external references and note-contained nodes are not admitted bodies. Existing history and fixed release discovery remain. No completeness or current-force certification."
     },
     {
       "country": "ES",
