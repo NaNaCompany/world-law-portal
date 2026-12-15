@@ -2407,10 +2407,10 @@
     },
     {
       "country": "DE",
-      "addedDocuments": 6170,
-      "externalLawDocuments": 6170,
-      "aggregateLawDocuments": 6170,
-      "addedDocumentScope": "6155distinct official-source identities/6170renderings/6185HTML across3German repositories;5984preferred bodies/171excerpts including17factual headings.15processing corrections preserve all older originals. Latest3recoveries retain exact official announcement wording within narrowly reviewed XMLmarkup;not3newlaws,official editions or legal amendments. All retained dated6155inventory rows processed,not national completeness. No missing wording reconstructed,current-force certification or private-standard clearance.",
+      "addedDocuments": 6171,
+      "externalLawDocuments": 6171,
+      "aggregateLawDocuments": 6171,
+      "addedDocumentScope": "6,156 distinct official-source identities/6,171 renderings/6,186 HTML across three German repositories. One new official notice;15 preserved processing corrections. 5,985 preferred retained bodies and171 source excerpts,including17 factual headings. All previous sources,dates and renderings retained. This dated inventory comparison is not a national/current-force or full existing-version audit.",
       "directory": {
         "country": "DE",
         "repository": "world-law-de",
@@ -2840,13 +2840,55 @@
           "sourceReviewSha256": "2be18a8831d689e32744fc4198372f792df236dee003947b29d523c995d1eea5",
           "liveReceiptSha256": "99734255285c5aca4c2e36551579649124d23fbc3440b59c075aa6f5ae277ab7",
           "publicFilesVerified": 3153
+        },
+        {
+          "country": "DE",
+          "repository": "world-law-de-03",
+          "verifiedCommit": "5602e5b3c5adec504c3b33dcc4530a2a4c610915",
+          "verifiedAt": "2026-12-15T17:38:59.264968+00:00",
+          "catalogUrl": "https://nanalab.kr/world-law-de-03/catalog-shards/de03-new-official-notice-20261216.json",
+          "catalogSha256": "ee182bede91e62bac89c2dd0a61e41c2ad3d03ffb6936829971fce7214815aa1",
+          "catalogBytes": 8831,
+          "recordsSha256": "bba5ab4a806190d1d3ef68370520c52b3c33fc487c7586e68d64e557f1882d8e",
+          "documents": 1,
+          "recordRole": "new-official-source-snapshot",
+          "newOfficialSourceSnapshots": 1,
+          "newLegalAmendments": 0,
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es",
+            "de"
+          ],
+          "languagePaths": {
+            "ko": ""
+          },
+          "sourceScope": "One newly listed official governmental notice concerning calendar year2027. Own BGBl.2026I Nr.375 citation,section158(4)SGBVI authority and ministry wording independently match XML and three official HTML paragraphs. UrhG5(1),private standards outside5(3). One editorial note omitted;source dates retained. Calendar-year scope,execution/build/retrieval dates do not certify general commencement or present force. No website design,private records or unavailable wording reproduced.",
+          "sourceReviewSha256": "e2f0d2e6c70adb153a292dc6e3501be416eb0a54067b27dca6015d7c27b466fa",
+          "liveReceiptSha256": "ae71b5df4060fa69c83fd89590de5084d1954f6ea12c37816fad3cb8c744e07a",
+          "publicFilesVerified": 3159
         }
       ],
-      "retainedNormativeBodyDocuments": 5984,
+      "retainedNormativeBodyDocuments": 5985,
       "sourceExcerptDocuments": 171,
       "factualHeadingDocuments": 17,
-      "distinctSourceSnapshots": 6155,
-      "correctedRenderingSnapshots": 15
+      "distinctSourceSnapshots": 6156,
+      "correctedRenderingSnapshots": 15,
+      "datedInventoryRefresh20261216": {
+        "observedAt": "2026-12-15T17:11:00.291809+00:00",
+        "officialRows": 6156,
+        "previousDatedRows": 6155,
+        "newMissingSlugsBefore": 1,
+        "newlyCollectedSourceSnapshots": 1,
+        "remainingMissingSlugsInThisDatedList": 0,
+        "commonExistingSourceVersionsFullyAudited": false,
+        "RSSItems": 254,
+        "RSSItemsAreNewLawCount": false,
+        "sourceInventorySha256": "0eb73a9027a8efce0d3d4b457066a6d8b9239d47ca4f04eab2583bc158ad31a1",
+        "humanLegalReview": false,
+        "currentLegalForceCertified": false
+      }
     }
   ],
   "collectionPolicy": {

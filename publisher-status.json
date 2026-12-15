@@ -8,9 +8,9 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 55079,
+  "aggregateAdditionalForeignDocuments": 55080,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 55113,
+  "aggregateLawDocuments": 55114,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
@@ -556,15 +556,43 @@
       "sourceReviewSha256": "2be18a8831d689e32744fc4198372f792df236dee003947b29d523c995d1eea5",
       "liveReceiptSha256": "99734255285c5aca4c2e36551579649124d23fbc3440b59c075aa6f5ae277ab7",
       "publicFilesVerified": 3153
+    },
+    {
+      "country": "DE",
+      "repository": "world-law-de-03",
+      "verifiedCommit": "5602e5b3c5adec504c3b33dcc4530a2a4c610915",
+      "verifiedAt": "2026-12-15T17:38:59.264968+00:00",
+      "catalogUrl": "https://nanalab.kr/world-law-de-03/catalog-shards/de03-new-official-notice-20261216.json",
+      "catalogSha256": "ee182bede91e62bac89c2dd0a61e41c2ad3d03ffb6936829971fce7214815aa1",
+      "catalogBytes": 8831,
+      "recordsSha256": "bba5ab4a806190d1d3ef68370520c52b3c33fc487c7586e68d64e557f1882d8e",
+      "documents": 1,
+      "recordRole": "new-official-source-snapshot",
+      "newOfficialSourceSnapshots": 1,
+      "newLegalAmendments": 0,
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es",
+        "de"
+      ],
+      "languagePaths": {
+        "ko": ""
+      },
+      "sourceScope": "One newly listed official governmental notice concerning calendar year2027. Own BGBl.2026I Nr.375 citation,section158(4)SGBVI authority and ministry wording independently match XML and three official HTML paragraphs. UrhG5(1),private standards outside5(3). One editorial note omitted;source dates retained. Calendar-year scope,execution/build/retrieval dates do not certify general commencement or present force. No website design,private records or unavailable wording reproduced.",
+      "sourceReviewSha256": "e2f0d2e6c70adb153a292dc6e3501be416eb0a54067b27dca6015d7c27b466fa",
+      "liveReceiptSha256": "ae71b5df4060fa69c83fd89590de5084d1954f6ea12c37816fad3cb8c744e07a",
+      "publicFilesVerified": 3159
     }
   ],
-  "additionalCountryDirectoryDocuments": 6170,
-  "additionalCountryDirectoryNormativeBodyDocuments": 5984,
+  "additionalCountryDirectoryDocuments": 6171,
+  "additionalCountryDirectoryNormativeBodyDocuments": 5985,
   "additionalCountryDirectorySourceExcerpts": 171,
   "additionalCountryDirectoryFactualHeadings": 17,
-  "additionalCountryDistinctSourceSnapshots": 6155,
+  "additionalCountryDistinctSourceSnapshots": 6156,
   "additionalCountryCorrectedRenderings": 15,
-  "newOfficialSourceSnapshotsFromLatestRelease": 0,
+  "newOfficialSourceSnapshotsFromLatestRelease": 1,
   "newLegalAmendmentsFromLatestRelease": 0,
   "verifiedAdditionalCountryDirectories": [
     {
