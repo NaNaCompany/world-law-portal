@@ -15,11 +15,11 @@
       "status": "partial",
       "scope": "미국 연방 법률 원문 발췌 및 법률편집물 각 1건. 주법·규칙 전수 제외",
       "bulk": "https://www.govinfo.gov/bulkdata/",
-      "addedDocuments": 32231,
+      "addedDocuments": 33553,
       "addedDocumentScope": "Only individually listed original-language source snapshots in additions-catalog.json; not the full national corpus, not a certified statement of current force.",
       "additionsCatalog": "additions-catalog.json",
       "retainedLocalAddedDocuments": 112,
-      "additionalDirectoryDocuments": 32119,
+      "additionalDirectoryDocuments": 33441,
       "additionalDirectorySourceUnit": "U.S.Code section",
       "additionalDirectories": [
         {
@@ -1539,9 +1539,69 @@
           },
           "directorySitemapSha256": "02c021cca506a4c67f8e356fd583a3f756a860cf726d0d641b29a234170e068a",
           "directorySitemapBytes": 8712
+        },
+        {
+          "repository": "world-law-us-05",
+          "country": "US",
+          "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+          "verifiedCommit": "a0ac63353311daba3c3f089719bef9cbb718fe5b",
+          "verifiedAt": "2026-12-15T07:37:22.127431+00:00",
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es"
+          ],
+          "languagePaths": {
+            "ko": "",
+            "en": "en/",
+            "zh": "zh/",
+            "es": "es/"
+          },
+          "catalogUrl": "https://nanalab.kr/world-law-us-05/catalog-shards/us-title33-pl119-154-20261215.json",
+          "catalogSha256": "4f18fff8b6b227a38d12c817b798b3ed01576c8f54f4cf80fda4b17e9ab36b50",
+          "catalogBytes": 21628639,
+          "recordsSha256": "5d2ace4a587f670d7e11066e5b2048a23f9b76f0a304ddee8ef0cc98bd921645",
+          "documents": 1322,
+          "sourceReviewSha256": "20d9b5d5cdabf2df02b45308f932cc212fb36c30b710a5c7d29dd9b95de7d9ee",
+          "liveReceiptSha256": "4ca7214cb46a16239586562c8d850cec7260694e1b5a4df0eea7b914b4c5bf9a",
+          "publicFilesVerified": 11874,
+          "sourceScope": "Official non-positive-law Title33 federal Code snapshots,not an enacted whole title or certification of present individual operation. All1322own headings and legislative credits match actual official HTML;1315bodies match directly. Six exact repeal-citation references and one Act-identifier reference have independently bounded display-only comparisons. The latter is inside an operative reporting paragraph and is not classified as a repeal or permission to normalize that paragraph. Original XML and rendered legal words,dashes,case,numbers,qualified hierarchy,attributes,parents,children,siblings and tails remain unchanged.95observedASCII-hyphen address aliases do not change original en-dash identifiers/numbers.2369SourceCredit display comparisons are never original-body normalization. Two whole normative tables in1285are omitted and that page is partial. A different page,59j–1,is already a partial original Code source:its5boundary descriptions say[Omitted] inXML;officialCodeHTMLalso omits the five labeled fragments. The5originalXMLnumber/heading labels remain intact in reproduction;only a comparison copy excludes those exact original paragraphs to reconcile the separate officialHTMLedition. No missing boundary descriptions are reconstructed. Show this source-partial status and originalStatutes102Stat4032–4038link separately from portal table omission.1646physical sections accounted for:1322ownnonempty,219ownempty,28combinedempty,77note-contained.230retained item/subitem/level structures verified exactly.741foreignXHTMLnodes bind to714normative-table descendants and27omitted-editorial-note descendants;retainedforeign0. Same1947chapter411section1power-vessel appropriation rule retains two original Code classifications575and701b–9,not two distinct Acts or extra unique wording. Generic1940bridge appropriation authorization518and MarineDebrisFoundation1967debt/full-faith disclaimer match wording in separate1988NationalConstitutionCenter and1984NationalFishAndWildlifeFoundation Acts respectively;preserve each distinct source/credit/context and old links. No present funding or general agency-status inference.1322snapshots/1321bodyhashes/1319wordings new to prior32119USdirectory,not wholeActcounts or nationalsemanticuniqueness. RS/Plan38providedcreditcases and17older-reference cases reviewed;preserve actual printedRSsectionnumbers,16plan-containingcreditsand dates,with no universal1874date or inventedRSlink/individualcommencement. Source668preserves27Stat508without inventing punctuation or missingreference.147broadprivate-material contexts are legal licensing/permit/procurement/confidentiality/patent-reservation/trademark-authority/rating-agency-definition rules,not actual licenses,manuals,bids,inventions,patent grants,marks,private ratings,data,personal/confidential records or copyrighted standards. Approve only retained federal legislative wording and factual identification under reviewed17USC105/OLRC/GPOscope;governmenthostingalone is not blanket permission for private works. Sourcecreation,release,retrieval,each enactment/amendment and legal operation remain distinct. Preserve originals/history/renderers/catalogs/guards. Eligible enacted-note intake,German missing-body recovery and laterChina/Europe/unlistedcountries remain. No completeness,currentforce,funding,humanlegalreview,indexing or ad-delivery guarantee.",
+          "rootDiscoveryMode": "immutable-release-directory",
+          "immutableReleaseBase": "https://nanalab.kr/world-law-us-05/source-releases/us-title33-pl119-154-20261215/",
+          "directorySourceSnapshots": 1322,
+          "compiledActSections": 0,
+          "federalCourtRules": 0,
+          "newCodeSectionSnapshots": 1322,
+          "directorySitemapURLs": 1326,
+          "directorySitemapURL": "https://nanalab.kr/world-law-us-05/source-releases/us-title33-pl119-154-20261215/sitemap.xml",
+          "directoryHTMLPages": {
+            "ko": {
+              "path": "source-releases/us-title33-pl119-154-20261215/index.html",
+              "sha256": "a3452cb7ae57f86960d2ccda40ef362eb4f0e5e2974a570450d84947c0bd6eef",
+              "bytes": 501845
+            },
+            "en": {
+              "path": "source-releases/us-title33-pl119-154-20261215/en/index.html",
+              "sha256": "7e05d87ccb5d17febf19b1f4a069144aae089113f8a66221c7210d5d4ba2c837",
+              "bytes": 501840
+            },
+            "zh": {
+              "path": "source-releases/us-title33-pl119-154-20261215/zh/index.html",
+              "sha256": "23c4542b20355a2a265b6aeb168e0d062f9a92aa9f1f4e3ba67f8d1e94a18a12",
+              "bytes": 501703
+            },
+            "es": {
+              "path": "source-releases/us-title33-pl119-154-20261215/es/index.html",
+              "sha256": "e1029170098f625131dfd30ae4ed0c481ddccac85a91619cd02e7479fa094f56",
+              "bytes": 501830
+            }
+          },
+          "directorySitemapSha256": "c4988dc3b382b6fb5a390df883f837868d057d66b4444dd2610dffc28891e49a",
+          "directorySitemapBytes": 149819
         }
       ],
-      "additionalDirectoryScope": "32,119 original English legal-text snapshots:32,020 Code sections,26 compiled-Act sections and73 court rules;32,115 source identifiers and31,973 retained body hashes.32 Code titles and one Appendix. Title32 positive-law codification in1956chapter1041section2 is independently located and distinct from each current enactment,amendment and commencement. Original101initialcredit does not print section2;none is inserted;later amendment section numbers remain. Same-numbered separate Acts,same-codification different chapter scopes and same-wording distinct Acts remain distinct.130 partial pages:129 omit tables and1 figures. Original Acts,Reorganization Plans,Executive Orders,Revised Statutes citations and printed dates remain. Empty statuses,external references and note-contained nodes are not admitted bodies. Original history and immutable release discovery remain. No completeness,current-force or actual present funding certification."
+      "additionalDirectoryScope": "33,441 original English legal-text snapshots: 33,342 Code sections, 26 compiled-Act sections and 73 court rules; 33,437 source identifiers and 33,292 body hashes. There are 33 Code titles and one Appendix. Title 33 is a non-positive-law compilation, not an enactment of the whole title. Individual Acts, amendments, RS citations, Plans, Executive Orders and printed dates remain distinct. Same-enactment Code classifications and identical words in different Acts retain their sources and contexts. Of 132 partial pages, 130 omit tables, one omits figures and one already lacks five boundary descriptions in its original Code source. Preserve that source’s XML labels without reconstructing missing descriptions. Empty statuses, external references and note-contained nodes are not body pages. Original history and fixed release discovery remain. No completeness, current-force, present funding or human legal-review certification."
     },
     {
       "country": "ES",
