@@ -15,11 +15,11 @@
       "status": "partial",
       "scope": "미국 연방 법률 원문 발췌 및 법률편집물 각 1건. 주법·규칙 전수 제외",
       "bulk": "https://www.govinfo.gov/bulkdata/",
-      "addedDocuments": 29585,
+      "addedDocuments": 29607,
       "addedDocumentScope": "Only individually listed original-language source snapshots in additions-catalog.json; not the full national corpus, not a certified statement of current force.",
       "additionsCatalog": "additions-catalog.json",
       "retainedLocalAddedDocuments": 112,
-      "additionalDirectoryDocuments": 29473,
+      "additionalDirectoryDocuments": 29495,
       "additionalDirectorySourceUnit": "U.S.Code section",
       "additionalDirectories": [
         {
@@ -1179,9 +1179,69 @@
           },
           "directorySitemapSha256": "3d909dd361f2a194e58363be545c2033011375545afe01a874581269e4512bf9",
           "directorySitemapBytes": 214725
+        },
+        {
+          "repository": "world-law-us-05",
+          "country": "US",
+          "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+          "verifiedCommit": "edfdecbfa950c837e0f7327907a762fd886b0fa0",
+          "verifiedAt": "2026-12-15T02:32:10.262964+00:00",
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es"
+          ],
+          "languagePaths": {
+            "ko": "",
+            "en": "en/",
+            "zh": "zh/",
+            "es": "es/"
+          },
+          "catalogUrl": "https://nanalab.kr/world-law-us-05/catalog-shards/us-title27-pl119-154-20261215.json",
+          "catalogSha256": "95376f26d99aa6e359c9fc7122abe9f0283bf9b7924d22d4d477cb65a8a79b4b",
+          "catalogBytes": 293691,
+          "recordsSha256": "13c9557537da112741afbd76ceaa46a74ae8dcd6143540269f4308c97c2e4404",
+          "documents": 22,
+          "sourceReviewSha256": "7046520d589dea4725d0a751451966a6bde36254404f4dc522708f721037ff05",
+          "liveReceiptSha256": "b4790251b00cd102fd95acb2e36491ce7fed81fd7e77d18a646167551631e1c2",
+          "publicFilesVerified": 3892,
+          "sourceScope": "Official non-positive-law Title27 federal code compilation snapshots only. All22 own bodies, headings and provided legislative credits matched actual official HTML. Original source identifiers, case, numbers, words, dates, qualified hierarchy, attributes, siblings and tails remain unchanged. SourceCredit factual display comparisons apply to22 observed Pub. L. tokens only; no retained statutory wording is normalized. Preserve original Acts, renumbering and the explicitly identified1940 Reorganization PlansIII andIV with their stated June30,1940 effective component dates. Do not relabel a Reorganization Plan as an Act, infer title-wide enactment, assign all current provisions to1935, or confuse XML creation/release/retrieval with individual commencement. All45 physical section nodes are accounted for as22 own nonempty bodies and23 empty status blocks; no note-contained or embedded own bodies are admitted. Empty repealed, omitted and transferred status wording is not reconstructed as missing law. No normative media, foreign nodes, address aliases, factual body-display exceptions or source-number footnote exceptions are needed. Editorial notes and factual source credits are omitted from the structured body at marked source positions; original credit text remains separately displayed. The three source205 keyword occurrences concern retail-premises licensing restrictions and a trade-name provision mentioning the Patent and Trademark Office. No actual license instrument, brand image, private label, advertisement, business record, contract, private standard or underlying protected work is reproduced or licensed. All22 retained wordings are new to the previous US directory, not nationally unique meanings or22 whole Acts. Existing original sources and historical editions remain. Eligible separately enacted notes and German missing-body recovery remain in scope. No national completeness, current legal force, present funding, human legal review, indexing or advertising delivery guarantee.",
+          "rootDiscoveryMode": "immutable-release-directory",
+          "immutableReleaseBase": "https://nanalab.kr/world-law-us-05/source-releases/us-title27-pl119-154-20261215/",
+          "directorySourceSnapshots": 22,
+          "compiledActSections": 0,
+          "federalCourtRules": 0,
+          "newCodeSectionSnapshots": 22,
+          "directorySitemapURLs": 26,
+          "directorySitemapURL": "https://nanalab.kr/world-law-us-05/source-releases/us-title27-pl119-154-20261215/sitemap.xml",
+          "directoryHTMLPages": {
+            "ko": {
+              "path": "source-releases/us-title27-pl119-154-20261215/index.html",
+              "sha256": "c752583c4332af5a2fd8a57d6eda8295f6f203ddc6b39e49d359904c36f687d0",
+              "bytes": 12970
+            },
+            "en": {
+              "path": "source-releases/us-title27-pl119-154-20261215/en/index.html",
+              "sha256": "0e26415171984adad8f7b5d3c7549300dc3c166631a86396bde7deb19b785373",
+              "bytes": 12984
+            },
+            "zh": {
+              "path": "source-releases/us-title27-pl119-154-20261215/zh/index.html",
+              "sha256": "0bc3dd8e8adc91bae1cba44e8de6a6b5172d64c7cd0f0e7f4c95bec9138f5991",
+              "bytes": 12883
+            },
+            "es": {
+              "path": "source-releases/us-title27-pl119-154-20261215/es/index.html",
+              "sha256": "096f4a8ae85395a930e0b3a8e1df1bc069d54e804b9b66c43661502b2d04e8f8",
+              "bytes": 13033
+            }
+          },
+          "directorySitemapSha256": "a6e1efe5a4af74db163f898a4117a8c72ed6e07732f33d1c3a565def9dd4a496",
+          "directorySitemapBytes": 3002
         }
       ],
-      "additionalDirectoryScope": "29,473 original English legal-text snapshots: 29,374 code sections, 26 compiled-Act sections and 73 federal court rules; 29,470 distinct source identifiers and 29,332 retained body hashes. 26 code-title packages and one Appendix package. Compilation metadata and individual Act/rule authority remain distinct. 113 partial pages: 112 omit tables and 1 omits figures. Empty statuses, external HTS and rule references, and note-contained sections are not admitted body pages. Fixed release discovery and historical editions remain. No completeness or current-force certification."
+      "additionalDirectoryScope": "29,495 original English legal-text snapshots:29,396 code sections,26 compiled-Act sections and73 federal court rules;29,492 source identifiers and29,354 retained body hashes.27 code-title packages and one Appendix package. Compilation metadata, underlying Acts and explicitly identified Reorganization Plans remain distinct.113 partial pages:112 omit tables and1 omits figures. Empty statuses, external HTS/rule references and note-contained sections are not admitted body pages. Preserve fixed source-release discovery and historical editions. No completeness or current-force certification."
     },
     {
       "country": "ES",
