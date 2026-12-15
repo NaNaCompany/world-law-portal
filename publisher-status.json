@@ -8,9 +8,9 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 48850,
+  "aggregateAdditionalForeignDocuments": 49339,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 48884,
+  "aggregateLawDocuments": 49373,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
@@ -1927,12 +1927,72 @@
       },
       "directorySitemapSha256": "1f7fe79f45df3b76b5b2e849e38416e452b09862a5c3a2ce32d71e4c2c92e953",
       "directorySitemapBytes": 65698
+    },
+    {
+      "repository": "world-law-us-05",
+      "country": "US",
+      "sourceFamily": "OLRC-USLM-positive-law-code-sections",
+      "verifiedCommit": "76508bf9744c063b2d5923be12e67fc36dc0043d",
+      "verifiedAt": "2026-12-15T05:44:27.871354+00:00",
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "catalogUrl": "https://nanalab.kr/world-law-us-05/catalog-shards/us-title31-pl119-154-20261215.json",
+      "catalogSha256": "824eea442cd07f0ba79251592ad0ef097db667c078c8747f6c6c8e075611ea95",
+      "catalogBytes": 8093562,
+      "recordsSha256": "1dccab707613eaf7fcdd73e5a3606704c1e2be7ddf857d7f2e8343eb0444d56f",
+      "documents": 489,
+      "sourceReviewSha256": "58e6e99adf5819ad58f2cd6e5e6db27e618b270e5b657bf5021f6172739a5534",
+      "liveReceiptSha256": "8eaa0ca2ee5ee9fa61e4764fc237801ed5e2ae6395a19c34594b16fbd97f1a8d",
+      "publicFilesVerified": 9054,
+      "sourceScope": "Official positive-law Title31 federal Code snapshots,not a certification of present individual operation. All489own bodies,headings and provided legislative credits matched actual official HTML. Preserve original source IDs,numbers,case,dashes,words,qualified hierarchy,attributes,parents,children,siblings and tails. Four exact factual PubL display fields and1239SourceCredit mappings are comparison-only,never original XML/rendered body normalization. Actual1982-09-13PL97-258§1codification located in original enacting note and bounded official frontmatter EnactingClause,96Stat877. Original101credit printsPL97-258/date/statute without§1;do not invent unprinted§1in that credit. Do not date all489current provisions1982 or infer individual commencement/current force. All581physical sections accounted for:489own nonempty,9empty repealed statuses,83note-contained. Notes remain separately reviewed,not automatically admitted;no missing wording reconstructed. Two whole normative tables in5355/6903omitted at original positions in two explicitly partial pages. All19451foreign nodes are under exact omitted ancestors:344normative-table nodes and19107editorial-note nodes,not all normative. Retain48exact item/subitem containers. Notes,factual credits and navigation omitted at marked positions;original credits displayed separately. Same701/1101definition wording belongs to different GAOchapter7/budgetchapter11 scopes of the same1982codification,not distinct Acts or replacement editions.793appropriation-authorization wording equals seven oldpark/conservation/tribal statutory contexts from distinct Acts. Preserve all IDs,credits,dates,chapters/ subchapters and peer/cross-source links;authorization is not actual present appropriated funding.489snapshots/488hashes/487wordings new to priorUSdirectory,not489wholeActs or nationally unique meanings. Public confidentiality/licensing/banking/beneficial-ownership/coin/payment rules and6402nonproprietary/consensus data-standard requirements reproduce legislative references only,no actual private standards,software,datasets,feeds,license,private/personal identifier,application,banking/payment,procurement,research,trade-secret or confidential business record. Government hosting alone is not blanket reuse permission. Only retained federal legislative wording and factual identification approved. Source creation,release,retrieval,enactment and individual operation are distinct. Preserve all old originals/history. Eligible enacted-note intake,German missing-body recovery and laterChina/Europe/unlistedcountries remain. No completeness,currentforce,funding,humanlegalreview,indexing or ad-delivery guarantee.",
+      "rootDiscoveryMode": "immutable-release-directory",
+      "immutableReleaseBase": "https://nanalab.kr/world-law-us-05/source-releases/us-title31-pl119-154-20261215/",
+      "directorySourceSnapshots": 489,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "newCodeSectionSnapshots": 489,
+      "directorySitemapURLs": 493,
+      "directorySitemapURL": "https://nanalab.kr/world-law-us-05/source-releases/us-title31-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPages": {
+        "ko": {
+          "path": "source-releases/us-title31-pl119-154-20261215/index.html",
+          "sha256": "7347e163112f908f07bf59b9745577d0d5f6e2b1acdb11f6c9f1272172210409",
+          "bytes": 185878
+        },
+        "en": {
+          "path": "source-releases/us-title31-pl119-154-20261215/en/index.html",
+          "sha256": "5f4d48987d7a2d78765f5501d6b6c90a300d40900181b1a8ead068165459cdbf",
+          "bytes": 185862
+        },
+        "zh": {
+          "path": "source-releases/us-title31-pl119-154-20261215/zh/index.html",
+          "sha256": "c19ba77784a695b01f67b6ba9a9fa0a650c4c492699be27080dc58229232f284",
+          "bytes": 185705
+        },
+        "es": {
+          "path": "source-releases/us-title31-pl119-154-20261215/es/index.html",
+          "sha256": "e019c3967ffaee7b1d68bafbee2951ba4c8e1a35c5111190e87a50c0f13f76c7",
+          "bytes": 185919
+        }
+      },
+      "directorySitemapSha256": "32419052957a8b6b14d27d922af7e0e497d854f8c2b2be9deb529a20048f2231",
+      "directorySitemapBytes": 55714
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 31557,
-  "additionalVerifiedDirectoryStatutoryCharacters": 78976903,
+  "additionalVerifiedDirectoryDocuments": 32046,
+  "additionalVerifiedDirectoryStatutoryCharacters": 80195748,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 31,
+  "additionalVerifiedDirectorySourcePackages": 32,
   "machineTranslationDirectoryExtensions": [
     {
       "schemaVersion": 1,
