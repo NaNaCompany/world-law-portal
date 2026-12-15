@@ -8,29 +8,29 @@
   "images": 0,
   "pdfs": 0,
   "complete": false,
-  "aggregateAdditionalForeignDocuments": 55062,
+  "aggregateAdditionalForeignDocuments": 55078,
   "localLawDocuments": 2517,
-  "aggregateLawDocuments": 55096,
+  "aggregateLawDocuments": 55112,
   "localPublisherTagPages": 8340,
   "localKoreanLawDocuments": 0,
   "koreanDocumentsScope": "aggregate inventory, locally represented by unchanged redirects",
   "jp190RedirectPages": 190,
   "routingManifest": "jp190-routes.json",
   "fullSplitComplete": false,
-  "externalLawDocuments": 8640,
-  "externalJp02Documents": 2303,
+  "externalLawDocuments": 8656,
+  "externalJp02Documents": 2319,
   "japaneseEditionCoverage": {
     "uniqueLawIDs": 9001,
-    "editionPages": 9040,
+    "editionPages": 9056,
     "currentEditionsMatchedToCensus": 9000,
     "currentEditionsBeforeBatch": 580,
-    "scopeAsOf": "2026-12-13T11:16:13.555061+00:00",
-    "scope": "Earlier document dates retained. The newly added tax rule matches the actual official per-law revision history observed 2026-12-13T11:16:13.555061+00:00 and its exact body. Older whole-list and specific-law-list PreviousEnforced observations are retained unchanged and disclosed. This is a targeted history-origin exception, not a refreshed whole-law census. Existing Act audit is unchanged. Partial original-language text; not national completeness or legal-force certification.",
+    "scopeAsOf": "2026-12-15T15:09:17.618965+00:00",
+    "scope": "Sixteen later recorded original Japanese editions match the dated all-type official inventory observed on2026-12-16 and their exact bodies. Earlier9001law IDs and9040editions retain their original dates and text;the16newpages increase edition count only. The old cumulative census/history and Act-only audit remain unchanged. A separate fresh metadata comparison records8999eligible dated rows and four anomalous Previous/null metadata cases pending independent history/body review. Partial original-language text;not national completeness,current-force or individual-entitlement certification.",
     "newlyCoveredLawIDs": 8411,
-    "additionalNewerEditions": 39,
+    "additionalNewerEditions": 55,
     "observationScope": {
       "earliest": "2026-11-11T01:51:36.172244+00:00",
-      "latest": "2026-12-13T11:16:13.555061+00:00",
+      "latest": "2026-12-15T15:09:17.618965+00:00",
       "observations": [
         "2026-11-11T01:51:36.172244+00:00",
         "2026-11-11T02:53:12.314745+00:00",
@@ -61,19 +61,23 @@
         "2026-12-13T09:37:52.208220+00:00",
         "2026-12-13T10:05:40.464686+00:00",
         "2026-12-13T10:18:12.155167+00:00",
-        "2026-12-13T11:16:13.555061+00:00"
+        "2026-12-13T11:16:13.555061+00:00",
+        "2026-12-15T15:09:17.618965+00:00"
       ],
-      "meaning": "Per-document dated API metadata observations; no certification of current legal force."
+      "meaning": "Per-document or dated-inventory-completion observations;actual source-page and body retrieval times remain per document. Earlier snapshots unchanged;not current-force certification."
     },
     "baselineMeaning": "currentEditionsBeforeBatch=580 is the original pre-JP02-series current-edition baseline, not the prior incremental batch. newlyCoveredLawIDs and additionalNewerEditions are cumulative across JP02 batches.",
     "incrementalBatch": {
-      "repository": "world-law-jp-04",
-      "officialLawType": "MinisterialOrdinance",
-      "selectionOrigin": "actual-official-per-law-revision-history",
-      "newlyCoveredLawIDs": 1,
-      "additionalNewerEditions": 0,
-      "previousUniqueLawIDs": 9000,
-      "previousEditionPages": 9039
+      "repository": "world-law-jp-02",
+      "officialLawTypes": {
+        "MinisterialOrdinance": 10,
+        "Rule": 2,
+        "CabinetOrder": 4
+      },
+      "newlyCoveredLawIDs": 0,
+      "additionalNewerEditions": 16,
+      "previousUniqueLawIDs": 9001,
+      "previousEditionPages": 9040
     },
     "currentEditionCounterMeaning": "Legacy cumulative distinct-law coverage across dated observations; not a fresh all-type current-force census. See actRevisionCoverage for the dated Act-only comparison.",
     "actRevisionCoverage": {
@@ -86,15 +90,36 @@
       "auditSha256": "078f53829b904ae64f53b9bab6ea0e6abb200ab404e391c4fe83700c5338699b"
     },
     "currentEditionsMatchedToRevisionHistory": 1,
-    "currentEditionsMatchedToOfficialMetadata": 9001
+    "currentEditionsMatchedToOfficialMetadata": 9001,
+    "freshDatedRevisionComparison": {
+      "inventoryDate": "2026-12-16",
+      "observedAt": "2026-12-15T15:09:17.618965+00:00",
+      "officialRows": 9590,
+      "eligibleMetadataRows": 8999,
+      "exactCurrentRevisionRowsBefore": 8983,
+      "newerEditionPagesAdded": 16,
+      "exactEligibleRevisionRowsAfter": 8999,
+      "missingEligibleLawIDs": 0,
+      "remainingEligibleRevisionCandidates": 0,
+      "excludedMetadataStatuses": {
+        "not-current-enforced": 591
+      },
+      "anomalousPreviousOrNullCasesPending": 4,
+      "scope": "Exact dated API row/file identities and reviewed selected bodies only;excluded rows retained for separate review. Not an independent national-currentness census.",
+      "sourceInventorySha256": "69ba4d7bcb08d65cb8a8b7d7b9908ef9bb0673787e67b8411d61907c58774490",
+      "humanLegalReview": false,
+      "currentLegalForceCertified": false
+    }
   },
   "jp02LatestDeploymentReceipt": {
-    "commit": "48e69913b81647417b84eb4a66688770871eab7c",
-    "checkedAt": "2026-12-13T04:06:15.6692047Z",
-    "publicFilesChecked": 518,
-    "newLawPages": 500,
-    "verificationScope": "New/changed public files and unchanged-page samples. Prior unchanged public bytes are covered by the previous exact-commit verification plus Git blob preservation. All child HTML was checked statically.",
-    "proofSha256": "39cd7d0e2799667ef40acd2cd26d7ab2c9aa7a0f13e2076f59889a9b39478592"
+    "commit": "fe4b02a81b3339a71b8221a3d77380b133c466da",
+    "checkedAt": "2026-12-15T15:51:11.526825+00:00",
+    "publicFilesChecked": 2341,
+    "newLawPages": 0,
+    "newerEditionPages": 16,
+    "verificationScope": "Every public file matched exact Git archive after exact native Pages. Every older law Git blob and unchanged local working byte preserved;199oldCRLFfiles retained.",
+    "proofSha256": "88c59fda266701716181d276864d510284d84df48b7ba66a396e78d992745b2b",
+    "sourceCatalogSha256": "4a0ae54add492c6d867c20e7f49c2daacff7bc3795eab973c03d7c5593d075c4"
   },
   "externalJp03Documents": 3371,
   "jp03LatestDeploymentReceipt": {
