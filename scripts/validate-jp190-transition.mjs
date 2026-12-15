@@ -1,4 +1,4 @@
-import {validateAdditionalCountryDirectories} from './validate-additional-country-directories-v39.mjs';
+import {validateAdditionalCountryDirectories} from './validate-additional-country-directories-v40.mjs';
 import {validateCountryDirectories} from './validate-country-directories.mjs';
 import {loadAdditionsCatalog} from './catalog-shards.mjs';
 import {validateJp04Editions} from './validate-jp04-editions.mjs';
