@@ -31,10 +31,10 @@
   ],
   "lastAdditionAt": "2026-12-13T11:47:44.338144+00:00",
   "additionsCatalogDocuments": 8806,
-  "aggregateAdditionalForeignDocuments": 51521,
+  "aggregateAdditionalForeignDocuments": 51689,
   "localLawDocuments": 2517,
   "externalJp190Documents": 190,
-  "aggregateLawDocuments": 51555,
+  "aggregateLawDocuments": 51723,
   "localAdditionsCatalogDocuments": 166,
   "externalAdditionsCatalogDocuments": 8640,
   "aggregateAdditionsCatalogDocuments": 8806,
@@ -2228,12 +2228,72 @@
       },
       "directorySitemapSha256": "9839c24a030bab58311614430cbb9ce687517a4f2e8728419aba229d8f42fdc3",
       "directorySitemapBytes": 90258
+    },
+    {
+      "repository": "world-law-us-06",
+      "country": "US",
+      "sourceFamily": "OLRC-USLM-positive-law-code-sections",
+      "verifiedCommit": "cb248387970f57dcad078789d539f26105c69caa",
+      "verifiedAt": "2026-12-15T08:50:13.175403+00:00",
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "catalogUrl": "https://nanalab.kr/world-law-us-06/catalog-shards/us-title35-pl119-154-20261215.json",
+      "catalogSha256": "8a0615cfb0d7486a76702a8bca81d3f730d9e4da790a640a784b84f92586304a",
+      "catalogBytes": 2595859,
+      "recordsSha256": "403a4c181dd7888fb69c4cbbf1ad8a95f9141aaa2a471a1266688e62d23a4e99",
+      "documents": 168,
+      "sourceReviewSha256": "9d53e16a43ea71db703980b83e869b58e1fb6399608ee021a625e20e5df664c7",
+      "liveReceiptSha256": "e7a56bf559b8dc215b7a07a9710f2f54a1cb9b7af66e92c68f9ca0317f1995b6",
+      "publicFilesVerified": 1958,
+      "sourceScope": "Official positive-law Title35 Code snapshots. Actual XMLenacting note and bounded frontmatter Citation/Separability clauses locate act1952-07-19chapter950section1,66Stat792. The historical Actgeneral effective date1953-01-01has observed savings/exceptions;do not assign every present provision one1952enactment or1953commencement. Own1initial1952credit does not print section1;do not invent it,while preserving section1of1975and all later amendment references. All168own bodies,headings and supplied credits independently compared with officialHTML:167direct bodies and one exact repeal-reference display comparison in41(g);526SourceCredit citation maps are comparison-only. Original XML/rendered wording,IDs,case,dashes,numbers,qualified hierarchy,attributes,parents,children,siblings and tails unchanged.191physical section nodes accounted for:168ownnonempty,6ownempty,1combinedempty,16note-contained. No new retained structural containers,foreign namespaces,normative media or literal original-source omission markers observed.229broad contexts/68sources and4narrow copyright contexts reviewed as legislative USPTO organisation,functions,procedures,fees,rights,licensing,secrecy and consultation provisions. No actual patents,inventions,marks,seals,drawings,private journals,licences,applications,agreements,reports,plans,customer/complaint/personal records,secrets or underlying private works are copied or licensed. Government hosting alone is not blanket permission;reuse only reviewed federal legislative wording/factual identification under17USC105/OLRC/GPOscope. Attorney-fee wording285matches olderPlantVarietyProtection2565but distinct1952/1970Acts and patent/plant-variety contexts/credits/oldlink remain;no extra unique wording,universal entitlement or actual award certified.168snapshots/168hashes/167wordings new to prior34228USdirectory,not wholeActcounts or national semantic uniqueness. Preserve originals/history and all source dates. Eligible enacted notes,German recovery and further countries remain. No completeness,currentforce,humanlegalreview,indexing or ad-delivery guarantees.",
+      "rootDiscoveryMode": "immutable-release-directory",
+      "immutableReleaseBase": "https://nanalab.kr/world-law-us-06/source-releases/us-title35-pl119-154-20261215/",
+      "directorySourceSnapshots": 168,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "newCodeSectionSnapshots": 168,
+      "directorySitemapURLs": 172,
+      "directorySitemapURL": "https://nanalab.kr/world-law-us-06/source-releases/us-title35-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPages": {
+        "ko": {
+          "path": "source-releases/us-title35-pl119-154-20261215/index.html",
+          "sha256": "42cb0f1e7119065e003473e4eb63c9f54b485a86ec071ca33e29284df143d213",
+          "bytes": 65802
+        },
+        "en": {
+          "path": "source-releases/us-title35-pl119-154-20261215/en/index.html",
+          "sha256": "6aa231afefcaf5a677ba441311ae7632d3d7786832955b6116715cc8bc7e5e64",
+          "bytes": 65862
+        },
+        "zh": {
+          "path": "source-releases/us-title35-pl119-154-20261215/zh/index.html",
+          "sha256": "eec213d300dd4b824d380dffe2cab15807cc46fff02703a17e00af3e59903370",
+          "bytes": 65733
+        },
+        "es": {
+          "path": "source-releases/us-title35-pl119-154-20261215/es/index.html",
+          "sha256": "d5efcd59dbad88eb4e3bf3e30ca2329b7b9aaf565faa09953917b6a0372b0a52",
+          "bytes": 65856
+        }
+      },
+      "directorySitemapSha256": "4aadedac223b1624b74a81ef5393da5740ab9a31f6be8cf8b48fd2492ad5462e",
+      "directorySitemapBytes": 19317
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 34228,
-  "additionalVerifiedDirectoryStatutoryCharacters": 84947912,
+  "additionalVerifiedDirectoryDocuments": 34396,
+  "additionalVerifiedDirectoryStatutoryCharacters": 85214909,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 35,
+  "additionalVerifiedDirectorySourcePackages": 36,
   "machineTranslationDirectoryExtensions": [
     {
       "schemaVersion": 1,
