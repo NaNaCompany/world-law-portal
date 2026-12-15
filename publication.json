@@ -31,10 +31,10 @@
   ],
   "lastAdditionAt": "2026-12-13T11:47:44.338144+00:00",
   "additionsCatalogDocuments": 8806,
-  "aggregateAdditionalForeignDocuments": 49339,
+  "aggregateAdditionalForeignDocuments": 49412,
   "localLawDocuments": 2517,
   "externalJp190Documents": 190,
-  "aggregateLawDocuments": 49373,
+  "aggregateLawDocuments": 49446,
   "localAdditionsCatalogDocuments": 166,
   "externalAdditionsCatalogDocuments": 8640,
   "aggregateAdditionsCatalogDocuments": 8806,
@@ -2048,12 +2048,72 @@
       },
       "directorySitemapSha256": "32419052957a8b6b14d27d922af7e0e497d854f8c2b2be9deb529a20048f2231",
       "directorySitemapBytes": 55714
+    },
+    {
+      "repository": "world-law-us-05",
+      "country": "US",
+      "sourceFamily": "OLRC-USLM-positive-law-code-sections",
+      "verifiedCommit": "a98195050ab732154e669136c129a93541618a9c",
+      "verifiedAt": "2026-12-15T06:34:56.769804+00:00",
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "catalogUrl": "https://nanalab.kr/world-law-us-05/catalog-shards/us-title32-pl119-154-20261215.json",
+      "catalogSha256": "f447f3f6a7361048a59565522b47850caeb52b27c10e518b107fc230627e29ba",
+      "catalogBytes": 1133579,
+      "recordsSha256": "baed403c30d5f86772e29daef91696b01d674fc1d720d14828cc6a17c3bd64f0",
+      "documents": 73,
+      "sourceReviewSha256": "cba0b686d31c30ba3d04bb64e7e5f63b2866af1b654ccf6cec5805fecb8e52af",
+      "liveReceiptSha256": "46b28e13eef73e37321498c46ce8ac5486601d31b9562c58bbf126dcaf886121",
+      "publicFilesVerified": 9215,
+      "sourceScope": "Official positive-law Title32 federal Code snapshots only,not certification of present individual operation. All73own bodies,headings and provided legislative credits directly matched actual official HTML. Preserve original identifiers,numbers,case,dashes,words,qualified hierarchy,attributes,parents,children,siblings and tails. No body factual-display mappings,number-footnote exceptions or address aliases were required.197SourceCredit factual comparisons never normalize original XML/rendered statutory wording. Actual1956-08-10act,ch1041§2,70AStat596 codification located in original enacting note and bounded official frontmatter PositiveLaw;Citation clause. Own101initial1956credit component does not print§2;none is inserted. Later amendment sections in the same fullcredit remain exact and are not confused with title codification. Do not date all73current provisions1956 or infer individual commencement/currentforce.78physical sections accounted for as73own nonempty and5empty repealed statuses,no combined outside or note-contained sections. No missing wording reconstructed. No normative table,figure or formula subtrees in these retained source bodies;no partial media pages. All2438foreign XHTML nodes are under exact omitted editorial-note ancestors,not normative-media omissions. No new retained schema containers. Notes,factual credits and navigation omitted at marked source positions;original credit words separately displayed.73snapshots/73hashes/73wordings new to preceding32046USdirectory,not73wholeActs or nationally unique meanings. No sourceID/bodyhash overlaps with oldUSdirectory or rootUS114metadata;no corresponding rootTitle32historymetadata found,not nationalhistorical-absence claim. No narrow/broad external-material keywords or R.S./ReorganizationPlan/ExecutiveOrder source-credit components found in this bounded source inventory. Approve only retained federal legislative wording and factual identification. Government hosting alone is not blanket reuse permission for private works;no private standard,software,dataset,license,private/personal/confidential record reproduced or licensed. Source creation,release,retrieval,enactment and individual operation remain distinct. Preserve old originals/history/renderers/catalogs/guards. Eligible enacted-note intake,German missing-body recovery and laterChina/Europe/unlistedcountries remain. No completeness,currentforce,funding,humanlegalreview,indexing or ad-delivery guarantee.",
+      "rootDiscoveryMode": "immutable-release-directory",
+      "immutableReleaseBase": "https://nanalab.kr/world-law-us-05/source-releases/us-title32-pl119-154-20261215/",
+      "directorySourceSnapshots": 73,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "newCodeSectionSnapshots": 73,
+      "directorySitemapURLs": 77,
+      "directorySitemapURL": "https://nanalab.kr/world-law-us-05/source-releases/us-title32-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPages": {
+        "ko": {
+          "path": "source-releases/us-title32-pl119-154-20261215/index.html",
+          "sha256": "365c9620c343adb76db99518ac883b193e3109b228d1d818c2e573b42f86f187",
+          "bytes": 32436
+        },
+        "en": {
+          "path": "source-releases/us-title32-pl119-154-20261215/en/index.html",
+          "sha256": "995db47d6c5783b46a819539d0b6b5480ad5cd6f248d44a87a592e9e85ffe430",
+          "bytes": 32423
+        },
+        "zh": {
+          "path": "source-releases/us-title32-pl119-154-20261215/zh/index.html",
+          "sha256": "0dc43fa5a68db2b42c9036ef0b66898d946636968de8f050dadcf3b80dac065c",
+          "bytes": 32306
+        },
+        "es": {
+          "path": "source-releases/us-title32-pl119-154-20261215/es/index.html",
+          "sha256": "c07810defd30a9fc3953203cb528161ebc3071119b9e9a888af8d15115b8d744",
+          "bytes": 32465
+        }
+      },
+      "directorySitemapSha256": "02c021cca506a4c67f8e356fd583a3f756a860cf726d0d641b29a234170e068a",
+      "directorySitemapBytes": 8712
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 32046,
-  "additionalVerifiedDirectoryStatutoryCharacters": 80195748,
+  "additionalVerifiedDirectoryDocuments": 32119,
+  "additionalVerifiedDirectoryStatutoryCharacters": 80286730,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 32,
+  "additionalVerifiedDirectorySourcePackages": 33,
   "machineTranslationDirectoryExtensions": [
     {
       "schemaVersion": 1,
