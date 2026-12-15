@@ -31,10 +31,10 @@
   ],
   "lastAdditionAt": "2026-12-13T11:47:44.338144+00:00",
   "additionsCatalogDocuments": 8806,
-  "aggregateAdditionalForeignDocuments": 44866,
+  "aggregateAdditionalForeignDocuments": 46766,
   "localLawDocuments": 2517,
   "externalJp190Documents": 190,
-  "aggregateLawDocuments": 44900,
+  "aggregateLawDocuments": 46800,
   "localAdditionsCatalogDocuments": 166,
   "externalAdditionsCatalogDocuments": 8640,
   "aggregateAdditionsCatalogDocuments": 8806,
@@ -1688,12 +1688,72 @@
       },
       "directorySitemapSha256": "526ad2d20ba8bb27a3da6ba4e52fa58b32f23b5fd4255e014ef0fef3db766b8b",
       "directorySitemapBytes": 134147
+    },
+    {
+      "repository": "world-law-us-05",
+      "country": "US",
+      "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+      "verifiedCommit": "37e6f88a0f66d8cbdaf6611bf51cc41b0d9b5c74",
+      "verifiedAt": "2026-12-15T02:04:46.037789+00:00",
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "catalogUrl": "https://nanalab.kr/world-law-us-05/catalog-shards/us-title26-pl119-154-20261215.json",
+      "catalogSha256": "4392625468adc0e7c6aa11957e1bf3a4253a87af3b60730d49d215a832ddcc18",
+      "catalogBytes": 29141870,
+      "recordsSha256": "6d046ca322b114e54257fa4ac85428d793ed397e22550e267314e4c4e710c789",
+      "documents": 1900,
+      "sourceReviewSha256": "bd591e0140a3214fdf32f1cedea369f9848b53055a02fc830162ccbf0c03f62b",
+      "liveReceiptSha256": "beee8ab40c32aaa408f3c43ccc8cc68c83484507c63e967310f2ae3fad1928b3",
+      "publicFilesVerified": 3831,
+      "sourceScope": "Official Title 26 non-positive-law compilation snapshots, retaining only independently matched federal legislative wording and factual citations. The metadata does not deny enactment of the underlying Internal Revenue Code legislation. Do not assign every current provision to the 1954 enactment or infer current commencement from a credit, XML creation, release or retrieval date. All 1900 own bodies, headings and provided credits match actual official HTML. Preserve case-sensitive identifiers, original punctuation, source hierarchy and legal words. 149 bounded factual repeal fields were inspected; 146 exact Pub. L. references and 11804 SourceCredit display comparisons apply only to observed comparison fields, never global body normalization. Preserve the two source-bound number footnotes in 9815 and 9822 separately from their Code numbers; omit their editorial notes at their source positions. Omit 75 normative whole tables at original positions in 46 expressly partial pages; 4486 foreign XHTML nodes lie in these tables and another 3298 in separately omitted editorial notes. All 7784 foreign nodes remain omitted. Preserve 217 reviewed structural nodes, including the operative 3231(d) proviso, original attributes, children, text and tails. Classify 249 own and 13 combined empty status blocks separately; do not reconstruct missing bodies or count 115 note-contained sections as admitted laws. Retain statutory references to ASTM, Moody’s, Standard and Poor’s, software, databases, royalties, marks, artwork and confidentiality duties only. No underlying private standard, index data, publication, software, artwork, contract, tax return, personal data or trade secret is reproduced or licensed. Public-domain database language is a tax-definition condition, not an independent reuse permission. Preserve the identical 3123/3307 wording in distinct FICA/FUTA identities and credits; 1899 exact retained wordings are new to the prior US directory, not nationally unique meanings. Preserve historical editions and existing originals. Eligible separately enacted notes remain in scope. No completeness, current legal force, tax advice, present funding, human review, indexing or ad-delivery guarantee.",
+      "rootDiscoveryMode": "immutable-release-directory",
+      "immutableReleaseBase": "https://nanalab.kr/world-law-us-05/source-releases/us-title26-pl119-154-20261215/",
+      "directorySourceSnapshots": 1900,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "newCodeSectionSnapshots": 1900,
+      "directorySitemapURLs": 1904,
+      "directorySitemapURL": "https://nanalab.kr/world-law-us-05/source-releases/us-title26-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPages": {
+        "ko": {
+          "path": "source-releases/us-title26-pl119-154-20261215/index.html",
+          "sha256": "275e39b15df09426ca9467f51c2879a50caa7c65220c824146fd0cbb400f15dc",
+          "bytes": 715768
+        },
+        "en": {
+          "path": "source-releases/us-title26-pl119-154-20261215/en/index.html",
+          "sha256": "3039f223ff029a75afbe45b792b2912ac43148ce133fafb030c9f4c940707572",
+          "bytes": 715731
+        },
+        "zh": {
+          "path": "source-releases/us-title26-pl119-154-20261215/zh/index.html",
+          "sha256": "cbadbd0234025133b0ab9776aed44dc5783f6174fd87d049a7d8f731840b3dca",
+          "bytes": 715592
+        },
+        "es": {
+          "path": "source-releases/us-title26-pl119-154-20261215/es/index.html",
+          "sha256": "9fb1fc8adb2f1d263856692e322cf7fda0d913a8d225f18475e72f6685460e7f",
+          "bytes": 715756
+        }
+      },
+      "directorySitemapSha256": "3d909dd361f2a194e58363be545c2033011375545afe01a874581269e4512bf9",
+      "directorySitemapBytes": 214725
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 27573,
-  "additionalVerifiedDirectoryStatutoryCharacters": 64812012,
+  "additionalVerifiedDirectoryDocuments": 29473,
+  "additionalVerifiedDirectoryStatutoryCharacters": 73746640,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 26,
+  "additionalVerifiedDirectorySourcePackages": 27,
   "machineTranslationDirectoryExtensions": [
     {
       "schemaVersion": 1,
