@@ -31,10 +31,10 @@
   ],
   "lastAdditionAt": "2026-12-13T11:47:44.338144+00:00",
   "additionsCatalogDocuments": 8806,
-  "aggregateAdditionalForeignDocuments": 46788,
+  "aggregateAdditionalForeignDocuments": 47555,
   "localLawDocuments": 2517,
   "externalJp190Documents": 190,
-  "aggregateLawDocuments": 46822,
+  "aggregateLawDocuments": 47589,
   "localAdditionsCatalogDocuments": 166,
   "externalAdditionsCatalogDocuments": 8640,
   "aggregateAdditionsCatalogDocuments": 8806,
@@ -1808,12 +1808,72 @@
       },
       "directorySitemapSha256": "a6e1efe5a4af74db163f898a4117a8c72ed6e07732f33d1c3a565def9dd4a496",
       "directorySitemapBytes": 3002
+    },
+    {
+      "repository": "world-law-us-05",
+      "country": "US",
+      "sourceFamily": "OLRC-USLM-positive-law-code-sections",
+      "verifiedCommit": "ebd87425b8347fb681daebc537033f46ed20f454",
+      "verifiedAt": "2026-12-15T03:26:05.578189+00:00",
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "catalogUrl": "https://nanalab.kr/world-law-us-05/catalog-shards/us-title28-pl119-154-20261215.json",
+      "catalogSha256": "d84b5d73fd34a868be81f3c81254ee09bd98f60840c50c5f27db949057ea5fa6",
+      "catalogBytes": 10490467,
+      "recordsSha256": "f9e810e9f877bb0753cbfc1b83dbb0638d88640457ff0bbac33de30ee3f18960",
+      "documents": 767,
+      "sourceReviewSha256": "5bda778024a60589357c07113bee2bbf1b849c72bac250b019ea0ffb5a91bdf4",
+      "liveReceiptSha256": "577d610924c4b5acb9c4d0d80fe9b5f1a709dde9078bf8e90058ef6dea3edebc",
+      "publicFilesVerified": 5441,
+      "sourceScope": "Official positive-law Title28 federal code snapshots only. All767 own bodies, headings and provided legislative credits matched actual official HTML. The title codification Act1948-06-25,ch646,section1,62Stat869 was independently located; this does not assign all current provisions to1948 or certify individual commencement. Two original section1932 snapshots are distinct1996 enactments, with separate original credits and official routes, not editions or duplicate prose. Preserve both original1932 numbers, source IDs and qualified structure. Source-keyed comparison-only factual mappings apply to three body refs,1726 credit display tokens and two linked number-footnote markers; original retained words are not normalized. All907 physical section nodes are accounted for:767 own nonempty snapshots,39 empty status blocks and101 note-contained nodes. No missing wording is reconstructed. Nine whole normative tables are omitted in place in nine explicitly partial pages; all foreign XML nodes are under verified omitted ancestors, not all under normative tables. Eleven retained item containers preserve parents, attributes, children, siblings and tails. Original factual credits remain separately displayed; notes and media are omitted at marked source positions. Copyright, licensing, patent, film, CBA, employment and foreign-record references are statutory rules only, not licenses or reproductions of underlying private works or records. Only retained federal legislative wording and factual citations are approved; government hosting alone is insufficient. Creation, release, retrieval, enactment, amendment and commencement remain distinct. Existing originals and historical editions remain. Eligible enacted-note intake and German missing-body recovery remain in scope. No national completeness, independent current-force, funding, human-review, indexing or advertising-delivery guarantee.",
+      "rootDiscoveryMode": "immutable-release-directory",
+      "immutableReleaseBase": "https://nanalab.kr/world-law-us-05/source-releases/us-title28-pl119-154-20261215/",
+      "directorySourceSnapshots": 767,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "newCodeSectionSnapshots": 767,
+      "directorySitemapURLs": 771,
+      "directorySitemapURL": "https://nanalab.kr/world-law-us-05/source-releases/us-title28-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPages": {
+        "ko": {
+          "path": "source-releases/us-title28-pl119-154-20261215/index.html",
+          "sha256": "54ec41df717bb6a036247cb4504606b5f22bf49f9ca6cbfedac072ba820ef466",
+          "bytes": 283776
+        },
+        "en": {
+          "path": "source-releases/us-title28-pl119-154-20261215/en/index.html",
+          "sha256": "786631191cc72a529fd97a728163ec353e7fdc46768182815f5a09fc5a29d78c",
+          "bytes": 283771
+        },
+        "zh": {
+          "path": "source-releases/us-title28-pl119-154-20261215/zh/index.html",
+          "sha256": "68f1b5699b60c65222ab094953f8b641e5256fa6bc4963ebf4da3aa87b1bae63",
+          "bytes": 283648
+        },
+        "es": {
+          "path": "source-releases/us-title28-pl119-154-20261215/es/index.html",
+          "sha256": "eb460316cc5dc068d241dc385a41a924e23d9cceb12dfa4a1e42162c3db88d14",
+          "bytes": 283790
+        }
+      },
+      "directorySitemapSha256": "23862cea91a2e162451c77f4ec00c36f0803e6a226f063307bfe15620622e94b",
+      "directorySitemapBytes": 86847
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 29495,
-  "additionalVerifiedDirectoryStatutoryCharacters": 73793285,
+  "additionalVerifiedDirectoryDocuments": 30262,
+  "additionalVerifiedDirectoryStatutoryCharacters": 74853245,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 28,
+  "additionalVerifiedDirectorySourcePackages": 29,
   "machineTranslationDirectoryExtensions": [
     {
       "schemaVersion": 1,
