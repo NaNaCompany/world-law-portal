@@ -15,11 +15,11 @@
       "status": "partial",
       "scope": "미국 연방 법률 원문 발췌 및 법률편집물 각 1건. 주법·규칙 전수 제외",
       "bulk": "https://www.govinfo.gov/bulkdata/",
-      "addedDocuments": 31089,
+      "addedDocuments": 31669,
       "addedDocumentScope": "Only individually listed original-language source snapshots in additions-catalog.json; not the full national corpus, not a certified statement of current force.",
       "additionsCatalog": "additions-catalog.json",
       "retainedLocalAddedDocuments": 112,
-      "additionalDirectoryDocuments": 30977,
+      "additionalDirectoryDocuments": 31557,
       "additionalDirectorySourceUnit": "U.S.Code section",
       "additionalDirectories": [
         {
@@ -1359,9 +1359,69 @@
           },
           "directorySitemapSha256": "1286ef90ddb7bb331a529ecbbc64b714ef45f13d64b9930429f4a1e8946f0b01",
           "directorySitemapBytes": 81099
+        },
+        {
+          "repository": "world-law-us-05",
+          "country": "US",
+          "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+          "verifiedCommit": "ee20edcf44aba30cd4ee41ff2fc5e9d056fa65d4",
+          "verifiedAt": "2026-12-15T05:03:03.981066+00:00",
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es"
+          ],
+          "languagePaths": {
+            "ko": "",
+            "en": "en/",
+            "zh": "zh/",
+            "es": "es/"
+          },
+          "catalogUrl": "https://nanalab.kr/world-law-us-05/catalog-shards/us-title30-pl119-154-20261215.json",
+          "catalogSha256": "25093fd673a30ea4da232ab3c5044234626f147957ac481392a60c43774b6fec",
+          "catalogBytes": 8503731,
+          "recordsSha256": "c7b7f2834092411ac1c891539c02cbc02eb4196d0db1a700a5376cb950168538",
+          "documents": 580,
+          "sourceReviewSha256": "b00ffabeefc5eeda8eddd7bd788a897eb2e8ceb0164ea3b54ede202f27eaae84",
+          "liveReceiptSha256": "86961944d211f8476d1aa2444beebe3f1d1f88c21442ebc567fb5625668dbeb4",
+          "publicFilesVerified": 8061,
+          "sourceScope": "Official non-positive-law Title30 federal Code compilation snapshots only. All580 own bodies,headings and provided legislative credits matched actual official HTML. Preserve original source identifiers,case,en dashes,numbers,words,qualified hierarchy,attributes,parents,children,siblings and tails. Six exact ASCII-hyphen official address aliases do not change original numbers or wording. Five field-bound factual PubL display comparisons and818 SourceCredit mappings are comparison-only,never retained body normalization. All580own headings matched directly,no own-number footnote exception. Twenty literal R.S. credits are preserved as printed without invented dates,links,universal1874enactment or individual commencement. Non-positive compilation is not an enacted whole title; preserve each Act and amendment with its actual credit/date. All635physical sections accounted for:580own nonempty,46empty status blocks,9note-contained. No missing wording reconstructed; note-contained material separately reviewed,not automatically admitted. No source-tagged normative media or foreign namespaces found. All33retained containers including sixsubsubitems in825 and the1260proviso retain exact wording/hierarchy. Source notes,factual credits and navigation are omitted at marked positions,original credit words separately displayed. Same severability wording1297/1757 belongs to distinct1977/1983Acts and chapter referents; preserve identities,headings,credits,bodies and peer links.580snapshots,579hashes/newwordings relative to priorUS directory,not580uniqueActs or nationally unique meanings. ASTM D388–38 is a legislative reference only,no actual private standard,coal-rank table,publication or protected underlying work reproduced/licensed. Mineral/energy/exploration/export/deep-seabed licensing rules and confidentiality/intergovernmental disclosure rules reproduce no actual license,contract,application,plan,private/personal or trade-secret record. Six public-domain references concern land/property status,not copyright freedom.1273incorporation by reference is the federal legislative requirement only,no actual State program,executed lease or private standard. Only retained federal legislative wording and factual identification approved,not blanket permission from government hosting. Source creation,release,retrieval,enactment and individual operation are distinct. Existing originals and historical editions remain. Eligible enacted-note intake,German missing-body recovery and laterChina/Europe/unlisted-country expansion remain. No completeness,current force,present funding,human legal review,indexing or advertising delivery guarantee.",
+          "rootDiscoveryMode": "immutable-release-directory",
+          "immutableReleaseBase": "https://nanalab.kr/world-law-us-05/source-releases/us-title30-pl119-154-20261215/",
+          "directorySourceSnapshots": 580,
+          "compiledActSections": 0,
+          "federalCourtRules": 0,
+          "newCodeSectionSnapshots": 580,
+          "directorySitemapURLs": 584,
+          "directorySitemapURL": "https://nanalab.kr/world-law-us-05/source-releases/us-title30-pl119-154-20261215/sitemap.xml",
+          "directoryHTMLPages": {
+            "ko": {
+              "path": "source-releases/us-title30-pl119-154-20261215/index.html",
+              "sha256": "9acefe7d1983e58448d0d4ed9a083eac6c1fa3df9aebd93acff5c45bc5fa37de",
+              "bytes": 224190
+            },
+            "en": {
+              "path": "source-releases/us-title30-pl119-154-20261215/en/index.html",
+              "sha256": "ae8b2205667ef1b8d8ee6d0b757589e82f37f0751da7c27030b858d5fd405c89",
+              "bytes": 224181
+            },
+            "zh": {
+              "path": "source-releases/us-title30-pl119-154-20261215/zh/index.html",
+              "sha256": "d7c8406888ad45da3dc4b7f15b7b14c4800709b3b6ec68321e925d8e0cb30324",
+              "bytes": 224073
+            },
+            "es": {
+              "path": "source-releases/us-title30-pl119-154-20261215/es/index.html",
+              "sha256": "02942a029d0f962821dcaf8dc39a1fe10f4d12f1efea29fdb3cf55d5e482e579",
+              "bytes": 224175
+            }
+          },
+          "directorySitemapSha256": "1f7fe79f45df3b76b5b2e849e38416e452b09862a5c3a2ce32d71e4c2c92e953",
+          "directorySitemapBytes": 65698
         }
       ],
-      "additionalDirectoryScope": "30,977 original English legal-text snapshots:30,878 Code sections,26 compiled-Act sections and73 court rules;30,973 source identifiers and30,834 retained body hashes.29 Code titles and one Appendix package. Title28 positive-law status is distinguished from non-positive-law compilations, including Title29. Same-numbered separate enactments and same-wording different Acts retain original identities and chapter contexts.128 partial pages:127 omit tables and1 omits figures. Original Acts,Reorganization Plans,Executive Orders and printed dates remain distinct;no universal enactment/current-commencement inference. Empty statuses,external references and note-contained nodes are not admitted bodies. Existing history and fixed release discovery remain. No completeness or current-force certification."
+      "additionalDirectoryScope": "31,557 original English legal-text snapshots:31,458 Code sections,26 compiled-Act sections and73 court rules;31,553 source identifiers and31,413 retained body hashes.30 Code titles and one Appendix package. Title28 positive-law status is distinguished from non-positive-law compilations, including Title30. Same-numbered separate enactments and same-wording different Acts retain original identities and chapter contexts.128 partial pages:127 omit tables and1 omits figures. Original Acts,Reorganization Plans,Executive Orders and printed dates remain distinct;no universal enactment/current-commencement inference. Empty statuses,external references and note-contained nodes are not admitted bodies. Existing history and fixed release discovery remain. No completeness or current-force certification."
     },
     {
       "country": "ES",
