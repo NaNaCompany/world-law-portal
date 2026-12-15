@@ -1384192,11 +1384192,11 @@
       "sourceFragmentSha256": "49fdfcfa26b7cf1c00629f4d1eaea72d5ed8c384f9d380883a1ff4d2a2e64ef4"
     }
   ],
-  "updatedAt": "2026-12-15T15:59:23.761785+00:00",
-  "totalDocuments": 8822,
+  "updatedAt": "2026-12-15T16:44:59.585940+00:00",
+  "totalDocuments": 8823,
   "localDocuments": 166,
-  "externalDocuments": 8656,
-  "aggregateDocuments": 8822,
+  "externalDocuments": 8657,
+  "aggregateDocuments": 8823,
   "routingManifest": "jp190-routes.json",
   "inlineDocumentCount": 8395,
   "documentStorage": "inline-and-verified-external-shards-v1",
@@ -1384231,6 +1384231,16 @@
       "bytes": 290093,
       "documents": 16,
       "recordsSha256": "e934edb71878829d361d3ef7b4eb11fc8778d94e2bef7252ea8301358fac82cd"
+    },
+    {
+      "id": "jp02-history-current-act-20261216-batch1",
+      "repository": "world-law-jp-02",
+      "commit": "18643e451b16626c5d174e8d4c7c1500d7faee5c",
+      "url": "https://nanalab.kr/world-law-jp-02/catalog-shards/jp02-history-current-act-20261216-batch1.json",
+      "sha256": "ed9929f7619b3280207d282151974d41585b05675fa37e77bd92cd392210d5ed",
+      "bytes": 81064,
+      "documents": 1,
+      "recordsSha256": "0f3ef89a5f9b45d3c11d588fd80dc0fa01476d29e03e159ea2a934f2899e342d"
     }
   ]
 }

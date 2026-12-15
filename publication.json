@@ -30,14 +30,14 @@
     "world-law-kr-orders"
   ],
   "lastAdditionAt": "2026-12-13T11:47:44.338144+00:00",
-  "additionsCatalogDocuments": 8822,
-  "aggregateAdditionalForeignDocuments": 55078,
+  "additionsCatalogDocuments": 8823,
+  "aggregateAdditionalForeignDocuments": 55079,
   "localLawDocuments": 2517,
   "externalJp190Documents": 190,
-  "aggregateLawDocuments": 55112,
+  "aggregateLawDocuments": 55113,
   "localAdditionsCatalogDocuments": 166,
-  "externalAdditionsCatalogDocuments": 8656,
-  "aggregateAdditionsCatalogDocuments": 8822,
+  "externalAdditionsCatalogDocuments": 8657,
+  "aggregateAdditionsCatalogDocuments": 8823,
   "localCanonicalPages": 2522,
   "localHtmlPages": 8340,
   "localRedirectPages": 5818,
@@ -57,20 +57,20 @@
     "articles": 190
   },
   "fullSplitComplete": false,
-  "externalLawDocuments": 8656,
-  "externalJp02Documents": 2319,
+  "externalLawDocuments": 8657,
+  "externalJp02Documents": 2320,
   "japaneseEditionCoverage": {
     "uniqueLawIDs": 9001,
-    "editionPages": 9056,
+    "editionPages": 9057,
     "currentEditionsMatchedToCensus": 9000,
     "currentEditionsBeforeBatch": 580,
-    "scopeAsOf": "2026-12-15T15:09:17.618965+00:00",
-    "scope": "Sixteen later recorded original Japanese editions match the dated all-type official inventory observed on2026-12-16 and their exact bodies. Earlier9001law IDs and9040editions retain their original dates and text;the16newpages increase edition count only. The old cumulative census/history and Act-only audit remain unchanged. A separate fresh metadata comparison records8999eligible dated rows and four anomalous Previous/null metadata cases pending independent history/body review. Partial original-language text;not national completeness,current-force or individual-entitlement certification.",
+    "scopeAsOf": "2026-12-15T16:30:14.163791+00:00",
+    "scope": "One newer recorded Act edition matches an unchanged official per-law-history CurrentEnforced/None row and exact body. The differing whole-law-list PreviousEnforced row and all original dates remain unchanged. Earlier9001law IDs and9056editions are preserved;only edition count increases. Earlier all-type8999dated-row comparison and legacycensus9000/history1counts remain separate. Four anomalous cases were reviewed:one newer history-current candidate,one already covered,two official status/body limitations retained. Partial original-language reproduction,no national/current-force/individual-entitlement certification.",
     "newlyCoveredLawIDs": 8411,
-    "additionalNewerEditions": 55,
+    "additionalNewerEditions": 56,
     "observationScope": {
       "earliest": "2026-11-11T01:51:36.172244+00:00",
-      "latest": "2026-12-15T15:09:17.618965+00:00",
+      "latest": "2026-12-15T16:30:14.163791+00:00",
       "observations": [
         "2026-11-11T01:51:36.172244+00:00",
         "2026-11-11T02:53:12.314745+00:00",
@@ -102,7 +102,8 @@
         "2026-12-13T10:05:40.464686+00:00",
         "2026-12-13T10:18:12.155167+00:00",
         "2026-12-13T11:16:13.555061+00:00",
-        "2026-12-15T15:09:17.618965+00:00"
+        "2026-12-15T15:09:17.618965+00:00",
+        "2026-12-15T16:30:14.163791+00:00"
       ],
       "meaning": "Per-document or dated-inventory-completion observations;actual source-page and body retrieval times remain per document. Earlier snapshots unchanged;not current-force certification."
     },
@@ -110,14 +111,13 @@
     "incrementalBatch": {
       "repository": "world-law-jp-02",
       "officialLawTypes": {
-        "MinisterialOrdinance": 10,
-        "Rule": 2,
-        "CabinetOrder": 4
+        "Act": 1
       },
+      "selectionOrigin": "actual-official-per-law-revision-history",
       "newlyCoveredLawIDs": 0,
-      "additionalNewerEditions": 16,
+      "additionalNewerEditions": 1,
       "previousUniqueLawIDs": 9001,
-      "previousEditionPages": 9040
+      "previousEditionPages": 9056
     },
     "currentEditionCounterMeaning": "Legacy cumulative distinct-law coverage across dated observations; not a fresh all-type current-force census. See actRevisionCoverage for the dated Act-only comparison.",
     "actRevisionCoverage": {
@@ -149,17 +149,29 @@
       "sourceInventorySha256": "69ba4d7bcb08d65cb8a8b7d7b9908ef9bb0673787e67b8411d61907c58774490",
       "humanLegalReview": false,
       "currentLegalForceCertified": false
+    },
+    "laterMetadataStatusReview": {
+      "observedAt": "2026-12-15T16:32:33.744551+00:00",
+      "reviewedCases": 4,
+      "newerHistoryCurrentEditionsAdded": 1,
+      "alreadyCoveredCurrentCases": 1,
+      "heldNoCurrentHistoryRow": 1,
+      "officialHistoryAndBody404Cases": 1,
+      "originalDatedComparisonUnchanged": true,
+      "statusesRewrittenOrPromoted": false,
+      "humanLegalReview": false,
+      "currentLegalForceCertified": false
     }
   },
   "jp02LatestDeploymentReceipt": {
-    "commit": "fe4b02a81b3339a71b8221a3d77380b133c466da",
-    "checkedAt": "2026-12-15T15:51:11.526825+00:00",
-    "publicFilesChecked": 2341,
+    "commit": "18643e451b16626c5d174e8d4c7c1500d7faee5c",
+    "checkedAt": "2026-12-15T16:44:32.349219+00:00",
+    "publicFilesChecked": 2343,
     "newLawPages": 0,
-    "newerEditionPages": 16,
-    "verificationScope": "Every public file matched exact Git archive after exact native Pages. Every older law Git blob and unchanged local working byte preserved;199oldCRLFfiles retained.",
-    "proofSha256": "88c59fda266701716181d276864d510284d84df48b7ba66a396e78d992745b2b",
-    "sourceCatalogSha256": "4a0ae54add492c6d867c20e7f49c2daacff7bc3795eab973c03d7c5593d075c4"
+    "newerEditionPages": 1,
+    "verificationScope": "Every public entity matched exact Git/archive after exact Pages. All2319older law Git blobs and unchanged local CRLF bytes preserved. One canonical historical body and root migration redirect independently verified.",
+    "proofSha256": "ab419f69dda2e00f50e60b85018264906ca9eb2081144a866bd7dccc361716b8",
+    "sourceCatalogSha256": "ed9929f7619b3280207d282151974d41585b05675fa37e77bd92cd392210d5ed"
   },
   "externalJp03Documents": 3371,
   "jp03LatestDeploymentReceipt": {
