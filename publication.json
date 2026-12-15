@@ -31,10 +31,10 @@
   ],
   "lastAdditionAt": "2026-12-13T11:47:44.338144+00:00",
   "additionsCatalogDocuments": 8806,
-  "aggregateAdditionalForeignDocuments": 43623,
+  "aggregateAdditionalForeignDocuments": 43682,
   "localLawDocuments": 2517,
   "externalJp190Documents": 190,
-  "aggregateLawDocuments": 43657,
+  "aggregateLawDocuments": 43716,
   "localAdditionsCatalogDocuments": 166,
   "externalAdditionsCatalogDocuments": 8640,
   "aggregateAdditionsCatalogDocuments": 8806,
@@ -1568,12 +1568,72 @@
       },
       "directorySitemapSha256": "71902f17c3bffbfef11533f00f37f40eb72efa647435e30418f8197aa1409fbc",
       "directorySitemapBytes": 17223
+    },
+    {
+      "repository": "world-law-us-04",
+      "country": "US",
+      "sourceFamily": "OLRC-USLM-nonpositive-law-code-sections",
+      "verifiedCommit": "2bd7f4058a034d3dce8548b15106d6d3a9ef11da",
+      "verifiedAt": "2026-12-15T00:21:23.387223+00:00",
+      "languages": [
+        "ko",
+        "en",
+        "zh",
+        "es"
+      ],
+      "languagePaths": {
+        "ko": "",
+        "en": "en/",
+        "zh": "zh/",
+        "es": "es/"
+      },
+      "catalogUrl": "https://nanalab.kr/world-law-us-04/catalog-shards/us-title24-pl119-154-20261215.json",
+      "catalogSha256": "7e7b6f3b7e40d5843ebdfed45a799d62b9b6d06cd0251231f526ce1e2441e36a",
+      "catalogBytes": 728294,
+      "recordsSha256": "1ace8f26e24a0f9b90ab483925f7263d003d22b4108a3bc37e966944b0032ef0",
+      "documents": 59,
+      "sourceReviewSha256": "5db84aa7c8b0d9056d17346ded1c30896b1b73654b02f7938648e138ce634b0b",
+      "liveReceiptSha256": "a1b15be6c4b008c7ead19fb37675c55f9dfd163a470fae35263f75373e3cd300",
+      "publicFilesVerified": 10939,
+      "sourceScope": "Official non-positive-law Title 24 federal code snapshots only. All 59 own bodies, headings and source credits matched actual official HTML. No title-wide enactment, individual commencement, current medical or regulatory applicability, or current funding is certified. Actual legislative credits, XML creation 2025-09-29, release current-through 2026-12-02, retrieval and individual legal operation remain distinct. Three literal Revised Statutes credits and two composite R.S./later-Act credits preserve their original citations without invented R.S. dates or Act links. No body punctuation, factual-reference or address normalization is needed. Original qualified hierarchy, attributes, numbering, words and tails remain. The 103 empty repeal or omission blocks, including 11 combined identifiers, are not reconstructed body pages. No physical note-contained sections or normative media occur in the retained own bodies. Other notes remain omitted at marked source positions. Section 225 references licensing/accreditation and Joint Commission standards; no actual private standards, accreditation manuals, licenses, clinical records, patient data, private works or confidential submissions are copied or licensed. All 59 exact retained hashes are new to the prior separated US directory, not asserted nationally unique meanings. No matching older Title 24 source identity was found among 114 existing root US metadata records; no history is deleted or overwritten. Eligible separately enacted notes remain in the continuing goal. No national completeness, individual current-force, current-funding, human-review, indexing or ad-delivery guarantee.",
+      "rootDiscoveryMode": "immutable-release-directory",
+      "immutableReleaseBase": "https://nanalab.kr/world-law-us-04/source-releases/us-title24-pl119-154-20261215/",
+      "directorySourceSnapshots": 59,
+      "compiledActSections": 0,
+      "federalCourtRules": 0,
+      "newCodeSectionSnapshots": 59,
+      "directorySitemapURLs": 63,
+      "directorySitemapURL": "https://nanalab.kr/world-law-us-04/source-releases/us-title24-pl119-154-20261215/sitemap.xml",
+      "directoryHTMLPages": {
+        "ko": {
+          "path": "source-releases/us-title24-pl119-154-20261215/index.html",
+          "sha256": "ce053dc78d3111d9b7019a0b13f9db6d66c88cd40eedbde5ebaa47b008ae5d98",
+          "bytes": 29310
+        },
+        "en": {
+          "path": "source-releases/us-title24-pl119-154-20261215/en/index.html",
+          "sha256": "27233c3b78172c96ddb7d5d7226d1b1d9800366f01e455d1659fabc2e93f71f2",
+          "bytes": 29304
+        },
+        "zh": {
+          "path": "source-releases/us-title24-pl119-154-20261215/zh/index.html",
+          "sha256": "d08af524ef507365678355907d62cabc5943b144ce719bbe723073f1413c609b",
+          "bytes": 29214
+        },
+        "es": {
+          "path": "source-releases/us-title24-pl119-154-20261215/es/index.html",
+          "sha256": "2ee1aee67bfeb523e12e56a76fddd5c1b9594ea9542c1127a48b2070a26b247e",
+          "bytes": 29369
+        }
+      },
+      "directorySitemapSha256": "d75720b129f71fcdbfb104a1066846a407282517b820ef8d7bd872c5c4ccb383",
+      "directorySitemapBytes": 7141
     }
   ],
-  "additionalVerifiedDirectoryDocuments": 26330,
-  "additionalVerifiedDirectoryStatutoryCharacters": 62756696,
+  "additionalVerifiedDirectoryDocuments": 26389,
+  "additionalVerifiedDirectoryStatutoryCharacters": 62845186,
   "additionalVerifiedDirectoryDocumentUnit": "U.S.Code section;not a count of wholeActs",
-  "additionalVerifiedDirectorySourcePackages": 24,
+  "additionalVerifiedDirectorySourcePackages": 25,
   "machineTranslationDirectoryExtensions": [
     {
       "schemaVersion": 1,
