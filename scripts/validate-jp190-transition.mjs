@@ -1,5 +1,5 @@
 import {validateTranslation02Directory} from './validate-machine-translation-partition02.mjs';
-import {validateAdditionalCountryDirectories} from './validate-additional-country-directories-v42-batch4.mjs';
+import {validateAdditionalCountryDirectories} from './validate-additional-country-directories-v43.mjs';
 import {validateCountryDirectories} from './validate-country-directories-20261216.mjs';
 import {loadAdditionsCatalog} from './catalog-shards.mjs';
 import {validateJp04Editions} from './validate-jp-history-current-context-20261216.mjs';
