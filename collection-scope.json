@@ -15,11 +15,11 @@
       "status": "partial",
       "scope": "미국 연방 법률 원문 발췌 및 법률편집물 각 1건. 주법·규칙 전수 제외",
       "bulk": "https://www.govinfo.gov/bulkdata/",
-      "addedDocuments": 45455,
+      "addedDocuments": 46459,
       "addedDocumentScope": "Only individually listed original-language source snapshots in additions-catalog.json; not the full national corpus, not a certified statement of current force.",
       "additionsCatalog": "additions-catalog.json",
       "retainedLocalAddedDocuments": 112,
-      "additionalDirectoryDocuments": 45343,
+      "additionalDirectoryDocuments": 46347,
       "additionalDirectorySourceUnit": "U.S.Code section",
       "additionalDirectories": [
         {
@@ -2583,9 +2583,72 @@
           "publicSourceReviewURL": "https://nanalab.kr/world-law-us-08/source-releases/us-title45-pl119-154-20261216-batch1/source-review.json",
           "publicSourceReviewSha256": "65343a937e9e38641661f25bb343273526bafdf6a0445be9df1e0891d459af3f",
           "publicSourceReviewBytes": 6226
+        },
+        {
+          "repository": "world-law-us-08",
+          "country": "US",
+          "sourceFamily": "OLRC-USLM-positive-law-code-sections",
+          "verifiedCommit": "39cdeb34363229e4351eae69d9d46e3714165c06",
+          "verifiedAt": "2026-12-16T04:01:05.402403+00:00",
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es"
+          ],
+          "languagePaths": {
+            "ko": "",
+            "en": "en/",
+            "zh": "zh/",
+            "es": "es/"
+          },
+          "catalogUrl": "https://nanalab.kr/world-law-us-08/catalog-shards/us-title46-pl119-154-20261216-batch1.json",
+          "catalogSha256": "10c41aa72d63d439527f975d612ca92d0b11f28f3f7694167d8fb7cff9f6713e",
+          "catalogBytes": 13184235,
+          "recordsSha256": "2d8669a994625aa9d42052e2af9f59b8f3e2ab74a2b297279fb04682dd390f34",
+          "documents": 1004,
+          "sourceReviewSha256": "076de351fd9b8ae078beeef17a5fb6ae55da7b858dd2bfdd0fee46265542d61e",
+          "liveReceiptSha256": "4a9c339ba526179f1d06a157788ec571ee267ea65d45b22cc815b2c1862d85ac",
+          "publicFilesVerified": 11559,
+          "sourceScope": "Verified original English federal legislative wording and factual identification from OLRC Title46 Online@119-154. The actual XML records positiveLaw=yes andcreation2026-03-26T12:29:26. All1004 nonempty Code contexts were independently matched to their own official heading,body andprovided credit. One exact source-bound citation to Public Law112-141 has two en-dash/hyphen presentation differences in supplied subsection(a)/(c) Repealed labels;comparison only,with original punctuation andlabels retained andno legal wording rewritten. Two explicitly partial text-only sources10304 and53511 omit one table each at original source positions. One pair30910/31106 has identical words but distinct supplied Code identities/chapters andStatutes pages;both contexts are linked andonly1003 different wordings counted. Distinct current applicability orindependent underlying enactments are not inferred. Sixty-two exact licence/credential/authorization contexts andseven proprietary-cargo/accounting/confidentiality/trademark contexts import no actual private assets,credentials,records,reports,contracts orsecrets. Notes,figures,tables andformulas are excluded at marked source positions;credits are displayed separately. Raw ZIP/XML remain private. Underlying dates,XML creation,release-point and retrieval remain distinct. No whole-title enactment finding,individual commencement,current-force,national completeness,human legal-review orsearch-indexing guarantee.",
+          "rootDiscoveryMode": "immutable-release-directory",
+          "immutableReleaseBase": "https://nanalab.kr/world-law-us-08/source-releases/us-title46-pl119-154-20261216-batch1/",
+          "directorySourceSnapshots": 1004,
+          "compiledActSections": 0,
+          "federalCourtRules": 0,
+          "newCodeSectionSnapshots": 1004,
+          "directorySitemapURLs": 1009,
+          "directorySitemapURL": "https://nanalab.kr/world-law-us-08/source-releases/us-title46-pl119-154-20261216-batch1/sitemap.xml",
+          "directoryHTMLPages": {
+            "ko": {
+              "path": "source-releases/us-title46-pl119-154-20261216-batch1/index.html",
+              "sha256": "5492721bdf7f0d95fa3d566a2214fa116e2f085c9e15f3cce955e38c486e5c5f",
+              "bytes": 373244
+            },
+            "en": {
+              "path": "source-releases/us-title46-pl119-154-20261216-batch1/en/index.html",
+              "sha256": "0f0da30f6bc00c066ae558aa61090674362d84ba426ead65d837ffbdf1d770bf",
+              "bytes": 373271
+            },
+            "zh": {
+              "path": "source-releases/us-title46-pl119-154-20261216-batch1/zh/index.html",
+              "sha256": "fd322ce9ec2a9c3f10e7f8d1eca077902f4651ab7f69d788a622fb8ae3e0f244",
+              "bytes": 373257
+            },
+            "es": {
+              "path": "source-releases/us-title46-pl119-154-20261216-batch1/es/index.html",
+              "sha256": "836ef3640a314b759a853e1204c45b8913e3ddb366dc016b267aecf2e5dfeaa3",
+              "bytes": 373291
+            }
+          },
+          "directorySitemapSha256": "3ddab8fe8da82dfb0f58d526e472713077421a5dc81feffee27406f057663243",
+          "directorySitemapBytes": 114870,
+          "publicSourceReviewURL": "https://nanalab.kr/world-law-us-08/source-releases/us-title46-pl119-154-20261216-batch1/source-review.json",
+          "publicSourceReviewSha256": "cdc4d65bf517d368b5f92321fc7fbb22a1413cba2264b7af92b7e929f80f250d",
+          "publicSourceReviewBytes": 6147
         }
       ],
-      "additionalDirectoryScope": "45,343 additional original English snapshots:45,244 Code sections,26 compiled-Act sections and73 court rules;45,337 source IDs and44,840 body hashes.45 represented Code titles plus one Appendix. Title45 adds213 Code contexts and211 different wordings. Two pairs retain identical wording in distinct supplied legislative provisions andCode placements;both contexts are linked andthe wording is counted once. Four source-owned Omitted labels remain unchanged,without reconstructing missing words. Two Title45 sources are explicitly partial text-only reproductions withfive source tables omitted at original positions. Seven exact citation display comparisons do not alter source/rendered wording. Each title retains its observed codification status;Title45 is non-positive-law. Earlier originals,history,credits,dates,source-position omissions andtranslation directories remain. No whole-title enactment,individual commencement,current-force,national completeness,human-review orindexing guarantee."
+      "additionalDirectoryScope": "46,347 additional original English snapshots:46,248 Code sections,26 compiled-Act sections and73 court rules;46,341 source IDs and45,843 body hashes.46 represented Code titles plus one Appendix. Title46 adds1,004 Code contexts and1,003 different wordings. Identical wording in30910/31106 retains separate supplied Code identities/chapters andStatutes pages,with reciprocal links andone wording count;both cite the same codifying provision. Two partial text-only sources omit two tables at original positions. A source-bound citation display comparison covers two occurrences in original subsection(a)/(c) Repealed labels,without rewriting source/rendered words. Title46 XML records positive-law metadata;underlying credit,XML creation,release and retrieval dates remain separate. Earlier originals,history,source-owned labels,source-position omissions andtranslation directories remain. No individual commencement,current-force,national completeness,human-review orindexing guarantee."
     },
     {
       "country": "ES",
